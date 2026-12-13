@@ -1,0 +1,13 @@
+@set A1
+title: Abstract reasoning set 1
+section: abstract
+secs: 40
+intro: Check one feature at a time: how many sides or dots, which way the arrow points, which corner the small square is in, how the shape is shaded. Most items change one or two features by the same step each time. For odd-one-out items, look for the figure that is a mirror image rather than a turned copy.
+@gen A 12 501
+
+@set A2
+title: Abstract reasoning set 2
+section: abstract
+secs: 40
+intro: Same rules, faster pace. Name the rule in a few words before you look at the choices, then find the choice that matches it. In grids, read across each row and down each column.
+@gen A 12 502

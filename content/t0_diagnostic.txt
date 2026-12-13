@@ -1,0 +1,440 @@
+@test DX
+title: Diagnostic test
+intro: Take this on day 1 under real conditions: timed, no calculator, no phone. It shows which question types need the most work. Do not worry about the score.
+essay: Describe an experience that taught you something important about yourself. (25 minutes)
+
+@section english | English proficiency | 480
+?e The bouquet of roses {A|were} {B|delivered} to the office {C|early} {D|this morning}.
+!A
+= The subject is "bouquet" (singular); "of roses" is only a phrase. Correct: "was delivered."
+
+?e {A|Having been} told {B|about} the delay, the passengers {C|waited} {D|patient} in the terminal.
+!D
+= "Waited" is an action verb, so it needs the adverb "patiently."
+
+?e Ms. Reyes, together with her assistants, {A|is} {B|preparing} the {C|venue} for {D|tomorrow's} program.
+!E
+= The subject is "Ms. Reyes," so "is" is correct. No error.
+
+?e Neither Paolo {A|or} his sister {B|has} {C|ever} visited {D|Hokkaido}.
+!A
+= "Neither" pairs with "nor," not "or."
+
+? Tired after the long trip, <u>the bed looked inviting to Hana</u>.
+a) the bed looked inviting to Hana
+b) Hana found the bed inviting
+c) the bed was inviting Hana
+d) inviting was the bed for Hana
+!b
+= Hana was tired, not the bed, so "Hana" must follow the opening phrase.
+
+? The students <u>which won</u> the quiz bee received medals.
+a) which won
+b) who won
+c) whom won
+d) whose won
+!b
+= Use "who" for people when it is the subject of the verb.
+
+? She <u>has went</u> to the library.
+a) has went
+b) has gone
+c) have gone
+d) gone
+!b
+= The past participle of "go" is "gone": "has gone."
+
+? CHEF : KITCHEN :: PILOT : ____
+a) cockpit
+b) passenger
+c) runway
+d) uniform
+!a
+= A chef works in a kitchen; a pilot works in a cockpit.
+
+? LOUD : DEAFENING :: BRIGHT : ____
+a) dim
+b) blinding
+c) shiny
+d) light
+!b
+= Deafening is extremely loud; blinding is extremely bright.
+
+? AUTHOR : NOVEL :: COMPOSER : ____
+a) symphony
+b) piano
+c) orchestra
+d) concert
+!a
+= An author creates a novel; a composer creates a symphony.
+
+? PREDATOR : PREY :: ____
+a) cat : mouse
+b) cow : grass
+c) bird : nest
+d) bee : flower
+!a
+= A predator hunts its prey; a cat hunts a mouse. A cow eats grass but does not hunt it.
+
+? Choose the word closest in meaning to OBSOLETE.
+a) outdated
+b) obvious
+c) modern
+d) broken
+!a
+= Obsolete means no longer in use; outdated.
+
+? Choose the word OPPOSITE in meaning to TRANSPARENT.
+a) clear
+b) opaque
+c) glass
+d) honest
+!b
+= Transparent means see-through; opaque means light cannot pass through.
+
+? Choose the word closest in meaning to RESILIENT.
+a) able to recover quickly
+b) shiny
+c) stubborn
+d) weak
+!a
+= A resilient person or material bounces back after difficulty or pressure.
+
+? Despite his ____ manner in public, Taro was talkative with close friends.
+a) reserved
+b) outgoing
+c) cheerful
+d) loud
+!a
+= "Despite" signals contrast with "talkative," so in public he was quiet, or reserved.
+
+? The new evidence ____ the theory, so scientists had to discard it.
+a) supported
+b) undermined
+c) confirmed
+d) explained
+!b
+= Scientists discarded the theory, so the evidence weakened, or undermined, it.
+
+@section reading | Reading comprehension | 300
+@passage P-DX The Sari-Sari Store
+On almost every street in the Philippines there is a sari-sari store: a tiny shop, often a window in the front of a family's house, selling everything from shampoo to soft drinks. The name comes from a Tagalog word meaning "variety," and the stores live up to it. What makes them special, however, is not what they sell but how they sell it.
+
+Sari-sari stores specialize in "tingi," or selling in very small quantities. A customer can buy a single cigarette, one sachet of coffee or a few cloves of garlic. For families who earn their income day by day, this matters. Buying a large bottle of cooking oil may be cheaper per milliliter, but it requires cash that many households do not have at one time. Tingi lets them buy exactly what they need for the day.
+
+The stores also serve as neighborhood centers. Owners know their customers by name and often let trusted neighbors buy on credit, recording debts in a notebook. News, gossip and advice pass across the counter. Large supermarkets and convenience-store chains have spread through Philippine cities, but they have not replaced the sari-sari store, which offers something the chains cannot: a relationship.
+@endpassage
+
+? The passage is mainly about
+a) how to open a sari-sari store
+b) why sari-sari stores remain important in Philippine communities
+c) the history of supermarkets in the Philippines
+d) the prices of cooking oil
+!b
+= The passage explains tingi, credit and the store's social role, and why chains have not replaced it.
+
+? According to the passage, tingi is useful mainly for families who
+a) prefer foreign brands
+b) earn their income day by day
+c) live near supermarkets
+d) own their own stores
+!b
+= The second paragraph says tingi "matters" for families who earn day by day.
+
+? The author mentions that a large bottle of cooking oil "may be cheaper per milliliter" in order to
+a) argue that tingi is a waste of money
+b) acknowledge a drawback of tingi before explaining why people still use it
+c) advertise a brand of oil
+d) show that supermarkets are always cheaper
+!b
+= The author admits small purchases cost more per unit, then explains that the large purchase needs cash many do not have.
+
+? The word "trusted" in the third paragraph suggests that store owners give credit
+a) to anyone who asks
+b) only to neighbors they know to be reliable
+c) only to tourists
+d) only on holidays
+!b
+= Credit is given to neighbors the owner trusts to pay.
+
+? According to the passage, what can the sari-sari store offer that chains cannot?
+a) Lower prices
+b) A personal relationship
+c) Air conditioning
+d) Imported goods
+!b
+= The last sentence: "something the chains cannot: a relationship."
+
+@section math | Mathematics | 660
+? 5/6 - 1/4 =
+a) 4/2
+b) 7/12
+c) 1/2
+d) 5/12
+!b
+= LCD 12: 10/12 - 3/12 = 7/12.
+
+? What is 40% of 85?
+a) 32
+b) 34
+c) 36
+d) 45
+!b
+= 10% is 8.5, so 40% is 34.
+
+? If 4x + 3 = 27, what is 2x - 1?
+a) 5
+b) 6
+c) 11
+d) 13
+!c
+= 4x = 24, x = 6, so 2x - 1 = 11.
+
+? Which is a factor of x^2 + 7x + 12?
+a) x + 3
+b) x - 3
+c) x + 2
+d) x - 4
+!a
+= x^2 + 7x + 12 = (x + 3)(x + 4).
+
+? A rectangle measures 12 cm by 5 cm. How long is its diagonal?
+a) 13 cm
+b) 15 cm
+c) 17 cm
+d) 11 cm
+!a
+= 5-12-13 is a Pythagorean triple.
+
+? The average of 6, 9, 15 and x is 11. What is x?
+a) 10
+b) 12
+c) 14
+d) 16
+!c
+= Total = 4 x 11 = 44; 44 - 30 = 14.
+
+? A bus travels 150 km in 2.5 hours. What is its average speed?
+a) 50 km/h
+b) 55 km/h
+c) 60 km/h
+d) 75 km/h
+!c
+= 150 / 2.5 = 60.
+
+? 3^0 + 3^2 =
+a) 9
+b) 10
+c) 6
+d) 3
+!b
+= Any nonzero number to the power 0 is 1: 1 + 9 = 10.
+
+? A fair coin is tossed twice. What is the probability of getting heads both times?
+a) 1/2
+b) 1/3
+c) 1/4
+d) 1/8
+!c
+= 1/2 x 1/2 = 1/4.
+
+? (6x^2 y)(2xy^3) =
+a) 8x^2 y^3
+b) 12x^3 y^4
+c) 12x^2 y^3
+d) 8x^3 y^4
+!b
+= Multiply the numbers (12) and add the exponents: x^(2+1) y^(1+3).
+
+? A ₱1,500 bag is on sale for ₱1,200. What is the percent discount?
+a) 20%
+b) 25%
+c) 30%
+d) 15%
+!a
+= Discount ₱300; 300 / 1,500 = 20%. (25% is the trap: dividing by 1,200.)
+
+? Using π = 22/7, what is the circumference of a circle with radius 7?
+a) 22
+b) 44
+c) 154
+d) 49
+!b
+= C = 2πr = 2 x 22/7 x 7 = 44. (154 is the area.)
+
+@section numerical | Numerical ability | 250
+@gen N 6 1101
+@gen S 4 1102
+
+@section logic | Logical reasoning | 330
+? All roses are flowers. Some flowers fade quickly. Which must be true?
+a) Some roses fade quickly.
+b) All flowers are roses.
+c) No rose fades quickly.
+d) None of these must be true.
+!d
+= The flowers that fade quickly might not be roses, so nothing about roses fading follows.
+
+? If Mika studies, she passes. Mika did not pass. Which must be true?
+a) Mika studied.
+b) Mika did not study.
+c) The test was too hard.
+d) Nothing can be concluded.
+!b
+= If she had studied, she would have passed. She did not pass, so she did not study.
+
+? In a race, Jun finished before Kai but after Leo. Max finished after Kai. Who finished last?
+a) Jun
+b) Kai
+c) Leo
+d) Max
+!d
+= Order: Leo, Jun, Kai, Max.
+
+? Tomas is the brother of Rosa's father. How is Tomas related to Rosa?
+a) Grandfather
+b) Cousin
+c) Uncle
+d) Brother
+!c
+= Her father's brother is her uncle.
+
+? If A = 1, B = 2, C = 3 and so on, which word is written 8-5-1-4?
+a) HEAD
+b) HEAL
+c) GEAR
+d) HERD
+!a
+= 8 = H, 5 = E, 1 = A, 4 = D.
+
+? You face north, turn 90° clockwise, then turn 180°. Which way do you face?
+a) North
+b) East
+c) South
+d) West
+!d
+= North, then east after 90° clockwise, then west after turning around.
+
+@section abstract | Abstract reasoning | 400
+@gen A 10 1103
+
+@section gk | General knowledge | 360
+? Who wrote the poem "Mi Ultimo Adios"?
+a) Andres Bonifacio
+b) Jose Rizal
+c) Emilio Jacinto
+d) Francisco Balagtas
+!b
+= Rizal wrote it shortly before his execution in 1896.
+
+? Where was Jose Rizal executed?
+a) Fort Santiago
+b) Bagumbayan (now Luneta)
+c) Dapitan
+d) Calamba
+!b
+= He was shot at Bagumbayan on December 30, 1896. He was held at Fort Santiago before that.
+
+? Where was the First Philippine Republic inaugurated in 1899?
+a) Kawit, Cavite
+b) Malolos, Bulacan
+c) Manila
+d) Cebu
+!b
+= It was inaugurated at Barasoain Church, Malolos, on January 23, 1899.
+
+? Who sewed the first Philippine flag in Hong Kong?
+a) Melchora Aquino
+b) Marcela Agoncillo
+c) Gabriela Silang
+d) Gregoria de Jesus
+!b
+= Marcela Agoncillo, with her daughter Lorenza and Delfina Herbosa de Natividad.
+
+? Which American general landed at Leyte in 1944, keeping his promise "I shall return"?
+a) Dwight Eisenhower
+b) Douglas MacArthur
+c) George Patton
+d) Chester Nimitz
+!b
+= MacArthur landed at Leyte on October 20, 1944.
+
+? In what year was the current Philippine Constitution ratified?
+a) 1935
+b) 1973
+c) 1986
+d) 1987
+!d
+= The 1987 Constitution was ratified on February 2, 1987.
+
+? How long is one term of a member of the House of Representatives?
+a) 2 years
+b) 3 years
+c) 4 years
+d) 6 years
+!b
+= Three years, with at most three consecutive terms.
+
+? What is the capital of the Philippines?
+a) Quezon City
+b) Manila
+c) Makati
+d) Cebu City
+!b
+= Manila. Quezon City is the most populous city and was the capital from 1948 to 1976.
+
+? Which is the largest island in the Philippines?
+a) Mindanao
+b) Luzon
+c) Palawan
+d) Samar
+!b
+= Luzon is the largest; Mindanao is second.
+
+? Taal Volcano is in which province?
+a) Albay
+b) Batangas
+c) Zambales
+d) Cavite
+!b
+= Taal is in Batangas. Mayon is in Albay; Pinatubo is in Zambales.
+
+? What is the national flower of the Philippines?
+a) Gumamela
+b) Sampaguita
+c) Orchid
+d) Ilang-ilang
+!b
+= Sampaguita (Arabian jasmine) was declared the national flower in 1934.
+
+? What is the capital of Vietnam?
+a) Ho Chi Minh City
+b) Hanoi
+c) Hue
+d) Da Nang
+!b
+= Hanoi. Ho Chi Minh City is the largest city.
+
+? On what date was the atomic bomb dropped on Hiroshima?
+a) August 6, 1945
+b) August 9, 1945
+c) December 7, 1941
+d) September 2, 1945
+!a
+= August 6. Nagasaki was bombed on August 9.
+
+? Who painted the Mona Lisa?
+a) Michelangelo
+b) Leonardo da Vinci
+c) Raphael
+d) Vincent van Gogh
+!b
+= Leonardo da Vinci, in the early 1500s.
+
+? What is the hardest natural substance?
+a) Steel
+b) Diamond
+c) Quartz
+d) Granite
+!b
+= Diamond, a form of carbon.

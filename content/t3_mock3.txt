@@ -1,0 +1,666 @@
+@test M3
+title: Mock exam 3 (dress rehearsal)
+intro: Dress rehearsal for January 16. Start at 8:00 AM, use pencil on the printed answer sheet, eat the same breakfast you plan to eat on test day, and take the break between sections only where the real test would allow it.
+essay: Ateneo's motto is "Lux in Domino," or "Light in the Lord." Write about a time you brought light, hope or help to someone else, or someone brought it to you. (25 minutes)
+
+@section english | English proficiency | 720
+?e Each of the boxes {A|contain} {B|old} photographs {C|that} my grandmother {D|took}.
+!A
+= "Each" is singular: "contains."
+
+?e The scientist {A|who} we interviewed {B|explained} the results {C|clearly} and {D|patiently}.
+!A
+= The pronoun is the object of "interviewed" (we interviewed him), so formal English uses "whom."
+
+?e My friends and I {A|was} {B|planning} a trip to Siargao {C|before} the {D|typhoon} hit.
+!A
+= "My friends and I" is plural: "were planning."
+
+?e Lucia is the {A|most} talented of the {B|two} sisters, {C|but} she is also the {D|shyer}.
+!A
+= Comparing two people uses the comparative: "the more talented." "The shyer" is already correct.
+
+?e The guide asked the tourists {A|to stay} together, {B|to listen} carefully, and {C|that they} {D|should not} wander off.
+!C
+= The list should keep the pattern "to stay, to listen, and not to wander." "That they should not" breaks it.
+
+?e During the rainy season, the streets of Manila {A|often} {B|flood}, {C|which} makes commuting {D|difficult}.
+!E
+= Every part is correct. No error.
+
+? She sings <u>beautiful</u>.
+a) beautiful
+b) beautifully
+c) more beautiful
+d) beauty
+!b
+= "Sings" is an action verb, so it takes the adverb "beautifully."
+
+? The reason for the delay <u>was because of</u> heavy traffic.
+a) was because of
+b) was
+c) is because
+d) being
+!b
+= "Reason" already means "because," so "the reason ... was heavy traffic" is correct and concise.
+
+? <u>Me and Kenta</u> joined the debate team.
+a) Me and Kenta
+b) Kenta and I
+c) Kenta and me
+d) I and Kenta's
+!b
+= The subject needs "I," and by convention the other person comes first.
+
+? Hardly <u>had we arrived</u> when it began to rain.
+a) had we arrived
+b) we had arrived
+c) did we arrived
+d) we arrived
+!a
+= The original is correct: after "Hardly" at the start, the helping verb comes before the subject ("had we arrived").
+
+? PEN : POET :: ____
+a) brush : painter
+b) paint : canvas
+c) song : singer
+d) book : reader
+!a
+= A poet uses a pen as a tool; a painter uses a brush.
+
+? INSOMNIA : SLEEP :: AMNESIA : ____
+a) memory
+b) dream
+c) illness
+d) forget
+!a
+= Insomnia is the inability to sleep; amnesia is the loss of memory.
+
+? CHAPTER : NOVEL :: ____
+a) act : play
+b) actor : stage
+c) letter : envelope
+d) song : singer
+!a
+= A chapter is a section of a novel; an act is a section of a play.
+
+? RUST : IRON :: ____
+a) rot : wood
+b) paint : wall
+c) water : glass
+d) heat : fire
+!a
+= Rust is the decay of iron; rot is the decay of wood.
+
+? LAVISH : MEAGER :: ____
+a) generous : stingy
+b) wealthy : rich
+c) small : tiny
+d) hungry : thirsty
+!a
+= Lavish and meager are opposites, like generous and stingy.
+
+? Choose the word closest in meaning to INEVITABLE.
+a) unavoidable
+b) invisible
+c) uncertain
+d) unbearable
+!a
+= Inevitable means certain to happen.
+
+? Choose the word OPPOSITE in meaning to HUMBLE.
+a) modest
+b) arrogant
+c) poor
+d) quiet
+!b
+= Humble means modest; arrogant means proud and superior.
+
+? Choose the word closest in meaning to ALLEVIATE.
+a) relieve
+b) raise
+c) allow
+d) accuse
+!a
+= To alleviate pain or a problem is to make it less severe.
+
+? The plan sounded ____ on paper, but it failed completely in practice.
+a) promising
+b) disastrous
+c) unclear
+d) expensive
+!a
+= "But it failed" signals contrast, so on paper it sounded good.
+
+? Volunteers worked ____ through the night to fill sandbags before the flood arrived.
+a) tirelessly
+b) lazily
+c) reluctantly
+d) briefly
+!a
+= Working through the night to beat a flood suggests tireless effort.
+
+? The two reports were ____: one said sales rose, the other said they fell.
+a) contradictory
+b) identical
+c) brief
+d) accurate
+!a
+= Reports that say opposite things are contradictory.
+
+? Many students find calculus difficult at first. ____, regular practice makes it manageable.
+a) However
+b) Therefore
+c) For example
+d) Similarly
+!a
+= The second sentence contrasts with the first.
+
+? Arrange the sentences in logical order. (P) After both letters arrived, she submitted her application online. (Q) Hana began by researching Ateneo's programs. (R) With her essay finished, she asked two teachers for recommendation letters. (S) Once she had chosen a program, she wrote her personal essay.
+a) Q S R P
+b) Q R S P
+c) S Q R P
+d) Q S P R
+!a
+= Each sentence points back to the one before it: program chosen (Q, S), essay finished (S, R), letters arrived (R, P).
+
+? Which sentence best supports the claim "Learning a second language has practical benefits"?
+a) Bilingual employees are often in demand at international companies.
+b) Japanese uses three writing systems.
+c) Some languages are older than others.
+d) Many people enjoy listening to music.
+!a
+= Only A gives a practical benefit. The others are true facts that do not support the claim.
+
+@section reading | Reading comprehension | 600
+@passage P-M3a Families Across Borders
+Millions of Filipinos live and work abroad, as nurses in the United Kingdom, engineers in the Middle East, caregivers in Japan and seafarers on ships around the world. The money they send home, known as remittances, is one of the largest sources of foreign income for the Philippine economy. Remittances pay for school tuition, medical bills and new houses, and they help keep the peso stable.
+
+The benefits are real, but so are the costs. Many overseas workers are parents who leave young children in the care of grandparents or relatives. A child may grow up talking to a mother mainly through a phone screen. Workers themselves may face long hours, loneliness and, in the worst cases, abuse by employers. Filipino writers and filmmakers have returned again and again to these stories of sacrifice and separation.
+
+The government has responded by building a system to protect its workers. In 2021, it created a Department of Migrant Workers to oversee recruitment, handle complaints and help workers in trouble abroad. Some economists argue that the long-term goal should be different: to create enough good jobs at home that working abroad becomes a choice rather than a necessity.
+@endpassage
+
+? Which statement best summarizes the passage?
+a) Remittances have only benefits for the Philippines.
+b) Overseas work brings important economic benefits but also serious personal costs, and the government is responding.
+c) Filipino filmmakers prefer stories about seafarers.
+d) Most overseas Filipinos work in Japan.
+!b
+= B covers the benefits (paragraph 1), costs (paragraph 2) and responses (paragraph 3).
+
+? According to the passage, remittances help to
+a) pay for school, medical bills and houses
+b) lower the number of overseas workers
+c) build ships
+d) replace jobs at home
+!a
+= Paragraph 1 lists tuition, medical bills and houses.
+
+? The detail about a child talking to a mother "mainly through a phone screen" illustrates
+a) the popularity of smartphones
+b) the emotional cost of family separation
+c) the high cost of phone calls
+d) the job of a caregiver
+!b
+= It appears in the paragraph about costs to families.
+
+? The phrase "a choice rather than a necessity" suggests that, according to some economists,
+a) Filipinos should be banned from working abroad
+b) many Filipinos now work abroad because they lack good options at home
+c) working abroad is always a bad choice
+d) remittances should be taxed
+!b
+= Saying the goal is for overseas work to become a choice implies it is now often a necessity.
+
+? The author's tone is best described as
+a) balanced and informative
+b) angry and accusing
+c) humorous
+d) indifferent
+!a
+= The passage presents benefits, costs and responses without strong emotional language.
+@endgroup
+
+@passage P-M3b The Golden Seam
+In Japan, when a treasured tea bowl breaks, it is sometimes repaired in a way that seems strange at first. The pieces are joined with lacquer mixed with powdered gold, so that the cracks become shining golden lines. The craft is called kintsugi, "golden joinery." The repaired bowl does not hide its damage. It displays it.
+
+Behind the craft lies a way of seeing. A bowl's history, including the moment it broke, is treated as part of its beauty rather than something to be erased. The idea connects with wabi-sabi, an attitude that finds beauty in things that are imperfect, impermanent and incomplete: a weathered wooden gate, a moss-covered stone, a cup shaped slightly unevenly by hand.
+
+Many people today have taken kintsugi as a metaphor for human lives. We all carry cracks: failures, losses, moments when we fell apart. Kintsugi suggests that these need not be hidden in shame. Repaired with care, they can become the most interesting part of who we are. Of course, the metaphor has limits. A bowl does not choose to break, and not every pain becomes golden. But the image of a mended bowl, stronger and more beautiful for its scars, has comforted many.
+@endpassage
+
+? What is kintsugi, according to the passage?
+a) A type of tea
+b) A method of repairing pottery with gold-mixed lacquer that shows the cracks
+c) A Japanese garden style
+d) A way of making new bowls without flaws
+!b
+= Paragraph 1 describes joining pieces with lacquer and powdered gold so the cracks shine.
+
+? The word "displays" in the first paragraph contrasts with
+a) "hide"
+b) "joined"
+c) "treasured"
+d) "strange"
+!a
+= "The repaired bowl does not hide its damage. It displays it."
+
+? Which of the following would best fit the idea of wabi-sabi as described in the passage?
+a) A brand-new, perfectly polished car
+b) A hand-thrown cup with an uneven rim
+c) A plastic flower that never fades
+d) A mass-produced phone case
+!b
+= Wabi-sabi finds beauty in the imperfect, like a cup "shaped slightly unevenly by hand."
+
+? Why does the author say "the metaphor has limits"?
+a) To admit that comparing people to bowls does not fit every case
+b) To argue that kintsugi is a bad craft
+c) To explain how to make lacquer
+d) To show that bowls are stronger than people
+!a
+= The author notes that a bowl does not choose to break and that not every pain becomes golden.
+
+? The main purpose of the passage is to
+a) teach readers how to repair pottery step by step
+b) describe a Japanese craft and the outlook on life it has come to represent
+c) compare Japanese and Filipino pottery
+d) sell tea bowls
+!b
+= It describes kintsugi, its link to wabi-sabi and its use as a metaphor.
+@endgroup
+
+@section math | Mathematics | 1200
+? 1 1/3 + 2 3/4 =
+a) 3 4/7
+b) 4 1/12
+c) 3 11/12
+d) 4 1/7
+!b
+= 4/3 + 11/4 = 16/12 + 33/12 = 49/12 = 4 1/12.
+
+? 0.25 x 0.4 =
+a) 0.01
+b) 0.1
+c) 1
+d) 0.65
+!b
+= 1/4 of 0.4 is 0.1.
+
+? 18 is 30% of what number?
+a) 5.4
+b) 54
+c) 60
+d) 600
+!c
+= 0.3n = 18, so n = 60.
+
+? If 7 - 2(x - 3) = 3, what is x?
+a) 2
+b) 5
+c) 8
+d) -1
+!b
+= 7 - 2x + 6 = 3, so 13 - 2x = 3 and x = 5.
+
+? What is the negative solution of x^2 + 2x - 15 = 0?
+a) -3
+b) -5
+c) -15
+d) -2
+!b
+= (x + 5)(x - 3) = 0, so x = -5 or x = 3.
+
+? If 2^x = 32, what is x?
+a) 4
+b) 5
+c) 6
+d) 16
+!b
+= 2^5 = 32.
+
+? If a + b = 7 and ab = 10, what is a^2 + b^2?
+a) 29
+b) 39
+c) 49
+d) 69
+!a
+= a^2 + b^2 = (a + b)^2 - 2ab = 49 - 20 = 29.
+
+? For x not equal to 3, (x^2 - 9) / (x - 3) =
+a) x - 3
+b) x + 3
+c) x^2 - 3
+d) x + 9
+!b
+= x^2 - 9 = (x + 3)(x - 3); cancel (x - 3).
+
+? What is the slope of a line parallel to y = -2x + 5?
+a) 2
+b) -2
+c) 1/2
+d) 5
+!b
+= Parallel lines have equal slopes.
+
+? What is the y-intercept of 3x + 2y = 12?
+a) 3
+b) 4
+c) 6
+d) 12
+!c
+= Set x = 0: 2y = 12, so y = 6.
+
+? A trapezoid has bases 8 and 12 and height 5. What is its area?
+a) 40
+b) 50
+c) 60
+d) 100
+!b
+= (1/2)(8 + 12)(5) = 50.
+
+? An inscribed angle intercepts an arc of 100°. What is the measure of the angle?
+a) 25°
+b) 50°
+c) 100°
+d) 200°
+!b
+= An inscribed angle is half its intercepted arc.
+
+? A cube has volume 27. What is its total surface area?
+a) 9
+b) 27
+c) 36
+d) 54
+!d
+= Edge 3; 6 faces x 9 = 54.
+
+? A triangle has sides 3, 4 and 5. A similar triangle has shortest side 9. What is its longest side?
+a) 12
+b) 15
+c) 18
+d) 11
+!b
+= The scale factor is 3, so 5 x 3 = 15.
+
+? What simple interest does ₱12,000 earn at 6% per year for 2.5 years?
+a) ₱720
+b) ₱1,500
+c) ₱1,800
+d) ₱2,000
+!c
+= 12,000 x 0.06 x 2.5 = 1,800.
+
+? A runner covers 400 m in 80 seconds. What is her speed in km/h?
+a) 5 km/h
+b) 15 km/h
+c) 18 km/h
+d) 20 km/h
+!c
+= 5 m/s x 3.6 = 18 km/h.
+
+? A and B together finish a job in 6 days. A alone takes 10 days. How long does B take alone?
+a) 4 days
+b) 12 days
+c) 15 days
+d) 16 days
+!c
+= B's rate = 1/6 - 1/10 = 2/30 = 1/15, so 15 days.
+
+? What is the range of 7, 12, 3, 18, 9?
+a) 9
+b) 11
+c) 15
+d) 18
+!c
+= Largest minus smallest: 18 - 3 = 15.
+
+? In how many ways can 2 books be chosen from 6 different books?
+a) 12
+b) 15
+c) 30
+d) 36
+!b
+= (6 x 5) / 2 = 15. Order does not matter.
+
+? A bag has 5 red and 3 white marbles. What is the probability that a marble drawn at random is not red?
+a) 3/5
+b) 3/8
+c) 5/8
+d) 1/3
+!b
+= 3 white out of 8 marbles.
+
+@section numerical | Numerical ability | 350
+@gen N 8 4101
+@gen S 6 4102
+
+@section logic | Logical reasoning | 480
+? All engineers are good at math. Some artists are engineers. Which must be true?
+a) All artists are good at math.
+b) Some artists are good at math.
+c) All people good at math are engineers.
+d) No artist is good at math.
+!b
+= The artists who are engineers must be good at math.
+
+? No birds are mammals. Some pets are birds. Which must be true?
+a) No pets are mammals.
+b) Some pets are not mammals.
+c) All pets are birds.
+d) Some birds are mammals.
+!b
+= The pets that are birds cannot be mammals.
+
+? Which statement is logically equivalent to "If you study, you will pass"?
+a) If you pass, you studied.
+b) If you do not study, you will not pass.
+c) If you do not pass, you did not study.
+d) You will pass only if you study.
+!c
+= The contrapositive is always equivalent. A and D are the converse; B is the inverse.
+
+? Either the lamp is broken or the outlet has no power. The lamp is not broken. Which must be true?
+a) The lamp is broken.
+b) The outlet has no power.
+c) Both are working.
+d) Nothing can be concluded.
+!b
+= One of the two must be true, and it is not the lamp.
+
+? Four books stand on a shelf. Science is to the left of Math. English is to the right of Math. History is immediately between Science and Math. Which book is third from the left?
+a) Science
+b) History
+c) Math
+d) English
+!c
+= Science, History, Math, English.
+
+? Introducing a woman, Ken says, "She is the wife of my father's only son." How is the woman related to Ken?
+a) His mother
+b) His sister
+c) His wife
+d) His aunt
+!c
+= Ken's father's only son is Ken himself, so she is Ken's wife.
+
+? In a code, ROSE is written SPTF. How is LILY written?
+a) MJMZ
+b) KHKX
+c) MJMY
+d) MKMZ
+!a
+= Each letter moves forward one place: L to M, I to J, L to M, Y to Z.
+
+? What is the smaller angle between the hour and minute hands of a clock at 3:30?
+a) 60°
+b) 75°
+c) 90°
+d) 105°
+!b
+= The minute hand is at 180°; the hour hand is halfway from 3 to 4, at 105°. 180 - 105 = 75°.
+
+@section abstract | Abstract reasoning | 480
+@gen A 12 4103
+
+@section gk | General knowledge | 480
+? In pre-colonial society, the lowest social class, made up of dependents and servants, was the
+a) maharlika
+b) timawa
+c) alipin
+d) datu
+!c
+= The alipin served the datu and the higher classes.
+
+? Islam reached the southern Philippines mainly through
+a) Spanish friars
+b) Arab and Malay traders and missionaries
+c) Chinese emperors
+d) Portuguese sailors
+!b
+= It arrived in the 14th century through traders and missionaries from the Malay world and beyond.
+
+? Diego Silang led a revolt against Spain in which region?
+a) Bohol
+b) Ilocos
+c) Cavite
+d) Pampanga
+!b
+= Ilocos, in 1762 to 1763; his wife Gabriela continued the fight after his death.
+
+? Who founded La Liga Filipina in 1892?
+a) Andres Bonifacio
+b) Jose Rizal
+c) Marcelo H. del Pilar
+d) Apolinario Mabini
+!b
+= Rizal founded it on July 3, 1892, shortly before his exile to Dapitan.
+
+? The Cry of Pugad Lawin in August 1896 marked
+a) the end of Spanish rule
+b) the start of the Philippine Revolution
+c) the founding of the Katipunan
+d) the signing of the Treaty of Paris
+!b
+= Katipuneros tore up their cedulas (tax certificates) to signal the start of the revolt.
+
+? Under the Pact of Biak-na-Bato (1897), Aguinaldo agreed to
+a) surrender to the Americans
+b) go into exile in Hong Kong in exchange for payment and promised reforms
+c) declare independence
+d) join the Spanish army
+!b
+= It was a truce; Aguinaldo and other leaders went to Hong Kong.
+
+? In what year did the Philippine-American War begin?
+a) 1896
+b) 1898
+c) 1899
+d) 1902
+!c
+= Fighting broke out on February 4, 1899.
+
+? The Jones Law of 1916 is known for
+a) granting immediate independence
+b) promising independence once a stable government was established and creating an elected Senate
+c) creating the Commonwealth
+d) declaring martial law
+!b
+= It replaced the appointed Philippine Commission with an elected Senate.
+
+? Who was vice president of the Commonwealth under Manuel L. Quezon?
+a) Manuel Roxas
+b) Sergio Osmena
+c) Jose P. Laurel
+d) Elpidio Quirino
+!b
+= Sergio Osmena became president when Quezon died in 1944.
+
+? The Battle of Manila in February and March 1945 was fought between
+a) Spanish and Filipino forces
+b) American and Filipino forces and Japanese forces
+c) British and Spanish forces
+d) Filipino and Chinese forces
+!b
+= The month-long battle destroyed much of the city and killed about 100,000 civilians.
+
+? Japan and the Philippines restored diplomatic relations in 1956 after signing
+a) a reparations agreement
+b) a free trade agreement
+c) a military alliance
+d) the Treaty of Paris
+!a
+= The 1956 reparations agreement opened the way to normal relations.
+
+? President Ramon Magsaysay died in 1957 in
+a) a plane crash in Cebu
+b) a typhoon in Leyte
+c) an assassination in Manila
+d) a car accident in Baguio
+!a
+= His plane crashed on Mount Manunggal, Cebu, in March 1957.
+
+? Which office investigates and prosecutes government officials accused of wrongdoing?
+a) Office of the Ombudsman
+b) Commission on Elections
+c) Department of Tourism
+d) Senate President
+!a
+= The Ombudsman, created by the 1987 Constitution.
+
+? The Chocolate Hills are in which province?
+a) Bohol
+b) Cebu
+c) Leyte
+d) Negros Oriental
+!a
+= Bohol. The hills turn brown in the dry season.
+
+? Vigan, a UNESCO World Heritage city, is in which province?
+a) Ilocos Norte
+b) Ilocos Sur
+c) La Union
+d) Pangasinan
+!b
+= Vigan is the capital of Ilocos Sur.
+
+? Which is the second-largest island in the Philippines?
+a) Samar
+b) Mindanao
+c) Negros
+d) Palawan
+!b
+= Mindanao, after Luzon.
+
+? The Treaty of Versailles (1919) formally ended which war?
+a) World War I
+b) World War II
+c) The Seven Years' War
+d) The Korean War
+!a
+= It ended World War I between the Allies and Germany.
+
+? Newton's first law of motion describes
+a) inertia
+b) gravity between planets
+c) action and reaction
+d) the speed of light
+!a
+= An object stays at rest or in uniform motion unless acted on by a force. Action and reaction is the third law.
+
+? Which country chairs ASEAN in 2027, after the Philippines?
+a) Malaysia
+b) Singapore
+c) Thailand
+d) Indonesia
+!b
+= The Philippines handed the chairship to Singapore at the 49th ASEAN Summit in November 2026.
+
+? What is the motto of Ateneo de Manila University?
+a) Veritas
+b) Lux in Domino
+c) Fides et Ratio
+d) Virtus in Scientia
+!b
+= "Lux in Domino" means "Light in the Lord."

@@ -1,0 +1,312 @@
+@set R1
+title: Reading I: science and social science
+section: reading
+secs: 60
+intro: Read the question stems first, then read the passage once, noting the point of each paragraph in two or three words. Answer from the passage, not from what you already know. Main-idea answers cover the whole passage; detail answers point to one line.
+
+@passage P-R1a The Philippine Eagle
+The Philippine eagle is among the largest and most powerful eagles in the world. Found only in the Philippines, it lives in the old-growth forests of Luzon, Samar, Leyte and Mindanao. It was once called the "monkey-eating eagle," but the name was misleading: monkeys are only part of its diet, which also includes flying lemurs, snakes, civets and large birds. In 1978 the government officially renamed it the Philippine eagle, and in 1995 it was declared the national bird.
+
+The eagle's greatest problem is how slowly it reproduces. A breeding pair raises a single chick about once every two years, and the young bird depends on its parents for well over a year. Each pair also needs a large territory of unbroken forest to hunt in. When forests are cut down for logging, farming or roads, pairs lose the space they need, and a population that grows this slowly cannot recover quickly from losses.
+
+Conservation groups have responded in several ways. Some breed eagles in captivity and release them into protected forests. Others work with upland communities, paying local people to guard nesting sites and teaching schoolchildren that the bird is worth more alive than dead. Scientists agree that captive breeding alone cannot save the species. Without large, protected forests, released eagles have nowhere to live.
+@endpassage
+
+? Which statement best expresses the main idea of the passage?
+a) The Philippine eagle mainly eats monkeys.
+b) The Philippine eagle is threatened mostly by slow breeding and forest loss, and saving it depends on protecting forests.
+c) Captive breeding has already saved the Philippine eagle.
+d) The Philippine eagle was declared the national bird in 1995.
+!b
+= B covers all three paragraphs. A is contradicted; D is only one detail; C is contradicted by the last paragraph.
+
+? According to the passage, why was the name "monkey-eating eagle" misleading?
+a) The eagle does not eat monkeys at all.
+b) Monkeys are only one part of a varied diet.
+c) The eagle lives only on Mindanao.
+d) Monkeys are not found in the Philippines.
+!b
+= The passage says monkeys are "only part of its diet," which also includes flying lemurs, snakes, civets and birds.
+
+? As used in the second paragraph, the word "unbroken" most nearly means
+a) undamaged by being dropped
+b) continuous
+c) newly planted
+d) obedient
+!b
+= "Unbroken forest" means forest that is continuous, not cut into pieces by logging, farms or roads.
+
+? It can be inferred from the passage that the loss of even a few adult eagles is serious because
+a) eagles are expensive to buy
+b) the population replaces its losses very slowly
+c) adult eagles teach chicks to hunt monkeys
+d) the eagle is the national bird
+!b
+= One chick every two years means losses are replaced slowly, as the end of paragraph 2 says.
+
+? The author mentions paying local people to guard nesting sites as an example of
+a) captive breeding
+b) working with communities to protect eagles
+c) why the eagle was renamed
+d) the eagle's diet
+!b
+= It appears in the sentence about groups that "work with upland communities."
+@endgroup
+
+@passage P-R1b Why Cities Run Hot
+On a summer afternoon, the center of a large city can be several degrees warmer than the farmland around it. Scientists call this the urban heat island effect. Its causes are mostly the materials cities are built from. Asphalt roads, concrete walls and dark roofs absorb sunlight during the day and release the stored heat slowly at night. Cars, air conditioners and factories add even more heat. Meanwhile, cities have fewer trees and less open soil, which normally cool the air as water evaporates from leaves and ground.
+
+The effect is more than a matter of comfort. Hotter nights make it harder for people to recover from daytime heat, and the elderly and outdoor workers are most at risk. Higher temperatures also raise electricity demand, because more people switch on fans and air conditioners. Ironically, those machines pump warm air outside, heating the streets further.
+
+Cities are trying several remedies. Planting trees along streets provides shade and cooling. Painting roofs white or light gray reflects sunlight instead of absorbing it. Some cities add parks, rooftop gardens or pavement that lets rainwater soak through. None of these is a complete cure, but together they can lower street temperatures noticeably.
+@endpassage
+
+? The passage is mainly concerned with
+a) explaining why cities are hotter than their surroundings and how the problem can be reduced
+b) arguing that air conditioners should be banned
+c) describing the history of a particular city
+d) comparing summer and winter weather
+!a
+= The passage explains the causes (paragraph 1), the effects (paragraph 2) and the remedies (paragraph 3).
+
+? According to the passage, trees and open soil help cool the air by
+a) blocking the wind
+b) releasing water through evaporation
+c) absorbing heat at night
+d) reflecting traffic noise
+!b
+= The first paragraph says they cool the air "as water evaporates from leaves and ground."
+
+? The word "Ironically" in the second paragraph introduces
+a) an outcome opposite to what the machines are meant to achieve
+b) a joke about electricity
+c) a new cause unrelated to the topic
+d) a solution to the problem
+!a
+= Air conditioners are meant to cool, but they heat the streets: the result runs against the purpose.
+
+? Which remedy works by reflecting sunlight?
+a) Planting street trees
+b) Building parks
+c) Painting roofs a light color
+d) Installing pavement that absorbs rainwater
+!c
+= The passage says white or light gray roofs reflect sunlight instead of absorbing it.
+
+? The author's attitude toward the remedies can best be described as
+a) dismissive
+b) cautiously hopeful
+c) completely enthusiastic
+d) angry
+!b
+= "None of these is a complete cure, but together they can lower street temperatures noticeably": positive, with limits.
+@endgroup
+
+@set R2
+title: Reading II: literature and humanities
+section: reading
+secs: 60
+intro: In a story, track who the narrator is, what changes, and how the narrator feels. Tone questions ask for the narrator's or author's attitude: look at word choice. In a humanities passage, separate facts from opinions and note where the author takes a side.
+
+@passage P-R2a The House in Batangas
+The house was smaller than Mara remembered. As a child she had thought its staircase went on forever, and that the mango tree in the yard touched the clouds. Now, at seventeen, she could see over the gate without standing on her toes.
+
+Her grandmother met her at the door, thinner but with the same quick laugh. "You've grown tall," Lola said, as if this were a mild accusation. She led Mara to the kitchen, where a pot of sinigang was already steaming, and set out two bowls without asking whether Mara was hungry.
+
+They ate slowly. Lola asked about school in Osaka, about the train Mara took every morning, about whether the Japanese really ate raw fish for breakfast. Mara answered in a mix of English and halting Tagalog, and twice Lola corrected her grammar with a tap on the wrist. Mara did not mind. Each correction felt less like a scolding than a door being held open.
+
+After dinner Mara walked out to the mango tree. Its trunk was rough under her palm, and the lowest branch, which she had never been able to reach, was now level with her shoulder. She pulled herself up and sat there until the lights came on in the house, listening to the radio inside and to her grandmother humming along, slightly off-key.
+@endpassage
+
+? The details about the staircase and the mango tree in the first paragraph mainly show that
+a) the house had been rebuilt
+b) Mara has grown up since her last visit
+c) the family has become poor
+d) Mara dislikes the house
+!b
+= Things seem smaller because Mara is now bigger; the next sentence about seeing over the gate confirms it.
+
+? Lola's remark "You've grown tall," said "as if this were a mild accusation," suggests that Lola is
+a) truly angry at Mara
+b) teasing Mara affectionately
+c) worried about Mara's health
+d) unable to recognize Mara
+!b
+= "Mild" and her "quick laugh" point to playful teasing, not real anger.
+
+? The narrator compares Lola's corrections to "a door being held open" to suggest that Mara
+a) feels embarrassed and wants to leave
+b) sees the corrections as a welcome invitation into her grandmother's language and culture
+c) thinks her grandmother is impatient
+d) wants to stop speaking Tagalog
+!b
+= The sentence before says "Mara did not mind"; a door held open is an invitation to come in.
+
+? Which detail best shows that Mara now belongs in a place she once could not reach?
+a) The pot of sinigang already steaming
+b) Mara reaching the branch she never could and sitting on it
+c) Lola asking about raw fish
+d) The radio playing in the house
+!b
+= The once-unreachable branch is now at shoulder level and she climbs it, a symbol of her new place.
+
+? The overall mood of the passage is best described as
+a) tense and fearful
+b) warm and reflective
+c) bitter and resentful
+d) humorous and silly
+!b
+= Shared food, gentle teasing and quiet reflection by the tree create a warm, thoughtful mood.
+@endgroup
+
+@passage P-R2b King of the Road
+Few objects say "Philippines" as loudly as the jeepney. Its story begins after World War II, when American forces left behind thousands of military jeeps. Filipino mechanics stretched the bodies, added benches along both sides and a roof, and turned the vehicles into cheap public transport. Over time, owners decorated them with chrome horses, painted landscapes, saints and family names, until each jeepney became a moving piece of folk art.
+
+For decades the jeepney has been the backbone of commuting in Philippine cities. Passengers flag one down anywhere along its route, pass their fare forward hand to hand, and call out "Para!" when they want to get off. The system is flexible and cheap, and it supports hundreds of thousands of drivers and operators.
+
+Yet the classic jeepney has serious drawbacks. Many units are decades old, run on diesel engines that pour out black smoke, and lack basic safety features. Since 2017 the national government has pushed a modernization program to replace old units with cleaner, safer vehicles, often requiring drivers to join cooperatives. Supporters say the change is overdue for public health and safety. Critics reply that new units cost far more than most drivers can afford, and that the program threatens livelihoods and a cultural icon. The debate is, in the end, about who should pay for progress.
+@endpassage
+
+? According to the passage, the first jeepneys were made from
+a) imported Japanese buses
+b) military jeeps left behind after World War II
+c) horse-drawn carriages
+d) new vehicles built in Manila factories
+!b
+= Paragraph 1 says they came from jeeps American forces left after World War II.
+
+? The author calls each decorated jeepney "a moving piece of folk art" in order to
+a) criticize its appearance
+b) emphasize its cultural and artistic value
+c) explain how its engine works
+d) argue that it should be placed in a museum
+!b
+= The phrase highlights the jeepney as an expression of popular culture and artistry.
+
+? Which of the following is presented as a drawback of the classic jeepney?
+a) Passengers can board anywhere on the route.
+b) Fares are passed hand to hand.
+c) Many units are old, polluting and lack safety features.
+d) It supports many drivers and operators.
+!c
+= Paragraph 3 lists age, diesel smoke and missing safety features as drawbacks. A, B and D are presented as strengths.
+
+? The author's treatment of the modernization debate is best described as
+a) one-sided in favor of the government
+b) one-sided in favor of the drivers
+c) balanced, presenting the views of both supporters and critics
+d) uninterested in either side
+!c
+= The passage gives the supporters' argument and the critics' reply without choosing one.
+
+? The last sentence suggests that the central question in the debate is
+a) whether jeepneys are beautiful
+b) how the costs of change should be shared
+c) when World War II ended
+d) which route each jeepney should follow
+!b
+= "Who should pay for progress" means who bears the cost of the change.
+@endgroup
+
+@set R3
+title: Reading III: Philippine history and culture
+section: reading
+secs: 60
+intro: These passages are close to general-knowledge topics, which is a trap: answer only from what the passage says. Inference questions ask what must be true based on the text, not what is merely possible.
+
+@passage P-R3a How Old Are the Rice Terraces?
+For generations, guidebooks told visitors that the rice terraces of Ifugao were about 2,000 years old. The figure appeared on postcards, in textbooks and in speeches, and few people questioned it. The terraces, carved into steep mountainsides in the Cordillera of northern Luzon, seemed so vast that only many centuries of labor could explain them. In 1995 UNESCO added the Rice Terraces of the Philippine Cordilleras to its World Heritage List.
+
+More recent archaeology has challenged the famous number. Excavations at sites in Ifugao, using radiocarbon dating of seeds and charcoal found in the terrace soil, suggest that some major terraces were built only a few centuries ago, around the time Spanish colonizers arrived in the lowlands. The researchers argue that people moved into the highlands to escape colonial control, and that terrace farming expanded quickly as the population grew.
+
+If the researchers are right, the terraces are no less remarkable. A history of rapid building in response to colonial pressure would make them a monument not only to engineering skill but also to resistance. It would also show that the Ifugao were not an unchanging, isolated people, as older accounts implied, but active participants in the history of the islands.
+@endpassage
+
+? The main purpose of the passage is to
+a) describe how rice is planted in the terraces
+b) explain a challenge to the traditional belief about the terraces' age and what it would mean
+c) argue that the terraces should be removed from the World Heritage List
+d) prove that the terraces are exactly 2,000 years old
+!b
+= Paragraph 1 states the old belief, paragraph 2 the new evidence and paragraph 3 its meaning.
+
+? According to the passage, the researchers dated the terraces by
+a) reading Spanish colonial records
+b) radiocarbon dating seeds and charcoal from terrace soil
+c) counting layers of rock
+d) interviewing village elders
+!b
+= Paragraph 2 says they used "radiocarbon dating of seeds and charcoal found in the terrace soil."
+
+? The phrase "the famous number" in the second paragraph refers to
+a) the year 1995
+b) the claim that the terraces are about 2,000 years old
+c) the number of terraces in Ifugao
+d) the population of the Cordillera
+!b
+= It points back to the 2,000-year figure described in the first paragraph.
+
+? The author would most likely agree that the newer view of the terraces
+a) makes them less impressive
+b) adds a story of resistance without making them less remarkable
+c) is certainly correct in every detail
+d) should not be taught in schools
+!b
+= Paragraph 3 says they would be "no less remarkable" and calls them a monument to resistance. "If the researchers are right" rules out C.
+
+? It can be inferred that older accounts portrayed the Ifugao as
+a) isolated and unchanging
+b) Spanish colonizers
+c) skilled sailors
+d) recent arrivals from Japan
+!a
+= The last sentence says the Ifugao were "not an unchanging, isolated people, as older accounts implied."
+@endgroup
+
+@passage P-R3b The Manila Galleons
+For 250 years, from 1565 to 1815, Spanish galleons sailed between Manila and Acapulco in Mexico. It was one of the longest-lasting trade routes in history. Chinese merchants brought silk, porcelain and spices to Manila, where they were loaded onto the galleons. In Acapulco, the cargo was exchanged for Mexican silver, which flowed back across the Pacific and into China, where silver was in high demand.
+
+The voyages were brutal. The eastward crossing to Acapulco could take four to six months, following winds far to the north. Sailors faced storms, scurvy and starvation, and a galleon lost at sea could ruin investors in Manila overnight. Still, the profits were so large that the Spanish crown had to limit the number of ships allowed to sail each year.
+
+The galleons carried more than goods. Plants such as corn, cacao and chili peppers reached the Philippines from the Americas, and Mexican words entered local languages. Some Filipino sailors settled in Mexico. When the trade ended in 1815, partly because of Mexico's war of independence, it left behind a shared history that still connects the two countries.
+@endpassage
+
+? Which title best fits the passage?
+a) Silver Mining in Mexico
+b) A Pacific Trade Route and Its Lasting Effects
+c) How to Build a Galleon
+d) The Life of a Chinese Merchant
+!b
+= The passage covers the trade, its dangers and its cultural legacy.
+
+? According to the passage, Mexican silver ended up largely in
+a) Spain
+b) Japan
+c) China
+d) Indonesia
+!c
+= Paragraph 1 says silver flowed back across the Pacific "and into China, where silver was in high demand."
+
+? Why did the Spanish crown limit the number of galleons each year, according to the passage?
+a) The ships were too dangerous.
+b) The trade was very profitable.
+c) There were too few sailors.
+d) Mexico demanded it.
+!b
+= The passage links the limit to the trade's large profits ("the profits were so large that...").
+
+? The word "brutal" in the second paragraph most nearly means
+a) violent toward people
+b) extremely harsh
+c) short and quick
+d) illegal
+!b
+= The details that follow (months at sea, storms, scurvy, starvation) describe extremely harsh conditions.
+
+? Which statement is supported by the third paragraph?
+a) The galleon trade affected only the economy.
+b) The trade brought plants and words from the Americas to the Philippines.
+c) The trade ended because of a typhoon.
+d) No Filipinos ever reached Mexico.
+!b
+= Corn, cacao, chili peppers and Mexican words reached the Philippines. The paragraph contradicts A, C and D.

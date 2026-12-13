@@ -1,0 +1,681 @@
+@set L1
+title: Syllogisms and conditional statements
+section: logic
+secs: 50
+intro: Draw circles (Venn diagrams) for "all," "some" and "no." A conclusion must be true in every possible drawing, not just likely. For "If P then Q": if Q is false, P is false (valid). If Q is true, nothing follows about P (a common trap).
+
+? All Ateneans are students. Some students are athletes. Which conclusion must be true?
+a) Some Ateneans are athletes.
+b) All athletes are students.
+c) All students are Ateneans.
+d) None of these must be true.
+!d
+= The athletes might be students who are not Ateneans, so A is not certain. B and C reverse the statements.
+
+? All squares are rectangles. All rectangles have four sides. Which conclusion must be true?
+a) All squares have four sides.
+b) All four-sided figures are squares.
+c) Some rectangles are not squares.
+d) No square is a rectangle.
+!a
+= Squares sit inside rectangles, which sit inside four-sided figures. C may be true, but it does not follow from the two statements.
+
+? No fish are mammals. All whales are mammals. Which conclusion must be true?
+a) Some whales are fish.
+b) No whales are fish.
+c) All mammals are whales.
+d) Some fish are whales.
+!b
+= Whales are inside the mammal circle, which does not touch the fish circle.
+
+? If it rains, the game is canceled. The game was not canceled. Which must be true?
+a) It rained.
+b) It did not rain.
+c) The game was played indoors.
+d) Nothing can be concluded.
+!b
+= If it had rained, the game would have been canceled. It was not canceled, so it did not rain.
+
+? If it rains, the game is canceled. The game was canceled. Which must be true?
+a) It rained.
+b) It did not rain.
+c) The game may have been canceled for another reason; whether it rained is unknown.
+d) It will rain tomorrow.
+!c
+= "If P then Q" does not mean "if Q then P." Something other than rain could have canceled the game.
+
+? Some teachers are musicians. All musicians are creative. Which must be true?
+a) All teachers are creative.
+b) Some teachers are creative.
+c) All creative people are musicians.
+d) No teacher is creative.
+!b
+= The teachers who are musicians must be creative, so at least some teachers are creative.
+
+? Only members may vote. Rina voted. Which must be true?
+a) Rina is a member.
+b) All members voted.
+c) Rina is not a member.
+d) Rina is the president.
+!a
+= "Only members may vote" means anyone who votes is a member.
+
+? All of Kenji's friends speak Japanese. Maria speaks Japanese. Which must be true?
+a) Maria is Kenji's friend.
+b) Maria is not Kenji's friend.
+c) Maria is Japanese.
+d) It cannot be determined whether Maria is Kenji's friend.
+!d
+= Many people outside Kenji's friends may also speak Japanese.
+
+? Which statement means the opposite (negation) of "All students passed the exam"?
+a) No student passed the exam.
+b) At least one student did not pass the exam.
+c) Some students passed the exam.
+d) All students failed the exam.
+!b
+= To make "all passed" false, only one student needs to fail.
+
+? If A is true, then B is true. If B is true, then C is true. A is true. Which must be true?
+a) Only B
+b) Only C
+c) Both B and C
+d) Neither B nor C
+!c
+= A gives B, and B gives C.
+
+@set L2
+title: Arrangement, ranking, relations, directions, coding
+section: logic
+secs: 60
+intro: Always draw it: a line for rankings, a circle for round tables, a mini family tree for relations, a compass for directions. Write the fixed facts first, then place the rest.
+
+? Five students stand in a line facing forward. D is ahead of A. A is ahead of B. C is behind B. E is behind C. Who is in the middle?
+a) A
+b) B
+c) C
+d) D
+!b
+= The order from front is D, A, B, C, E, so B is third.
+
+? Ana is taller than Bea. Bea is taller than Cris. Dina is taller than Ana. Who is the shortest?
+a) Ana
+b) Bea
+c) Cris
+d) Dina
+!c
+= From tallest: Dina, Ana, Bea, Cris.
+
+? Pointing to a man, Liza says, "He is the son of my mother's only brother." How is the man related to Liza?
+a) Brother
+b) Cousin
+c) Uncle
+d) Nephew
+!b
+= Her mother's brother is Liza's uncle, and the uncle's son is her cousin.
+
+? A's father is B's son. How is B related to A?
+a) Parent
+b) Grandparent
+c) Uncle or aunt
+d) Sibling
+!b
+= B is the parent of A's father, so B is A's grandparent.
+
+? In a code, CAT is written DBU. How is DOG written in the same code?
+a) EPH
+b) CNF
+c) EPG
+d) FQI
+!a
+= Each letter moves forward one place: D to E, O to P, G to H.
+
+? In a code, MANGO is written NBOHP. How is APPLE written?
+a) BQQMF
+b) ZOOKD
+c) BQQLF
+d) BPPMF
+!a
+= Each letter moves forward one place: A to B, P to Q, P to Q, L to M, E to F.
+
+? P, Q, R and S sit at a square table, one on each side, all facing the center. P sits opposite Q, and R sits immediately to P's right. Who sits opposite R?
+a) P
+b) Q
+c) S
+d) It cannot be determined.
+!c
+= P and Q take two opposite seats, so R and S take the other two, which face each other.
+
+? Lito walks 5 km north, turns right and walks 3 km, then turns right again and walks 5 km. Where is he now from his starting point?
+a) 3 km west
+b) 3 km east
+c) 5 km south
+d) At the starting point
+!b
+= North 5, east 3, south 5: he ends 3 km east of the start.
+
+? If the day before yesterday was Thursday, what day is tomorrow?
+a) Friday
+b) Saturday
+c) Sunday
+d) Monday
+!c
+= Day before yesterday Thursday, yesterday Friday, today Saturday, tomorrow Sunday.
+
+? In a row of 30 students, Ken is 12th from the left. What is his position from the right?
+a) 17th
+b) 18th
+c) 19th
+d) 20th
+!c
+= Position from the right = 30 - 12 + 1 = 19.
+
+@set G1
+title: Philippine history: before 1521 to 1898
+section: gk
+secs: 20
+intro: Answer fast; general-knowledge items cannot be reasoned out. Study the timeline in the plan first, then drill. After the set, write every missed fact on a flashcard.
+
+? What is the oldest known written document found in the Philippines?
+a) Laguna Copperplate Inscription
+b) Code of Kalantiaw
+c) Doctrina Christiana
+d) Boxer Codex
+!a
+= The Laguna Copperplate Inscription is dated 900 AD. The Code of Kalantiaw was shown to be a hoax.
+
+? In pre-colonial society, the leader of a barangay was called the
+a) sultan
+b) datu
+c) babaylan
+d) timawa
+!b
+= The datu led the barangay. The babaylan was a spiritual leader; timawa were free commoners.
+
+? What was the name of the pre-colonial writing system used in Luzon and the Visayas?
+a) Kanji
+b) Baybayin
+c) Sanskrit
+d) Jawi
+!b
+= Baybayin is a syllabic script; each character stands for a syllable.
+
+? Who defeated Ferdinand Magellan at the Battle of Mactan in 1521?
+a) Rajah Humabon
+b) Lapulapu
+c) Rajah Sulayman
+d) Diego Silang
+!b
+= Lapulapu, chief of Mactan, defeated Magellan's forces on April 27, 1521.
+
+? Who named the islands "Las Islas Filipinas" in honor of Prince Philip of Spain?
+a) Miguel Lopez de Legazpi
+b) Ruy Lopez de Villalobos
+c) Ferdinand Magellan
+d) Andres de Urdaneta
+!b
+= Villalobos gave the name in 1543; Prince Philip later became King Philip II.
+
+? Miguel Lopez de Legazpi established the first permanent Spanish settlement in 1565 in
+a) Manila
+b) Cebu
+c) Iloilo
+d) Vigan
+!b
+= Legazpi settled Cebu in 1565 and moved the capital to Manila in 1571.
+
+? The galleon trade linked Manila with which port?
+a) Seville
+b) Acapulco
+c) Lima
+d) Macau
+!b
+= Galleons sailed between Manila and Acapulco, Mexico, from 1565 to 1815.
+
+? Which was the longest revolt against Spanish rule?
+a) Silang revolt
+b) Dagohoy revolt
+c) Hermano Pule revolt
+d) Cavite Mutiny
+!b
+= Francisco Dagohoy's revolt in Bohol lasted from 1744 to 1829, about 85 years.
+
+? "Gomburza" refers to
+a) three Katipunan founders
+b) three priests executed in 1872
+c) three Spanish governors
+d) three provinces that first revolted
+!b
+= Fathers Mariano Gomez, Jose Burgos and Jacinto Zamora were executed on February 17, 1872.
+
+? Who founded the Katipunan in 1892?
+a) Jose Rizal
+b) Andres Bonifacio
+c) Emilio Aguinaldo
+d) Apolinario Mabini
+!b
+= Bonifacio founded the Katipunan on July 7, 1892, the night Rizal's arrest became known.
+
+? What was Jose Rizal's first novel?
+a) El Filibusterismo
+b) Noli Me Tangere
+c) Florante at Laura
+d) Mi Ultimo Adios
+!b
+= Noli Me Tangere (1887) came first; El Filibusterismo followed in 1891. Mi Ultimo Adios is a poem.
+
+? Where was Philippine independence declared on June 12, 1898?
+a) Malolos, Bulacan
+b) Kawit, Cavite
+c) Biak-na-Bato, Bulacan
+d) Intramuros, Manila
+!b
+= Aguinaldo declared independence from his house in Kawit, Cavite.
+
+@set G2
+title: Philippine history: 1898 to today
+section: gk
+secs: 20
+intro: Focus on firsts, dates that became holidays, and the order of presidents. Link the Japanese occupation (1942 to 1945) to what she already knows from Japanese history class.
+
+? Which treaty transferred the Philippines from Spain to the United States?
+a) Treaty of Manila
+b) Treaty of Paris (1898)
+c) Treaty of Tordesillas
+d) Treaty of Versailles
+!b
+= Signed December 10, 1898; the US paid Spain $20 million.
+
+? Who is known as the "Brains of the Revolution"?
+a) Emilio Jacinto
+b) Apolinario Mabini
+c) Antonio Luna
+d) Marcelo H. del Pilar
+!b
+= Mabini, also called the "Sublime Paralytic," advised Aguinaldo. Jacinto was the "Brains of the Katipunan."
+
+? Who was the first president of the Commonwealth of the Philippines?
+a) Sergio Osmena
+b) Manuel L. Quezon
+c) Manuel Roxas
+d) Jose P. Laurel
+!b
+= Quezon took office on November 15, 1935, with Osmena as vice president.
+
+? Which US law set a 10-year transition to Philippine independence?
+a) Jones Law
+b) Tydings-McDuffie Act
+c) Bell Trade Act
+d) Philippine Organic Act
+!b
+= The Tydings-McDuffie Act of 1934 created the Commonwealth and the 10-year transition.
+
+? Araw ng Kagitingan (Day of Valor) on April 9 commemorates
+a) the fall of Bataan in 1942
+b) the landing at Leyte in 1944
+c) the Battle of Mactan
+d) the end of World War II
+!a
+= Bataan fell on April 9, 1942, followed by the Bataan Death March.
+
+? Who was president of the Japanese-sponsored Second Philippine Republic?
+a) Manuel L. Quezon
+b) Jose P. Laurel
+c) Elpidio Quirino
+d) Benigno Aquino Sr.
+!b
+= Laurel led the Second Republic from 1943 to 1945.
+
+? On what date did the United States recognize Philippine independence?
+a) June 12, 1898
+b) July 4, 1946
+c) November 15, 1935
+d) February 25, 1986
+!b
+= July 4, 1946; Manuel Roxas was the first president of the Third Republic.
+
+? Which president moved Independence Day from July 4 to June 12?
+a) Ramon Magsaysay
+b) Diosdado Macapagal
+c) Carlos P. Garcia
+d) Ferdinand Marcos
+!b
+= Macapagal made the change in 1962.
+
+? Martial law in 1972 was declared through Proclamation No.
+a) 1017
+b) 1081
+c) 1986
+d) 1172
+!b
+= Proclamation No. 1081 was signed by Ferdinand Marcos and dated September 21, 1972.
+
+? What event in February 1986 ended the Marcos government?
+a) EDSA People Power Revolution
+b) Cavite Mutiny
+c) Battle of Manila
+d) First Quarter Storm
+!a
+= The EDSA People Power Revolution took place February 22 to 25, 1986. The First Quarter Storm was a 1970 student protest movement.
+
+? Who was the first woman president of the Philippines?
+a) Gloria Macapagal Arroyo
+b) Corazon Aquino
+c) Imelda Marcos
+d) Miriam Defensor Santiago
+!b
+= Corazon Aquino became president in 1986.
+
+? Which volcano's 1991 eruption was one of the largest of the 20th century?
+a) Mayon
+b) Taal
+c) Pinatubo
+d) Kanlaon
+!c
+= Mount Pinatubo erupted on June 15, 1991.
+
+@set G3
+title: Government, geography and national symbols
+section: gk
+secs: 20
+intro: Government numbers come from the 1987 Constitution. Memorize the table in the plan: terms, number of officials, minimum ages.
+
+? Under the 1987 Constitution, the President serves
+a) two 4-year terms
+b) one 6-year term with no reelection
+c) one 4-year term with one reelection
+d) a 5-year term
+!b
+= The President is elected for a single 6-year term and cannot run again.
+
+? How many senators does the Philippine Senate have?
+a) 12
+b) 24
+c) 30
+d) 48
+!b
+= 24 senators, elected nationwide; half are elected every 3 years.
+
+? How many justices sit on the Supreme Court?
+a) 9
+b) 12
+c) 15
+d) 24
+!c
+= The Chief Justice and 14 Associate Justices.
+
+? Which constitutional commission runs elections?
+a) Commission on Audit
+b) Civil Service Commission
+c) Commission on Elections
+d) Commission on Human Rights
+!c
+= COMELEC administers elections.
+
+? What is the highest mountain in the Philippines?
+a) Mount Pulag
+b) Mount Apo
+c) Mount Mayon
+d) Mount Banahaw
+!b
+= Mount Apo in Mindanao. Mount Pulag is the highest in Luzon.
+
+? What is the largest lake in the Philippines?
+a) Lake Taal
+b) Lake Lanao
+c) Laguna de Bay
+d) Lake Sebu
+!c
+= Laguna de Bay, southeast of Metro Manila.
+
+? How many rays does the sun on the Philippine flag have?
+a) 3
+b) 7
+c) 8
+d) 12
+!c
+= Eight rays, for the first eight provinces to revolt against Spain.
+
+? What is the national bird of the Philippines?
+a) Maya
+b) Philippine eagle
+c) Kingfisher
+d) Hornbill
+!b
+= The Philippine eagle was declared the national bird in 1995.
+
+? Who composed the music of the Philippine national anthem?
+a) Jose Palma
+b) Julian Felipe
+c) Lucio San Pedro
+d) Nicanor Abelardo
+!b
+= Julian Felipe composed the music in 1898; Jose Palma wrote the original Spanish lyrics.
+
+? The Banaue Rice Terraces are in which province?
+a) Benguet
+b) Ifugao
+c) Mountain Province
+d) Abra
+!b
+= Banaue is in Ifugao.
+
+? What is the longest river in the Philippines?
+a) Pasig River
+b) Cagayan River
+c) Agusan River
+d) Pampanga River
+!b
+= The Cagayan River in northern Luzon.
+
+? What is the minimum age to become a senator?
+a) 25
+b) 30
+c) 35
+d) 40
+!c
+= 35 years old, natural-born, able to read and write, and a resident for at least 2 years.
+
+@set G4
+title: World history and geography
+section: gk
+secs: 20
+intro: Anchor dates by century and connect them: 1517 Reformation, 1776 US independence, 1789 French Revolution, 1868 Meiji Restoration, 1914 and 1939 world wars. Capitals that are not the largest city are favorite test items.
+
+? In what year did World War II end?
+a) 1918
+b) 1939
+c) 1945
+d) 1950
+!c
+= Japan surrendered in August 1945, after the atomic bombings of Hiroshima and Nagasaki.
+
+? What is the capital of Australia?
+a) Sydney
+b) Melbourne
+c) Canberra
+d) Perth
+!c
+= Canberra, not the larger cities of Sydney or Melbourne.
+
+? Which is the largest ocean?
+a) Atlantic
+b) Indian
+c) Arctic
+d) Pacific
+!d
+= The Pacific, which also borders both Japan and the Philippines.
+
+? Who posted the 95 Theses in 1517, starting the Protestant Reformation?
+a) John Calvin
+b) Martin Luther
+c) Henry VIII
+d) Erasmus
+!b
+= Martin Luther, in Wittenberg, Germany.
+
+? In what year did the French Revolution begin?
+a) 1776
+b) 1789
+c) 1815
+d) 1848
+!b
+= It began with the storming of the Bastille in 1789.
+
+? In what year did the Meiji Restoration begin in Japan?
+a) 1603
+b) 1853
+c) 1868
+d) 1912
+!c
+= 1868 restored imperial rule and began Japan's rapid modernization.
+
+? ASEAN was founded in 1967 in which city?
+a) Manila
+b) Jakarta
+c) Bangkok
+d) Kuala Lumpur
+!c
+= The Bangkok Declaration was signed on August 8, 1967.
+
+? Where are the headquarters of the United Nations?
+a) Geneva
+b) New York
+c) Paris
+d) Washington, D.C.
+!b
+= New York City. Geneva hosts other UN offices.
+
+? In what year did the Berlin Wall fall?
+a) 1961
+b) 1985
+c) 1989
+d) 1991
+!c
+= November 1989. The Soviet Union dissolved in 1991.
+
+? What is the capital of Canada?
+a) Toronto
+b) Ottawa
+c) Vancouver
+d) Montreal
+!b
+= Ottawa, not the larger Toronto.
+
+? Who was the first person to walk on the Moon?
+a) Yuri Gagarin
+b) Buzz Aldrin
+c) Neil Armstrong
+d) John Glenn
+!c
+= Neil Armstrong, in July 1969. Gagarin was the first human in space (1961).
+
+? The Silk Road was a network of trade routes linking
+a) China with the Mediterranean world
+b) Japan with the Americas
+c) Africa with Australia
+d) Spain with Mexico
+!a
+= It carried silk and other goods between China and the Mediterranean.
+
+@set G5
+title: Science, arts and current events
+section: gk
+secs: 20
+intro: General knowledge also covers basic science and Filipino arts. Current events cannot be predicted, so keep up with 10 minutes of Philippine news each day; these items cover 2025 and 2026.
+
+? What is the chemical symbol for sodium?
+a) S
+b) So
+c) Na
+d) Sd
+!c
+= Na, from its Latin name natrium.
+
+? Which organelle produces most of a cell's energy?
+a) Nucleus
+b) Mitochondrion
+c) Ribosome
+d) Chloroplast
+!b
+= Mitochondria release energy from food through cellular respiration.
+
+? Which planet is closest to the Sun?
+a) Venus
+b) Mars
+c) Mercury
+d) Earth
+!c
+= Mercury.
+
+? Plants take in which gas for photosynthesis?
+a) Oxygen
+b) Nitrogen
+c) Carbon dioxide
+d) Hydrogen
+!c
+= Plants use carbon dioxide and water, with sunlight, to make sugar and release oxygen.
+
+? Who painted the Spoliarium, which won a gold medal in Madrid in 1884?
+a) Felix Resurreccion Hidalgo
+b) Juan Luna
+c) Fernando Amorsolo
+d) Botong Francisco
+!b
+= Juan Luna. It hangs in the National Museum of Fine Arts in Manila.
+
+? Who wrote the narrative poem "Florante at Laura"?
+a) Jose Rizal
+b) Francisco Balagtas
+c) Nick Joaquin
+d) Marcelo H. del Pilar
+!b
+= Francisco Balagtas, in the 19th century.
+
+? Who was named the first National Artist of the Philippines in 1972?
+a) Fernando Amorsolo
+b) Nick Joaquin
+c) Lucio San Pedro
+d) Lea Salonga
+!a
+= Fernando Amorsolo, the painter known for sunlit rural scenes.
+
+? Which country chaired ASEAN in 2026?
+a) Malaysia
+b) Philippines
+c) Singapore
+d) Myanmar
+!b
+= The Philippines chaired ASEAN in 2026 under the theme "Navigating Our Future, Together." Singapore chairs in 2027.
+
+? Which country became ASEAN's 11th member in 2025?
+a) Papua New Guinea
+b) Timor-Leste
+c) Sri Lanka
+d) Bangladesh
+!b
+= Timor-Leste was admitted in October 2025.
+
+? Which country won the 2026 FIFA World Cup?
+a) Argentina
+b) France
+c) Spain
+d) Brazil
+!c
+= Spain beat Argentina 1-0 in extra time in the final in New Jersey, its second title after 2010.
+
+? Pope Leo XIV, elected in 2025, is the first pope from which country?
+a) Italy
+b) Philippines
+c) United States
+d) Argentina
+!c
+= Pope Leo XIV, born in Chicago, is the first pope from the United States.
+
+? What is the unit of electrical resistance?
+a) Volt
+b) Ampere
+c) Ohm
+d) Watt
+!c
+= The ohm. Volts measure voltage, amperes current, watts power.

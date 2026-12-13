@@ -1,0 +1,698 @@
+@set E1
+title: Error identification I: agreement, pronouns, verbs
+section: english
+secs: 30
+intro: Read the whole sentence, then test each underlined part on its own. Find the subject and its verb first; ignore phrases between them. Choose E only when all four parts are correct.
+
+?e The number of applicants who {A|takes} the ACET {B|has increased} {C|every} year {D|since} 2022.
+!A
+= "Who" refers to "applicants" (plural), so the verb must be "take." "The number ... has increased" is correct: "the number" is singular.
+
+?e Neither the teacher nor the students {A|was} {B|aware} that the fire drill {C|had been} {D|rescheduled}.
+!A
+= With "neither ... nor," the verb agrees with the nearer subject, "students," so it should be "were."
+
+?e Each of the scholars {A|are expected} to {B|submit} {C|his or her} report {D|by} Friday.
+!A
+= "Each" is singular; "of the scholars" is only a phrase in between. Correct: "is expected."
+
+?e Between you and {A|I}, the {B|results} of the survey {C|were} {D|surprising}.
+!A
+= "Between" is a preposition, so it takes the object pronoun: "between you and me."
+
+?e When she {A|arrived} at Narita, she realized that she {B|forgot} her passport {C|in} the taxi {D|that} had brought her.
+!B
+= Forgetting happened before realizing, so it needs the past perfect: "had forgotten."
+
+?e The committee {A|has} {B|finally} reached {C|its} decision {D|after} weeks of debate.
+!E
+= "Committee" acts as one unit here, so "has" and "its" are both correct. No error.
+
+?e Mathematics, along with physics and chemistry, {A|are} {B|required} for students {C|who} plan to {D|major} in engineering.
+!A
+= The subject is "Mathematics" (singular, like "news"). "Along with ..." does not make it plural: "is required."
+
+?e If I {A|was} the class president, I {B|would} {C|propose} a longer {D|lunch break}.
+!A
+= An imagined, contrary-to-fact situation uses the subjunctive "were": "If I were the class president."
+
+?e My brother and {A|myself} {B|have been} {C|studying} Japanese {D|for} six years.
+!A
+= "Myself" is only used when "I" already appears as the subject. The subject here needs "I": "My brother and I."
+
+?e Last summer my family {A|travels} to Cebu, where we {B|visited} Magellan's Cross {C|for the} first time {D|ever}.
+!A
+= "Last summer" sets the past tense, and "visited" is past, so "travels" must be "traveled."
+
+@set E2
+title: Error identification II: modifiers, parallelism, word choice
+section: english
+secs: 30
+intro: These errors hide in structure, not in single words. Check lists for parallel form, opening phrases for who is doing the action, comparisons for "more/most," and commonly confused words.
+
+?e She enjoys {A|swimming}, {B|hiking}, and {C|to ride} her bicycle {D|on weekends}.
+!C
+= Items in a list must share one form: "swimming, hiking, and riding."
+
+?e {A|Walking} to school, {B|the rain} {C|soaked} my {D|new} shoes.
+!B
+= The opening phrase describes whoever is walking, and the rain cannot walk. The subject should be a person: "Walking to school, I was soaked..."
+
+?e Of the two proposals, the second is {A|the most} {B|practical} {C|because} it costs {D|less}.
+!A
+= Comparing two things uses the comparative: "the more practical."
+
+?e The new policy will {A|effect} every student {B|who} {C|lives} in the {D|dormitory}.
+!A
+= "Affect" is the verb meaning "to influence"; "effect" is usually the noun meaning "result."
+
+?e Her score was higher {A|than} {B|anyone} {C|else} in the class {D|this year}.
+!B
+= This compares a score with a person. It should compare scores: "higher than anyone else's."
+
+?e The city is {A|famous} {B|for} its festivals, {C|which} attract tourists from {D|all over} Asia.
+!E
+= "Famous for," "which" after a comma, and "all over Asia" are all correct. No error.
+
+?e He is {A|capable} {B|to finish} the project {C|before} the {D|deadline}.
+!B
+= The idiom is "capable of" + -ing: "capable of finishing."
+
+?e The reason she was late {A|is} {B|because} the train {C|was} delayed {D|by} an hour.
+!B
+= "The reason ... is because" says the same thing twice. Standard form: "The reason ... is that."
+
+?e {A|Less} students {B|signed up} for the trip {C|than} the teachers {D|had expected}.
+!A
+= Use "fewer" with things you can count (students) and "less" with amounts (water, time).
+
+?e The professor asked us to {A|carefully} review our notes, {B|to complete} the exercises, and {C|submitting} the answers {D|online}.
+!C
+= The list is built on "to + verb": "to review ..., to complete ..., and to submit." "Submitting" breaks the pattern.
+
+@set E3
+title: Sentence improvement
+section: english
+secs: 35
+intro: Choice A always repeats the original. Name the problem first (dangling modifier, run-on, agreement, wordiness), then pick the shortest choice that fixes only that problem without changing the meaning.
+
+? Having finished the exam early, <u>the proctor allowed Mika to leave</u>.
+a) the proctor allowed Mika to leave
+b) Mika was allowed by the proctor to leave
+c) Mika being allowed to leave
+d) leaving was allowed for Mika
+!b
+= Mika finished the exam, so "Mika" must come right after the opening phrase. Choice C is not a complete sentence.
+
+? The festival was <u>colorful, it attracted</u> thousands of visitors.
+a) colorful, it attracted
+b) colorful; it attracted
+c) colorful it attracted
+d) colorful, and attracting
+!b
+= Two complete sentences cannot be joined by a comma alone (a comma splice). A semicolon joins them correctly.
+
+? Neither of the twins <u>want</u> to study abroad.
+a) want
+b) wants
+c) are wanting
+d) have wanted
+!b
+= "Neither" is singular, so the verb is "wants."
+
+? The teacher, along with her students, <u>were invited</u> to the ceremony.
+a) were invited
+b) was invited
+c) have been invited
+d) are invited
+!b
+= The subject is "the teacher" (singular). The phrase "along with her students" does not change the verb.
+
+? She is <u>more taller</u> than her sister.
+a) more taller
+b) most tall
+c) taller
+d) much more tall
+!c
+= "Taller" already means "more tall." Using both is a double comparative.
+
+? <u>Because it was raining, so the game</u> was postponed.
+a) Because it was raining, so the game
+b) Because it was raining, the game
+c) It was raining, because the game
+d) Since it was raining, so the game
+!b
+= Use "because" or "so," never both in one sentence.
+
+? <u>The book that I borrowed it</u> from the library is overdue.
+a) The book that I borrowed it
+b) The book that I borrowed
+c) The book I borrowed it
+d) The book which I borrowed it
+!b
+= "That" already stands for the book, so the extra "it" must go.
+
+? If he <u>would have studied</u>, he would have passed.
+a) would have studied
+b) had studied
+c) studied
+d) has studied
+!b
+= A past condition that did not happen uses "had" + past participle in the if-clause.
+
+? Reading improves vocabulary, sharpens focus, <u>and it also reduces stress</u>.
+a) and it also reduces stress
+b) and reduces stress
+c) and reducing stress
+d) also stress is reduced
+!b
+= Keep the list parallel: "improves..., sharpens..., and reduces...."
+
+? The scholarship is awarded to <u>whomever submits</u> the best essay.
+a) whomever submits
+b) whoever submits
+c) whomever submit
+d) who submit
+!b
+= The pronoun is the subject of "submits," so it must be "whoever." The whole clause is the object of "to."
+
+@set E4
+title: Verbal analogies I: the main relationships
+section: english
+secs: 30
+intro: Turn the first pair into a sentence ("A doctor works in a hospital"), then test each choice with exactly the same sentence. Common relationships: worker and workplace, worker and tool, part and whole, degree (mild to strong), tool and use, cause and effect, young and adult, synonym, antonym, capital and country.
+
+? DOCTOR : HOSPITAL :: TEACHER : ____
+a) student
+b) school
+c) lesson
+d) chalk
+!b
+= A doctor works in a hospital; a teacher works in a school.
+
+? PETAL : FLOWER :: PAGE : ____
+a) book
+b) word
+c) paper
+d) ink
+!a
+= A petal is part of a flower; a page is part of a book.
+
+? HAPPY : ECSTATIC :: ANGRY : ____
+a) calm
+b) annoyed
+c) furious
+d) sad
+!c
+= Ecstatic is extremely happy; furious is extremely angry. "Annoyed" goes the wrong way (milder).
+
+? SCISSORS : CUT :: BROOM : ____
+a) clean
+b) sweep
+c) dust
+d) floor
+!b
+= Scissors are used to cut; a broom is used to sweep. "Clean" is too broad.
+
+? DROUGHT : FAMINE :: FLOOD : ____
+a) rain
+b) evacuation
+c) river
+d) cloud
+!b
+= A drought can cause famine; a flood can cause evacuation. "Rain" is a trap: it causes a flood, which reverses the order.
+
+? COWARD : BRAVERY :: LIAR : ____
+a) honesty
+b) deceit
+c) truth
+d) fear
+!a
+= A coward lacks bravery; a liar lacks honesty. Both are personal qualities.
+
+? CARPENTER : HAMMER :: SURGEON : ____
+a) hospital
+b) scalpel
+c) patient
+d) operation
+!b
+= A carpenter's tool is a hammer; a surgeon's tool is a scalpel.
+
+? PUPPY : DOG :: KITTEN : ____
+a) cat
+b) mouse
+c) lion
+d) pet
+!a
+= A puppy is a young dog; a kitten is a young cat.
+
+? ARID : DRY :: FRIGID : ____
+a) hot
+b) wet
+c) cold
+d) windy
+!c
+= Arid means dry; frigid means cold. The pair are synonyms.
+
+? MANILA : PHILIPPINES :: TOKYO : ____
+a) Osaka
+b) Japan
+c) Kyoto
+d) Asia
+!b
+= Manila is the capital of the Philippines; Tokyo is the capital of Japan.
+
+@set E5
+title: Verbal analogies II: harder pairs
+section: english
+secs: 35
+intro: Some items ask you to choose a whole pair. Make your sentence as specific as possible: "a shepherd looks after a flock" is better than "a shepherd is related to a flock." If two choices fit, make the sentence more precise.
+
+? SHEPHERD : FLOCK :: ____
+a) teacher : class
+b) pilot : airplane
+c) actor : audience
+d) author : book
+!a
+= A shepherd looks after a group (flock); a teacher looks after a group (class). A pilot operates a machine, which is a different relationship.
+
+? ILLEGIBLE : READ :: INAUDIBLE : ____
+a) see
+b) hear
+c) speak
+d) touch
+!b
+= Something illegible cannot be read; something inaudible cannot be heard.
+
+? PRUDENT : RASH :: FRUGAL : ____
+a) thrifty
+b) wasteful
+c) poor
+d) careful
+!b
+= Prudent and rash are opposites; frugal and wasteful are opposites. "Thrifty" is a synonym trap.
+
+? MAP : ATLAS :: ____
+a) word : dictionary
+b) brush : painter
+c) key : lock
+d) river : ocean
+!a
+= An atlas is a book that collects maps; a dictionary is a book that collects words.
+
+? ARCHIPELAGO : ISLAND :: CONSTELLATION : ____
+a) sky
+b) star
+c) galaxy
+d) planet
+!b
+= An archipelago is a group of islands; a constellation is a group of stars.
+
+? NOVICE : EXPERT :: SAPLING : ____
+a) seed
+b) leaf
+c) tree
+d) forest
+!c
+= A novice grows into an expert; a sapling grows into a tree. Both are early stage to mature stage.
+
+? THERMOMETER : TEMPERATURE :: ____
+a) barometer : pressure
+b) clock : hand
+c) ruler : straight
+d) scale : fish
+!a
+= A thermometer measures temperature; a barometer measures air pressure.
+
+? WHISPER : SHOUT :: DRIZZLE : ____
+a) rain
+b) downpour
+c) cloud
+d) mist
+!b
+= A whisper is a very soft sound and a shout a very loud one; a drizzle is very light rain and a downpour very heavy rain.
+
+? FISH : SCHOOL :: WOLF : ____
+a) pack
+b) herd
+c) flock
+d) den
+!a
+= A group of fish is a school; a group of wolves is a pack. A den is where wolves live, not the group.
+
+? WATER : THIRST :: FOOD : ____
+a) hunger
+b) kitchen
+c) eat
+d) taste
+!a
+= Water relieves thirst; food relieves hunger.
+
+@set E6
+title: Vocabulary: synonyms and antonyms
+section: english
+secs: 20
+intro: Read the instruction word carefully: SAME or OPPOSITE. Wrong choices often include the opposite of what is asked. If you do not know the word, use roots: bene = good, mal = bad, magn = great, luc = light, ephemer = a day.
+
+? Choose the word closest in meaning to BENEVOLENT.
+a) kind
+b) wealthy
+c) strict
+d) lazy
+!a
+= Bene- means "good"; benevolent means kind and well-meaning.
+
+? Choose the word closest in meaning to METICULOUS.
+a) careless
+b) careful and precise
+c) fast
+d) confident
+!b
+= Meticulous means paying close attention to every detail. "Careless" is the opposite trap.
+
+? Choose the word OPPOSITE in meaning to SCARCE.
+a) rare
+b) abundant
+c) expensive
+d) small
+!b
+= Scarce means in short supply; abundant means plentiful. "Rare" is a synonym trap.
+
+? Choose the word closest in meaning to CANDID.
+a) frank
+b) sweet
+c) secret
+d) shy
+!a
+= Candid means open and honest. (Do not confuse it with "candy.")
+
+? Choose the word OPPOSITE in meaning to EPHEMERAL.
+a) brief
+b) lasting
+c) delicate
+d) ancient
+!b
+= Ephemeral means lasting a very short time, so the opposite is lasting.
+
+? Choose the word closest in meaning to DILIGENT.
+a) industrious
+b) intelligent
+c) gentle
+d) talkative
+!a
+= Diligent means hardworking and careful; industrious means hardworking.
+
+? Choose the word OPPOSITE in meaning to AMIABLE.
+a) friendly
+b) hostile
+c) lazy
+d) quiet
+!b
+= Amiable means friendly and pleasant; hostile means unfriendly.
+
+? Choose the word closest in meaning to LUCID.
+a) clear
+b) lucky
+c) shiny
+d) loud
+!a
+= Luc- means "light"; a lucid explanation is clear and easy to understand.
+
+? Choose the word OPPOSITE in meaning to MAGNANIMOUS.
+a) generous
+b) petty
+c) huge
+d) proud
+!b
+= Magnanimous means generous and forgiving; petty means small-minded.
+
+? Choose the word closest in meaning to MITIGATE.
+a) worsen
+b) lessen
+c) measure
+d) delay
+!b
+= To mitigate is to make something less severe.
+
+@set E7
+title: Sentence completion
+section: english
+secs: 30
+intro: Read the whole sentence before the choices. Signal words decide the answer: "although," "but," "far from" mean contrast; "because," "so," "since" mean the blanks agree. Predict a word of your own, then find its match.
+
+? Although the typhoon was ____, damage was limited because residents had evacuated early.
+a) mild
+b) severe
+c) predictable
+d) brief
+!b
+= "Although" signals contrast with "damage was limited," so the typhoon must have been strong.
+
+? The scientist's claims were ____ by later experiments, which produced the same results.
+a) refuted
+b) corroborated
+c) ignored
+d) exaggerated
+!b
+= Experiments that produce the same results support, or corroborate, the claims.
+
+? Mika is usually ____, so her outburst at the meeting surprised everyone.
+a) irritable
+b) composed
+c) loud
+d) absent
+!b
+= The outburst was surprising, so she must usually be calm, or composed.
+
+? The author's style is so ____ that a single sentence can run for half a page.
+a) concise
+b) verbose
+c) humorous
+d) simple
+!b
+= Very long sentences describe a wordy, or verbose, style.
+
+? Far from being ____, the new rules actually gave students more freedom.
+a) liberating
+b) restrictive
+c) popular
+d) recent
+!b
+= "Far from" signals the opposite of "more freedom," so: restrictive.
+
+? The old bridge was ____, so engineers recommended that it be ____ immediately.
+a) sturdy ... painted
+b) unsafe ... closed
+c) new ... opened
+d) famous ... preserved
+!b
+= "So" shows cause and effect. An unsafe bridge would be closed immediately.
+
+? Because the instructions were ____, nobody knew what to do.
+a) explicit
+b) ambiguous
+c) detailed
+d) printed
+!b
+= Nobody knew what to do, so the instructions were unclear, or ambiguous.
+
+? Every town in the Philippines has a ____ saint whose feast day is celebrated with a fiesta.
+a) patron
+b) private
+c) foreign
+d) silent
+!a
+= A patron saint is the protector of a town; the fiesta is held on that saint's feast day.
+
+? Her apology seemed ____; she smiled as she said it and repeated the mistake the next day.
+a) sincere
+b) insincere
+c) heartfelt
+d) formal
+!b
+= Smiling and repeating the mistake show she did not mean it.
+
+? The committee ____ the proposal for weeks before finally approving it.
+a) deliberated on
+b) rushed through
+c) rejected
+d) forgot
+!a
+= "For weeks" and "before finally approving" point to careful discussion.
+
+@set E8
+title: Paragraph organization and revision
+section: english
+secs: 45
+intro: Know the job of each sentence: topic sentence, support, transition, conclusion. Irrelevant sentences change the subject. Transitions must match the logic: contrast (however, in contrast), result (consequently, therefore), addition (moreover), example (for example).
+
+@passage P-E8 Baybayin
+(1) Baybayin is a pre-colonial script once used across much of Luzon and the Visayas. (2) Each character stands for a syllable, such as "ba" or "ka." (3) Spanish missionaries recorded the script in the 16th century. (4) My cousin grew up in Nagoya and loves anime. (5) Lawmakers have proposed declaring baybayin the national writing system. (6) Today, the script appears on Philippine banknotes and in logos and tattoos. (7) However, few Filipinos can read it fluently.
+@endpassage
+
+? Which sentence should be removed because it does not belong in the paragraph?
+a) Sentence 2
+b) Sentence 3
+c) Sentence 4
+d) Sentence 6
+!c
+= Sentence 4 is about a cousin and anime, not about baybayin.
+
+? Which choice best combines sentences 1 and 2?
+a) Baybayin is a pre-colonial script once used across much of Luzon and the Visayas, in which each character stands for a syllable.
+b) Baybayin, each character stands for a syllable, was used across Luzon and the Visayas.
+c) Baybayin was a script and each character, standing for a syllable, in Luzon and the Visayas.
+d) Each character standing for a syllable, Luzon and the Visayas used baybayin.
+!a
+= Only A keeps both ideas in one clear, grammatical sentence.
+
+? In sentence 7, the word "However" signals
+a) a contrast
+b) an example
+c) a result
+d) a time sequence
+!a
+= Sentence 7 contrasts the script's visibility (sentence 6) with how few people can read it.
+
+? Which sentence would best conclude the paragraph?
+a) Reviving baybayin may depend on teaching it in schools, not only displaying it.
+b) Japanese uses three writing systems.
+c) The Spanish arrived in 1521.
+d) Syllables are units of sound.
+!a
+= A follows from sentence 7 and closes the paragraph's topic.
+@endgroup
+
+? Arrange the sentences in logical order. (P) Then add the rice and stir. (Q) First, heat oil in a pan. (R) Finally, season with salt and serve. (S) Next, saute garlic until golden.
+a) Q S P R
+b) Q P S R
+c) S Q P R
+d) Q S R P
+!a
+= Follow the sequence words: First (Q), Next (S), Then (P), Finally (R).
+
+? Arrange the sentences in logical order. (P) As a result, its population doubled within ten years. (Q) In 1990, a large electronics factory opened in the town. (R) The factory created thousands of jobs. (S) Workers from nearby provinces moved in to fill them.
+a) Q R S P
+b) Q S R P
+c) R Q S P
+d) Q R P S
+!a
+= Event (Q), its effect (R), the people who came (S), the overall result (P). "Them" in S refers to the jobs in R.
+
+? Japan has four main islands. ____, the Philippines has more than 7,000.
+a) Similarly
+b) In contrast
+c) Therefore
+d) For example
+!b
+= Four islands versus more than 7,000 is a contrast.
+
+? The typhoon destroyed most of the rice crop. ____, rice prices rose sharply.
+a) Nevertheless
+b) Consequently
+c) Meanwhile
+d) Instead
+!b
+= Rising prices are a result of the lost crop.
+
+? Which sentence is most likely the topic sentence of a paragraph that contains the other three?
+a) Jeepneys are a symbol of Philippine street culture.
+b) Many are decorated with bright paint and chrome.
+c) Some display religious images or family names.
+d) The first ones were built from US military jeeps left after World War II.
+!a
+= A states the general idea; B, C and D are supporting details about jeepneys.
+
+? Which choice best combines these sentences? "The library opened in 1950. It is the oldest in the province."
+a) The library, which opened in 1950, is the oldest in the province.
+b) The library opened in 1950, it is the oldest in the province.
+c) Opening in 1950, the oldest library is in the province.
+d) The library is the oldest in the province, opened 1950 it is.
+!a
+= A uses a "which" clause correctly. B is a comma splice; C and D change or garble the meaning.
+
+@set E9
+title: Idioms, prepositions and confused words
+section: english
+secs: 20
+intro: These are memory items. Learn the fixed pairs: different from, used to, accused of, comply with, consist of, capable of, interested in, between two / among three or more. Confused pairs: affect/effect, lay/lie, principal/principle, fewer/less, than/then.
+
+? Her taste in music is very different ____ mine.
+a) from
+b) with
+c) at
+d) for
+!a
+= The standard idiom is "different from."
+
+? The students were deeply ____ by the speaker's story.
+a) effected
+b) affected
+c) infected
+d) afflicted
+!b
+= "Affected" means emotionally moved or influenced.
+
+? She is not used ____ the cold weather in Hokkaido.
+a) to
+b) with
+c) for
+d) at
+!a
+= "Be used to" means "be accustomed to."
+
+? Please ____ the book on the table.
+a) lay
+b) lie
+c) laid
+d) lain
+!a
+= "Lay" takes an object (lay the book). "Lie" has no object (I lie down).
+
+? The school ____ announced that classes were suspended.
+a) principle
+b) principal
+c) principality
+d) principled
+!b
+= The principal is the head of a school; a principle is a rule or belief.
+
+? He was accused ____ cheating on the quiz.
+a) of
+b) for
+c) with
+d) on
+!a
+= The idiom is "accused of."
+
+? All students must comply ____ the school's dress code.
+a) to
+b) with
+c) on
+d) for
+!b
+= The idiom is "comply with."
+
+? There were ____ people at the concert than last year.
+a) less
+b) fewer
+c) lesser
+d) little
+!b
+= People can be counted, so use "fewer."
+
+? The two friends divided the cake ____ themselves.
+a) between
+b) among
+c) with
+d) to
+!a
+= "Between" is for two; "among" is for three or more.
+
+? The audience ____ of students, teachers and parents.
+a) comprised
+b) consisted
+c) composed
+d) included
+!b
+= "Consisted of" is correct. "Comprised of" is a common error; "comprised" takes no "of."

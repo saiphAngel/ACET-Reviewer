@@ -1,0 +1,670 @@
+@test M2
+title: Mock exam 2
+intro: Second full timed mock. Use the two-pass method in every section and shade a guess for every item before time runs out.
+essay: Describe a challenge you faced in adapting to a new place, language or group of people. What helped you through it? (25 minutes)
+
+@section english | English proficiency | 720
+?e There {A|is} {B|many} reasons {C|why} students {D|choose} Ateneo.
+!A
+= The subject comes after the verb: "many reasons," which is plural. Correct: "There are."
+
+?e The coach told {A|him and I} {B|to arrive} early {C|for} the {D|final} game.
+!A
+= The pronouns are objects of "told": "him and me."
+
+?e She {A|has lived} in Tokyo {B|since} five years, and she {C|still} loves {D|it}.
+!B
+= Use "for" with a length of time (five years) and "since" with a starting point (2021).
+
+?e The children {A|felt} {B|badly} about breaking the window {C|and} apologized {D|immediately}.
+!B
+= "Felt" is a linking verb here, so it takes the adjective: "felt bad."
+
+?e Not only {A|did} Mia win the championship, {B|but} she {C|also} {D|set} a new record.
+!E
+= "Not only ... but also" is used correctly. No error.
+
+?e The {A|amount} of tourists visiting Boracay {B|has} risen {C|sharply} {D|over} the past decade.
+!A
+= Tourists can be counted, so use "number," not "amount."
+
+? <u>Although he was tired, but he</u> finished the report.
+a) Although he was tired, but he
+b) Although he was tired, he
+c) He was tired, although he
+d) Although tired, but he
+!b
+= Use "although" or "but," never both.
+
+? The movie was <u>more interesting than the book was interesting</u>.
+a) more interesting than the book was interesting
+b) more interesting than the book
+c) most interesting than the book
+d) interesting more than the book
+!b
+= The repetition is unnecessary; B is concise and correct.
+
+? Running down the hall, <u>a backpack fell off Yuki's shoulder</u>.
+a) a backpack fell off Yuki's shoulder
+b) Yuki's backpack fell off her shoulder
+c) Yuki felt her backpack fall off her shoulder
+d) a backpack was falling from Yuki
+!c
+= Yuki is the one running, so "Yuki" must be the subject right after the phrase. In B, the backpack is still the subject.
+
+? Neither the manager nor the employees <u>was informed</u> about the change.
+a) was informed
+b) were informed
+c) has been informed
+d) is informed
+!b
+= The verb agrees with the nearer subject, "employees": "were informed."
+
+? ARCHITECT : BLUEPRINT :: ____
+a) composer : score
+b) carpenter : wood
+c) singer : stage
+d) painter : museum
+!a
+= An architect writes a blueprint, the plan for a building; a composer writes a score, the plan for a performance.
+
+? FAMINE : FOOD :: DROUGHT : ____
+a) water
+b) heat
+c) desert
+d) crops
+!a
+= A famine is a severe lack of food; a drought is a severe lack of water.
+
+? ISLAND : WATER :: OASIS : ____
+a) palm
+b) desert
+c) water
+d) camel
+!b
+= An island is surrounded by water; an oasis is surrounded by desert.
+
+? FRAGILE : BREAK :: FLEXIBLE : ____
+a) bend
+b) snap
+c) stiff
+d) shatter
+!a
+= Something fragile breaks easily; something flexible bends easily.
+
+? OPTIMIST : HOPEFUL :: PESSIMIST : ____
+a) cheerful
+b) gloomy
+c) angry
+d) realistic
+!b
+= An optimist is characteristically hopeful; a pessimist is characteristically gloomy.
+
+? Choose the word closest in meaning to ABUNDANT.
+a) plentiful
+b) absent
+c) rare
+d) wealthy
+!a
+= Abundant means existing in large quantities.
+
+? Choose the word OPPOSITE in meaning to CONCEAL.
+a) hide
+b) reveal
+c) protect
+d) cover
+!b
+= To conceal is to hide; to reveal is to show.
+
+? Choose the word closest in meaning to TENACIOUS.
+a) persistent
+b) tense
+c) careless
+d) gentle
+!a
+= Tenacious means holding on firmly; not giving up.
+
+? Because the road was ____, the bus moved at a crawl.
+a) congested
+b) empty
+c) wide
+d) new
+!a
+= A bus moving slowly points to a crowded, or congested, road.
+
+? The documentary presented a(n) ____ view of the war, showing the suffering of soldiers on both sides.
+a) balanced
+b) biased
+c) narrow
+d) cheerful
+!a
+= Showing both sides means the view was balanced.
+
+? Her ____ remarks offended several guests at the dinner.
+a) tactless
+b) diplomatic
+c) polite
+d) witty
+!a
+= Remarks that offend are tactless.
+
+? Tokyo is one of the largest cities in the world. ____, it is known for being remarkably clean and safe.
+a) Moreover
+b) Instead
+c) Otherwise
+d) Therefore
+!a
+= The second sentence adds another notable fact, so "Moreover." Size does not cause cleanliness, so "Therefore" is wrong.
+
+? Which choice best combines these sentences? "Rizal was a doctor. He was also a novelist."
+a) Rizal was both a doctor and a novelist.
+b) Rizal was a doctor, he was also a novelist.
+c) Being a doctor, Rizal's novels.
+d) Rizal, a doctor, and also novels.
+!a
+= A is concise and grammatical. B is a comma splice; C and D are fragments.
+
+? Which sentence is most likely the topic sentence of a paragraph that contains the other three?
+a) The Philippines has a rich tradition of festivals.
+b) The Sinulog in Cebu honors the Santo Nino.
+c) The Panagbenga in Baguio celebrates flowers.
+d) The Ati-Atihan in Aklan features dancers with painted faces.
+!a
+= A is the general statement; B, C and D are examples of festivals.
+
+@section reading | Reading comprehension | 600
+@passage P-M2a The Last Ferry
+By the time Rina reached the pier, the last ferry to the island was already a white shape on the dark water. She stood with her suitcase and watched it go, feeling the hot, foolish sting of tears she refused to let fall. Her mother would be waiting at the other dock. Her phone, of course, had died an hour ago.
+
+"Missed it?" An old man was sitting on an overturned bucket nearby, mending a fishing net by the light of a single bulb. He did not look up.
+
+"Obviously," Rina said, and immediately regretted her tone.
+
+The man only chuckled. "My son missed that ferry every week when he was your age. Always running late, always in a hurry." He tied a knot with fingers that seemed to work on their own. "There's a boat at five in the morning. My nephew takes the fish across. He won't mind a passenger, if the passenger doesn't mind the smell."
+
+Rina sat down on her suitcase. She did not mind the smell, it turned out, or the long wait, or the stars that came out one by one over the water while the old man told her about the island as it had been fifty years ago. When the fishing boat finally pushed off at dawn, she found that she was almost sorry the night was over.
+@endpassage
+
+? At the beginning of the passage, Rina feels
+a) relieved and calm
+b) frustrated and close to tears
+c) excited and curious
+d) bored and sleepy
+!b
+= She feels "the hot, foolish sting of tears she refused to let fall."
+
+? Rina "immediately regretted her tone" because she
+a) realized she had been rude to someone who was trying to help
+b) did not speak the old man's language
+c) knew the ferry would come back
+d) wanted to sound more confident
+!a
+= Her sharp answer "Obviously" was unkind to a stranger who had spoken to her.
+
+? The old man's story about his son mainly serves to
+a) criticize Rina
+b) show he understands her situation and is not judging her
+c) explain how to mend a fishing net
+d) warn her about the sea
+!b
+= By comparing her to his son, he shows sympathy, not judgment.
+
+? The phrase "fingers that seemed to work on their own" suggests that the old man
+a) is clumsy
+b) has mended nets for so long that he hardly needs to think about it
+c) is in pain
+d) is a magician
+!b
+= The image shows long practice and skill.
+
+? How has Rina changed by the end of the passage?
+a) She is angrier than before.
+b) She has come to value the unexpected night instead of resenting it.
+c) She has decided never to visit the island again.
+d) She still has not spoken to the old man.
+!b
+= She is "almost sorry the night was over," a reversal of her earlier frustration.
+@endgroup
+
+@passage P-M2b Living on the Ring of Fire
+Japan and the Philippines are thousands of kilometers apart, but they share a restless neighbor beneath them. Both countries lie on the Pacific Ring of Fire, a horseshoe-shaped belt around the Pacific Ocean where most of the world's earthquakes and many of its active volcanoes occur. The cause is plate tectonics. The Earth's outer shell is broken into huge plates that move a few centimeters each year. Around the Pacific, heavier ocean plates are pushed beneath lighter ones in a process called subduction. The grinding of the plates causes earthquakes, and rock melting deep underground feeds volcanoes.
+
+Living on the Ring of Fire means living with risk. Undersea earthquakes can push up the sea floor and send tsunamis racing toward the coast. Volcanic eruptions can bury farmland in ash, as Mount Pinatubo did in 1991.
+
+Both countries have learned to prepare. Japan enforces some of the world's strictest building codes and holds regular earthquake drills in schools and offices. In the Philippines, the Philippine Institute of Volcanology and Seismology (PHIVOLCS) monitors active volcanoes and faults, and schools hold quarterly earthquake drills. Preparation cannot stop a disaster, but it can greatly reduce the loss of life.
+@endpassage
+
+? According to the passage, what causes most earthquakes on the Ring of Fire?
+a) Tsunamis
+b) The movement and grinding of tectonic plates
+c) Heavy rainfall
+d) Volcanic ash
+!b
+= "The grinding of the plates causes earthquakes."
+
+? The word "subduction" refers to
+a) one plate being pushed beneath another
+b) the melting of glaciers
+c) the eruption of a volcano
+d) the measurement of earthquakes
+!a
+= The passage defines it: heavier ocean plates are pushed beneath lighter ones.
+
+? The author mentions Mount Pinatubo as an example of
+a) a tsunami
+b) a volcano whose eruption buried land in ash
+c) Japan's building codes
+d) a safe place to live
+!b
+= It follows the sentence about eruptions burying farmland in ash.
+
+? Which statement would the author most likely agree with?
+a) Disasters on the Ring of Fire can be completely prevented.
+b) Preparation can save many lives even though disasters cannot be stopped.
+c) Japan and the Philippines should move their cities inland.
+d) Earthquake drills are a waste of time.
+!b
+= The last sentence: preparation "cannot stop a disaster, but it can greatly reduce the loss of life."
+
+? The passage is organized mainly by
+a) telling a story in time order
+b) explaining a cause, its effects and responses to it
+c) comparing two volcanoes
+d) listing definitions
+!b
+= Paragraph 1 gives the cause, paragraph 2 the effects and paragraph 3 the responses.
+@endgroup
+
+@section math | Mathematics | 1200
+? 4/9 / 2/3 =
+a) 8/27
+b) 2/3
+c) 3/2
+d) 6/9
+!b
+= Multiply by the reciprocal: 4/9 x 3/2 = 12/18 = 2/3.
+
+? What is 12.5% of 64?
+a) 6
+b) 8
+c) 12.5
+d) 16
+!b
+= 12.5% = 1/8; 64 / 8 = 8.
+
+? A number increased by 30% is 260. What is the number?
+a) 182
+b) 200
+c) 230
+d) 338
+!b
+= 1.3n = 260, so n = 200.
+
+? If 5x - 3 = 3x + 9, what is x?
+a) 3
+b) 4
+c) 6
+d) 12
+!c
+= 2x = 12, so x = 6.
+
+? Which is the factored form of 2x^2 + 7x + 3?
+a) (2x + 1)(x + 3)
+b) (2x + 3)(x + 1)
+c) (x + 1)(x + 3)
+d) (2x - 1)(x - 3)
+!a
+= (2x + 1)(x + 3) = 2x^2 + 6x + x + 3 = 2x^2 + 7x + 3.
+
+? If x + y = 10 and x - y = 4, what is xy?
+a) 21
+b) 24
+c) 16
+d) 40
+!a
+= x = 7 and y = 3, so xy = 21.
+
+? (x^5)(x^-2) =
+a) x^-10
+b) x^3
+c) x^7
+d) x^2.5
+!b
+= Add the exponents: 5 + (-2) = 3.
+
+? sqrt(72) in simplest form is
+a) 6 sqrt(2)
+b) 2 sqrt(6)
+c) 8 sqrt(3)
+d) 36 sqrt(2)
+!a
+= 72 = 36 x 2, so sqrt(72) = 6 sqrt(2).
+
+? If g(x) = 3x - 4, what is g(g(2))?
+a) 2
+b) 6
+c) 10
+d) -4
+!a
+= g(2) = 6 - 4 = 2, so g(g(2)) = g(2) = 2.
+
+? How many real solutions does x^2 + 4x + 5 = 0 have?
+a) 0
+b) 1
+c) 2
+d) Infinitely many
+!a
+= The discriminant b^2 - 4ac = 16 - 20 = -4 is negative, so there are no real solutions.
+
+? What is each exterior angle of a regular octagon?
+a) 30°
+b) 45°
+c) 60°
+d) 135°
+!b
+= Exterior angles total 360°; 360 / 8 = 45°. (135° is each interior angle.)
+
+? A circle has area 49π. What is its circumference?
+a) 7π
+b) 14π
+c) 49π
+d) 98π
+!b
+= r^2 = 49, so r = 7 and C = 2π(7) = 14π.
+
+? An isosceles right triangle has legs of length 5. How long is the hypotenuse?
+a) 5
+b) 10
+c) 5 sqrt(2)
+d) 5 sqrt(3)
+!c
+= In a 45-45-90 triangle, the hypotenuse is leg x sqrt(2).
+
+? How far is the point (3, -4) from the origin?
+a) 1
+b) 5
+c) 7
+d) 25
+!b
+= sqrt(9 + 16) = 5.
+
+? A train travels at 80 km/h for 45 minutes. How far does it go?
+a) 45 km
+b) 60 km
+c) 80 km
+d) 36 km
+!b
+= 45 minutes = 3/4 hour; 80 x 3/4 = 60 km.
+
+? In 5 years, Mia will be twice as old as she was 10 years ago. How old is Mia now?
+a) 15
+b) 20
+c) 25
+d) 30
+!c
+= x + 5 = 2(x - 10), so x + 5 = 2x - 20 and x = 25.
+
+? A bag holds 30 coins, all ₱1 and ₱5 coins, worth ₱90. How many ₱5 coins are there?
+a) 10
+b) 12
+c) 15
+d) 18
+!c
+= If all were ₱1: ₱30. Each ₱5 coin adds ₱4; ₱60 / ₱4 = 15.
+
+? The mean of five test scores is 84. After a sixth test, the mean is 85. What was the sixth score?
+a) 85
+b) 86
+c) 89
+d) 90
+!d
+= 6 x 85 - 5 x 84 = 510 - 420 = 90.
+
+? How many diagonals does a hexagon have?
+a) 6
+b) 9
+c) 12
+d) 15
+!b
+= n(n - 3)/2 = 6 x 3 / 2 = 9.
+
+? A box has 4 red and 6 blue balls. Two are drawn without replacement. What is the probability both are red?
+a) 4/25
+b) 2/15
+c) 1/5
+d) 2/5
+!b
+= (4/10) x (3/9) = 12/90 = 2/15.
+
+@section numerical | Numerical ability | 350
+@gen N 8 3101
+@gen S 6 3102
+
+@section logic | Logical reasoning | 480
+? All poets are dreamers. No dreamer is practical. Which must be true?
+a) Some poets are practical.
+b) No poet is practical.
+c) All dreamers are poets.
+d) Some practical people are poets.
+!b
+= Poets sit inside dreamers, and dreamers share nothing with practical people.
+
+? Some athletes are vegetarians. Some vegetarians are chefs. Which must be true?
+a) Some athletes are chefs.
+b) All chefs are athletes.
+c) No athlete is a chef.
+d) None of these must be true.
+!d
+= The vegetarian athletes and the vegetarian chefs may be completely different people.
+
+? "Unless it rains, we will go to the beach." We did not go to the beach. If the statement is true, which must be true?
+a) It rained.
+b) It did not rain.
+c) The beach was closed.
+d) Nothing can be concluded.
+!a
+= "Unless it rains" means "if it does not rain, we go." We did not go, so it must have rained.
+
+? Which is the contrapositive of "If a shape is a square, then it has four sides"?
+a) If a shape has four sides, then it is a square.
+b) If a shape is not a square, then it does not have four sides.
+c) If a shape does not have four sides, then it is not a square.
+d) A shape is a square only if it is a rectangle.
+!c
+= The contrapositive reverses and negates both parts. It is always equivalent to the original.
+
+? In a race, P finished ahead of Q. R finished behind S but ahead of P. T finished last. Who finished first?
+a) P
+b) R
+c) S
+d) Q
+!c
+= The order is S, R, P, Q, T.
+
+? Rosa's brother's wife is Rosa's
+a) sister
+b) cousin
+c) sister-in-law
+d) aunt
+!c
+= The wife of one's brother is one's sister-in-law.
+
+? In a code, SCHOOL is written TDIPPM. Which word is written CPPL?
+a) COOK
+b) BOOK
+c) BOOT
+d) LOOK
+!b
+= Each letter moves forward one place, so move each back: C to B, P to O, P to O, L to K.
+
+? If March 1 falls on a Monday, what day of the week is March 22?
+a) Sunday
+b) Monday
+c) Tuesday
+d) Wednesday
+!b
+= March 22 is 21 days, exactly 3 weeks, after March 1.
+
+@section abstract | Abstract reasoning | 480
+@gen A 12 3103
+
+@section gk | General knowledge | 480
+? Which sultanate, founded in the 15th century, ruled much of the Sulu Archipelago?
+a) Sultanate of Brunei
+b) Sultanate of Sulu
+c) Sultanate of Malacca
+d) Sultanate of Johor
+!b
+= The Sultanate of Sulu was founded around the mid-1400s.
+
+? Where was the first Christian Mass in the Philippines held in 1521?
+a) Cebu
+b) Limasawa
+c) Mactan
+d) Manila
+!b
+= On Limasawa, on March 31, 1521 (Easter Sunday).
+
+? In what year did Legazpi make Manila the capital of the Spanish colony?
+a) 1521
+b) 1565
+c) 1571
+d) 1600
+!c
+= June 24, 1571.
+
+? The British occupied Manila from 1762 to 1764 during which war?
+a) Thirty Years' War
+b) Seven Years' War
+c) War of the Spanish Succession
+d) Napoleonic Wars
+!b
+= Britain captured Manila during the Seven Years' War against Spain and France.
+
+? Which of Rizal's novels is dedicated to the three martyred priests, Gomburza?
+a) Noli Me Tangere
+b) El Filibusterismo
+c) Florante at Laura
+d) Makamisa
+!b
+= El Filibusterismo (1891) is dedicated to Gomez, Burgos and Zamora.
+
+? Which general, known for his discipline and fiery temper, was killed in Cabanatuan in 1899?
+a) Gregorio del Pilar
+b) Antonio Luna
+c) Miguel Malvar
+d) Macario Sakay
+!b
+= Antonio Luna was killed in Cabanatuan, Nueva Ecija, on June 5, 1899.
+
+? Where was Emilio Aguinaldo captured by American forces in 1901?
+a) Kawit, Cavite
+b) Palanan, Isabela
+c) Malolos, Bulacan
+d) Tirad Pass
+!b
+= In Palanan, Isabela, on March 23, 1901.
+
+? In what year did the elected Philippine Assembly first convene?
+a) 1898
+b) 1907
+c) 1916
+d) 1935
+!b
+= The Philippine Assembly opened in 1907.
+
+? In what month and year did Japanese forces attack the Philippines?
+a) December 1941
+b) April 1942
+c) October 1944
+d) February 1945
+!a
+= December 8, 1941 (Philippine time), hours after Pearl Harbor.
+
+? The Battle of Leyte Gulf in October 1944 is known as
+a) one of the largest naval battles in history
+b) the battle that ended the Philippine Revolution
+c) the first battle of the Philippine-American War
+d) a battle fought only on land
+!a
+= It was one of the largest naval battles in history, between US and Japanese fleets.
+
+? In what year was Benigno "Ninoy" Aquino Jr. assassinated?
+a) 1972
+b) 1981
+c) 1983
+d) 1986
+!c
+= August 21, 1983, at the Manila International Airport, now named after him.
+
+? In what year was martial law formally lifted?
+a) 1972
+b) 1977
+c) 1981
+d) 1986
+!c
+= Proclamation 2045 lifted martial law in January 1981.
+
+? The Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) is located in
+a) Luzon
+b) the Visayas
+c) Mindanao
+d) Palawan
+!c
+= BARMM is in Mindanao; it was created in 2019.
+
+? Under the 1987 Constitution, which body has the sole power to declare the existence of a state of war?
+a) The President
+b) Congress
+c) The Supreme Court
+d) The Armed Forces
+!b
+= Congress, by a two-thirds vote of both houses in joint session, voting separately.
+
+? Tubbataha Reefs Natural Park lies in which sea?
+a) Sulu Sea
+b) Celebes Sea
+c) Philippine Sea
+d) Bohol Sea
+!a
+= Tubbataha is in the middle of the Sulu Sea and is a UNESCO World Heritage site.
+
+? Which body of water lies to the west of the Philippines?
+a) Philippine Sea
+b) West Philippine Sea (part of the South China Sea)
+c) Celebes Sea
+d) Pacific Ocean
+!b
+= The West Philippine Sea is the Philippine name for the parts of the South China Sea west of the country.
+
+? What is the capital of Thailand?
+a) Chiang Mai
+b) Bangkok
+c) Phuket
+d) Pattaya
+!b
+= Bangkok.
+
+? What is Japan's national legislature called?
+a) Parliament
+b) National Diet
+c) Congress
+d) Senate
+!b
+= The National Diet, with the House of Representatives and the House of Councillors.
+
+? Who proposed the theory of evolution by natural selection?
+a) Gregor Mendel
+b) Charles Darwin
+c) Louis Pasteur
+d) Isaac Newton
+!b
+= Charles Darwin, in On the Origin of Species (1859).
+
+? The Philippine national hero Jose Rizal studied medicine and specialized in treating diseases of the
+a) heart
+b) eyes
+c) lungs
+d) skin
+!b
+= Rizal was an ophthalmologist; he operated on his own mother's eyes.

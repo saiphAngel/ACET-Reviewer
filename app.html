@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACET Practice Center</title>
+<meta name="claude:search" content="A practice center for the Ateneo College Entrance Test (ACET) with a diagnostic, three timed mock exams, drills for every question type, unlimited speed-math, number-series and abstract-figure generators, essay prompts with a timer, and a day-by-day review plan. Blue and white test-prep app with section timers, instant explanations and a score history, like a college entrance exam reviewer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1424);--ink:light-dark(#101828,#eef2fb);--mute:light-dark(#566176,#a3aec4);--line:light-dark(#dfe4ee,#26324a);--card:light-dark(#f4f6fb,#131e33);--blue:#0038a8;--blue2:light-dark(#0038a8,#5b8cff);--band:light-dark(#0038a8,#0a2a78);--red:light-dark(#ce1126,#ff5a6a);--sun:#fcd116;--ok:light-dark(#0b7a3b,#4ade80);--okb:light-dark(#e3f5ea,#10301f);--nob:light-dark(#fde7ea,#3a1219)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Public Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,4vw)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--band);color:#fff;padding:28px 0 26px}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+.top h1{font-size:clamp(30px,5vw,46px)}
+.top p{margin:8px 0 0;color:#dbe5ff;max-width:60ch}
+.count{text-align:right}
+.count b{display:block;font:800 clamp(44px,8vw,72px)/0.95 Archivo,sans-serif;color:var(--sun)}
+.count span{color:#dbe5ff;font-size:15px}
+@media(max-width:560px){.top .wrap{grid-template-columns:1fr}.count{text-align:left}}
+body.running .top{display:none}
+</style>
+<header class="top"><div class="wrap">
+<div><h1>ACET Practice Center</h1><p>Ateneo College Entrance Test · Metro Manila testing center · Saturday, January 16, 2027</p></div>
+<div class="count"><b id="days">--</b><span id="daysl">days to the test</span></div>
+</div></header>
+
+<style>
+main{padding:26px 0 60px}
+.btn{border:0;border-radius:10px;background:var(--blue2);color:light-dark(#fff,#08122a);font-weight:700;padding:10px 16px;min-height:44px}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.ghost{background:transparent;color:var(--blue2);border:2px solid var(--blue2)}
+.btn.red{background:var(--red);color:#fff}
+.btn.sm{min-height:36px;padding:6px 12px;font-size:14px}
+.sec{margin-top:38px}
+.sec>h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:6px}
+.sec>p.lead{margin:0 0 16px;color:var(--mute);max-width:70ch}
+.today{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;align-items:start}
+@media(max-width:820px){.today{grid-template-columns:1fr}}
+.daycard{background:var(--card);border-radius:16px;padding:20px 20px 12px}
+.dayhead{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.dayhead h2{font-size:clamp(24px,3.6vw,34px)}
+.dayhead small{display:block;color:var(--mute);font-size:15px;font-family:"Public Sans",sans-serif;font-weight:500;margin-top:4px}
+.navd{display:flex;gap:6px}
+.navd button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-size:20px}
+.tasks{list-style:none;margin:14px 0 0;padding:0}
+.tasks li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.tasks li input{width:22px;height:22px;accent-color:var(--blue2)}
+.tasks li.done span{color:var(--mute);text-decoration:line-through}
+.tasks .last{font-size:13px;color:var(--mute);margin-left:6px}
+.facts{display:grid;gap:12px}
+.fact{border-left:5px solid var(--red);padding:4px 0 4px 14px}
+.fact b{font-family:Archivo,sans-serif;font-size:19px;display:block}
+.fact span{color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.tile{display:flex;flex-direction:column;gap:6px;text-align:left;background:var(--card);border:1px solid transparent;border-radius:14px;padding:14px 16px;min-height:96px}
+.tile:hover{border-color:var(--blue2)}
+.tile .code{font:800 15px Archivo,sans-serif;color:var(--blue2)}
+.tile .t{font-weight:600;line-height:1.3}
+.tile .s{font-size:14px;color:var(--mute);margin-top:auto}
+.tile.big{min-height:130px}
+.tile.big .t{font:700 20px/1.2 Archivo,sans-serif}
+.grp{margin-top:20px}
+.grp h3{font-size:19px;margin:0 0 10px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.row select,.row input[type=number]{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:0 10px;font-size:16px}
+.misscount{font:800 28px Archivo,sans-serif;color:var(--red)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:700;color:var(--mute);font-size:14px}
+.note{font-size:14px;color:var(--mute)}
+</style>
+<main id="app" class="wrap"></main>
+
+<style>
+.run{padding:0}
+.rbar{position:sticky;top:0;z-index:5;background:var(--band);color:#fff;margin:0 calc(-1*max(16px,4vw));padding:10px max(16px,4vw);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.rbar .ti{font:700 17px Archivo,sans-serif}
+.rbar .st{color:#dbe5ff;font-size:14px}
+.rbar .sp{flex:1}
+.clock{font:800 26px Archivo,sans-serif;font-variant-numeric:tabular-nums;color:var(--sun);min-width:84px;text-align:right}
+.clock.low{color:#ff8a95}
+.rbar button{min-height:40px;border-radius:9px;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;padding:4px 12px;font-weight:600}
+.qwrap{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:22px}
+.qwrap.wp{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+@media(max-width:860px){.qwrap.wp{grid-template-columns:1fr}}
+.passage{background:var(--card);border-radius:14px;padding:18px 20px;max-height:70vh;overflow:auto}
+.passage h3{font-size:19px;margin-bottom:8px}
+.passage p{margin:0 0 12px;max-width:68ch}
+.qnum{font:700 14px "Public Sans",sans-serif;color:var(--mute)}
+.stem{font-size:19px;line-height:1.55;margin:6px 0 16px;white-space:pre-line}
+.stem u,.u{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.u sub{font-size:12px;font-weight:700;color:var(--blue2);margin-left:1px}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:center;text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 12px;min-height:50px}
+.opt .L{width:30px;height:30px;border-radius:50%;border:2px solid var(--blue2);display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--blue2)}
+.opt.sel{border-color:var(--blue2);background:light-dark(#eaf0ff,#14244a)}
+.opt.sel .L{background:var(--blue2);color:light-dark(#fff,#08122a)}
+.opt.right{border-color:var(--ok);background:var(--okb)}
+.opt.wrong{border-color:var(--red);background:var(--nob)}
+.opts.err{grid-template-columns:repeat(5,minmax(0,1fr))}
+.opts.err .opt{grid-template-columns:1fr;justify-items:center;text-align:center;padding:8px 4px}
+.opts.figs{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
+.opts.figs .opt{grid-template-columns:1fr;justify-items:center;padding:8px}
+.exp{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--card);border-left:5px solid var(--blue2)}
+.exp b{display:block;margin-bottom:2px}
+.qnav{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.pal{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.pal button{width:38px;height:38px;border-radius:8px;border:1px solid var(--line);background:var(--bg);font-size:14px;font-weight:600}
+.pal button.a{background:light-dark(#dbe5ff,#1c2f5c)}
+.pal button.f{box-shadow:inset 0 -4px 0 var(--sun)}
+.pal button.c{outline:2px solid var(--blue2)}
+.pal button.ok{background:var(--okb);border-color:var(--ok)}
+.pal button.no{background:var(--nob);border-color:var(--red)}
+svg.fig{color:var(--ink);display:block}
+svg.fig .fb{fill:var(--bg);stroke:var(--line);stroke-width:1.5}
+svg.fig .fs{stroke:currentColor;stroke-width:2.5;fill:none}
+svg.fig .fn{fill:none}svg.fig .fg{fill:currentColor;fill-opacity:.3}svg.fig .fk{fill:currentColor;stroke:none}
+svg.fig polygon.fs.fk,svg.fig circle.fs.fk{fill:currentColor}
+svg.fig .fq{font:800 34px Archivo,sans-serif;fill:var(--mute)}
+.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.fsep{color:var(--mute);font-size:14px}
+.fgrid{display:grid;grid-template-columns:repeat(3,64px);gap:6px;margin-bottom:16px}
+.intro{max-width:720px;margin:30px auto;background:var(--card);border-radius:16px;padding:24px}
+.intro h2{font-size:28px;margin-bottom:8px}
+.intro ul{padding-left:20px}
+.mode{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.mode label{display:flex;gap:8px;align-items:center;border:2px solid var(--line);border-radius:12px;padding:10px 14px;min-height:44px}
+.mode input{accent-color:var(--blue2);width:18px;height:18px}
+.overlay{position:fixed;inset:0;background:rgba(5,10,25,.82);display:grid;place-items:center;z-index:20;color:#fff;text-align:center;padding:20px}
+.overlay h2{font-size:34px;margin-bottom:12px}
+.res{margin-top:24px}
+.score{display:flex;gap:28px;flex-wrap:wrap;align-items:end}
+.score b{font:800 clamp(52px,10vw,84px)/0.9 Archivo,sans-serif;color:var(--blue2)}
+.bars{display:grid;gap:8px;margin-top:18px;max-width:760px}
+.bar{display:grid;grid-template-columns:150px minmax(0,1fr) 80px;gap:10px;align-items:center;font-size:15px}
+.bar i{display:block;height:14px;border-radius:7px;background:var(--blue2)}
+.bar .tr{background:var(--card);border-radius:7px}
+.bar i.lo{background:var(--red)}
+@media(max-width:520px){.bar{grid-template-columns:96px minmax(0,1fr) 64px}}
+.rev{margin-top:26px}
+.rev details{border-top:1px solid var(--line);padding:10px 0}
+.rev summary{cursor:pointer;display:flex;gap:10px;align-items:baseline}
+.rev summary .m{font-weight:800;width:20px}
+.ok{color:var(--ok)}.no{color:var(--red)}
+.essay textarea{width:100%;min-height:46vh;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:14px;font-size:17px;line-height:1.6}
+.rub td:first-child{font-weight:600;white-space:nowrap}
+.conf{display:inline-flex;gap:8px;align-items:center}
+</style>
+<style>
+@media print{.top,.rbar,.qnav,.pal{display:none}}
+.pb{max-width:820px;margin:0 auto;padding:10px 0 40px;font-size:14px}
+.pb h1{font-size:26px;margin:10px 0 4px}.pb h2{font-size:19px;margin:22px 0 6px;border-bottom:2px solid currentColor;padding-bottom:4px}
+.pq{break-inside:avoid;margin:10px 0 12px}
+.pq .stem{font-size:15px;margin:0 0 6px}
+.po{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 18px;padding-left:22px}
+.po.figs{grid-template-columns:repeat(5,auto);justify-content:start}
+.pp{break-inside:avoid;border:1px solid var(--line);padding:10px 14px;border-radius:8px;margin:8px 0}
+.pp p{margin:0 0 8px}
+.sheet{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 18px;font-size:13px}
+.sheet div{white-space:nowrap}
+.sheet i{display:inline-block;width:16px;height:16px;border:1.5px solid currentColor;border-radius:50%;margin-left:5px;font-style:normal;font-size:9px;text-align:center;line-height:13px}
+</style>
+
+<script>
+const BANK = /*BANK*/null;
+</script>
+<script>
+/*GEN*/
+</script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const app = $('#app');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const richStem = s => esc(s).replace(/&lt;u&gt;/g, '<u>').replace(/&lt;\/u&gt;/g, '</u>');
+const errStem = s => esc(s).replace(/\{([A-D])\|([^}]*)\}/g, (_, L, t) => `<span class="u">${t}<sub>${L}</sub></span>`);
+const LET = 'ABCDE';
+const KEY = 'acet.v1.';
+const load = (k, d) => { try { const v = localStorage.getItem(KEY + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
+const save = (k, v) => { try { localStorage.setItem(KEY + k, JSON.stringify(v)); } catch (e) { } };
+const SECNAME = { english: 'English', reading: 'Reading', math: 'Mathematics', numerical: 'Numerical ability', logic: 'Logical reasoning', abstract: 'Abstract reasoning', gk: 'General knowledge' };
+const SECPACE = { english: 30, reading: 60, math: 60, numerical: 25, logic: 50, abstract: 40, gk: 20 };
+const GENPACE = { N: 25, S: 30, A: 40 };
+const GENNAME = { N: 'Speed math', S: 'Number and letter series', A: 'Abstract figures' };
+const TEST_DATE = new Date(2027, 0, 16);
+
+// ---------- essays ----------
+const ESSAYS = {
+  W1: 'Describe a moment when you had to explain one of your cultures to someone from the other. What did you learn about yourself?',
+  W2: 'Ateneo speaks of being "a person for others." Write about a time you put someone else\'s needs before your own.',
+  W3: 'What is one problem in your community that you would like to help solve, and why does it matter to you?',
+  W4: 'Write about a failure or setback that changed how you work or think.',
+  W5: 'Choose an object that represents your family. Explain what it means.',
+  W6: 'Is technology bringing people closer together or pushing them apart? Take a position and support it with an example from your life.',
+  W7: 'What does it mean to you to be Filipino?',
+  W8: 'Describe a person who has shaped your values, and one way you hope to carry those values forward in college.'
+};
+for (const [c, t] of Object.entries(BANK.tests)) ESSAYS[c] = t.essay.replace(/\s*\(25 minutes\)\s*$/, '');
+
+// ---------- plan ----------
+const P = (d, h, ...t) => ({ d, h, t });
+const PLAN = [
+  P('2026-12-14', 3, ['Diagnostic DX, full and timed (about 70 min with essay)', 'test:DX'], ['Review every miss with the explanations', 'miss:all'], ['Go over the question-type table in the plan together', ''], ['Read the GK core list: Philippine history', '']),
+  P('2026-12-15', 3, ['E1 Error identification I', 'set:E1'], ['Q1 No-calculator arithmetic', 'set:Q1'], ['N speed math, 12 items', 'gen:N:12'], ['A-gen abstract figures, 15 items', 'gen:A:15'], ['G1 Pre-colonial to 1898', 'set:G1']),
+  P('2026-12-16', 3, ['E4 Analogies I', 'set:E4'], ['Q2 Algebra', 'set:Q2'], ['L1 Syllogisms and conditionals', 'set:L1'], ['GK misses and hero flashcards', 'miss:gk']),
+  P('2026-12-17', 3, ['E3 Sentence improvement', 'set:E3'], ['Q3 Word problems', 'set:Q3'], ['A-gen grids and odd one out, 15 items', 'gen:A:15'], ['G2 1898 to today', 'set:G2']),
+  P('2026-12-18', 3, ['E6 Synonyms and antonyms', 'set:E6'], ['Q4 Geometry', 'set:Q4'], ['L2 Arrangement, relations, coding', 'set:L2'], ['G3 Government, Constitution, geography', 'set:G3']),
+  P('2026-12-19', 4, ['R1 Reading (first passage untimed, second timed)', 'set:R1'], ['Q5 Statistics, probability, sequences', 'set:Q5'], ['S series, 15 items', 'gen:S:15'], ['Essay W1', 'essay:W1'], ['G4 World history and geography', 'set:G4']),
+  P('2026-12-20', 4, ['E8 Paragraph organization', 'set:E8'], ['E7 Sentence completion', 'set:E7'], ['Math misses from week 1', 'miss:math'], ['A1 Abstract set, timed', 'set:A1'], ['G5 Science, arts, current events', 'set:G5']),
+  P('2026-12-21', 3, ['E2 Error identification II', 'set:E2'], ['Q1 retake, timed', 'set:Q1'], ['N speed math, 20 items', 'gen:N:20'], ['A-gen mixed, 20 items', 'gen:A:20'], ['S series, 10 items', 'gen:S:10'], ['G1 retake, aim for 90%', 'set:G1']),
+  P('2026-12-22', 3, ['E5 Analogies II', 'set:E5'], ['Q2 misses', 'miss:math'], ['Q3 retake, timed', 'set:Q3'], ['L1 retake, timed', 'set:L1'], ['G2 retake', 'set:G2']),
+  P('2026-12-23', 3, ['E9 Idioms, prepositions, confused words', 'set:E9'], ['Q4 retake, timed', 'set:Q4'], ['L2 retake, timed', 'set:L2'], ['G3 retake; 10 min news', 'set:G3']),
+  P('2026-12-24', 3, ['R2 Reading: literature and humanities', 'set:R2'], ['Q5 retake', 'set:Q5'], ['N speed math, 20 items', 'gen:N:20'], ['A2 Abstract set, timed', 'set:A2'], ['GK flashcards (light day)', '']),
+  P('2026-12-25', 3, ['E4 retake (light day)', 'set:E4'], ['E6 retake', 'set:E6'], ['Math sprint, 20 items', 'sprint:math:20'], ['A-gen, 15 items', 'gen:A:15'], ['G4 retake', 'set:G4']),
+  P('2026-12-26', 4, ['R3 Reading: Philippine context', 'set:R3'], ['Q3 and Q4 misses', 'miss:math'], ['L1 and L2 misses', 'miss:logic'], ['S series, 10 items', 'gen:S:10'], ['Essay W2', 'essay:W2'], ['G5 retake', 'set:G5']),
+  P('2026-12-27', 4, ['Mock 1, full and timed, in the morning', 'test:M1'], ['Review every miss', 'miss:all'], ['List the 3 weakest question types', '']),
+  P('2026-12-28', 4, ['English misses (Mock 1 weak types first)', 'miss:english'], ['Q2 again: factoring and quadratics by hand', 'set:Q2'], ['Math misses', 'miss:math'], ['A-gen, 20 items, timed', 'gen:A:20'], ['G1 and G2 flashcards', '']),
+  P('2026-12-29', 4, ['English sprint, 30 items in 15 min', 'sprint:english:30'], ['Q3 second pass', 'set:Q3'], ['L2 retake', 'set:L2'], ['S series, 10 items', 'gen:S:10'], ['Essay W3', 'essay:W3'], ['GK misses', 'miss:gk']),
+  P('2026-12-30', 4, ['R1 retake, timed', 'set:R1'], ['R2 retake, timed', 'set:R2'], ['Math misses', 'miss:math'], ['N speed math, 20 items', 'gen:N:20'], ['A1 retake, timed', 'set:A1'], ['G5; 10 min news', 'set:G5']),
+  P('2026-12-31', 3, ['English misses (light day)', 'miss:english'], ['Math sprint, 20 items', 'sprint:math:20'], ['A-gen, 15 items', 'gen:A:15'], ['GK sprint', 'sprint:gk:25']),
+  P('2027-01-01', 3, ['E4 retake (light day)', 'set:E4'], ['E6 retake', 'set:E6'], ['N speed math, 20 items', 'gen:N:20'], ['S series, 20 items', 'gen:S:20'], ['A2 retake', 'set:A2'], ['Flashcards: Philippine presidents', '']),
+  P('2027-01-02', 4, ['E3 retake', 'set:E3'], ['E8 retake', 'set:E8'], ['Math sprint, 30 items in 30 min', 'sprint:math:30'], ['Logic sprint', 'sprint:logic:16'], ['Essay W4', 'essay:W4'], ['GK sprint', 'sprint:gk:25']),
+  P('2027-01-03', 4, ['Misses, all sections (90 min)', 'miss:all'], ['Mixed sprint, 40 items in 20 min', 'sprint:mixed:40'], ['A-gen, 20 items', 'gen:A:20'], ['Retake the two weakest G sets', '']),
+  P('2027-01-04', 4, ['Mock 2, full and timed, in the morning', 'test:M2'], ['Review every miss', 'miss:all'], ['Update the weak-types list', '']),
+  P('2027-01-05', 4, ['English misses', 'miss:english'], ['R3 retake', 'set:R3'], ['Math misses', 'miss:math'], ['A-gen, 15 items', 'gen:A:15'], ['S series, 15 items', 'gen:S:15'], ['Essay W5', 'essay:W5']),
+  P('2027-01-06', 4, ['English sprint, 30 items in 15 min', 'sprint:english:30'], ['Math sprint, 25 items in 25 min', 'sprint:math:25'], ['Logic sprint', 'sprint:logic:16'], ['GK sprint', 'sprint:gk:25']),
+  P('2027-01-07', 4, ['R1, R2, R3 back to back (stamina)', 'set:R1'], ['Math misses', 'miss:math'], ['A1 retake, timed', 'set:A1'], ['A2 retake, timed', 'set:A2'], ['Essay W6', 'essay:W6']),
+  P('2027-01-08', 3, ['English sprint', 'sprint:english:30'], ['Math sprint', 'sprint:math:20'], ['N speed math, 20 items', 'gen:N:20'], ['S series, 15 items', 'gen:S:15'], ['G5 current events retake', 'set:G5']),
+  P('2027-01-09', 4, ['Mock 3, dress rehearsal at 8:00 AM, pencil and printed answer sheet', 'test:M3'], ['Review every miss', 'miss:all'], ['Final weak-types list', '']),
+  P('2027-01-10', 4, ['Misses in Mock 3\'s two weakest sections', 'miss:all'], ['Math misses', 'miss:math'], ['A-gen, 20 items', 'gen:A:20'], ['Essay W7', 'essay:W7'], ['GK misses', 'miss:gk']),
+  P('2027-01-11', 3, ['Mixed sprint, 40 items', 'sprint:mixed:40'], ['Math misses', 'miss:math'], ['A-gen, 15 items', 'gen:A:15'], ['GK sprint', 'sprint:gk:25']),
+  P('2027-01-12', 3, ['English misses', 'miss:english'], ['Math sprint', 'sprint:math:20'], ['Logic misses', 'miss:logic'], ['GK sprint', 'sprint:gk:25']),
+  P('2027-01-13', 3, ['Final mixed sprint, 60 items in 30 min', 'sprint:mixed:60'], ['Essay W8', 'essay:W8'], ['GK misses', 'miss:gk']),
+  P('2027-01-14', 3, ['Misses only, every section (light)', 'miss:all'], ['A-gen, 10 items', 'gen:A:10'], ['Pack permit, pencils, eraser, ID, water, snacks', '']),
+  P('2027-01-15', 1, ['30 min of flashcards at most, nothing new; rest, travel, early night', ''])
+];
+
+// ---------- helpers ----------
+const todayStr = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+const parseD = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const fmtD = s => parseD(s).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+const hash = s => { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+const KEEPLAST = /^(None of these|Nothing can be concluded|It cannot be determined|Neither B nor C|Both)/;
+function view(it) { // display order of options
+  const n = it.opts.length; const idx = [...Array(n).keys()];
+  if (it.type === 'err' || it.gen || it.type === 'fig' || it.opts.every(o => /^Sentence \d/.test(o))) return idx;
+  const fixedFirst = /<u>/.test(it.stem) ? [0] : [];
+  const last = idx.filter(i => KEEPLAST.test(it.opts[i]));
+  const mid = idx.filter(i => !fixedFirst.includes(i) && !last.includes(i));
+  const r = GEN.mulberry32(hash(it.id));
+  for (let i = mid.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [mid[i], mid[j]] = [mid[j], mid[i]]; }
+  return [...fixedFirst, ...mid, ...last];
+}
+const ALL = {}; // id -> item (hand-written)
+const SETSEC = {};
+for (const [c, s] of Object.entries(BANK.sets)) { s.items.forEach(it => { it.section = s.section; it.set = c; ALL[it.id] = it; }); SETSEC[c] = s.section; }
+for (const [c, t] of Object.entries(BANK.tests)) for (const sec of t.sections) sec.items.forEach(it => { it.section = sec.key; it.set = c; ALL[it.id] = it; });
+function getItem(id) { if (id.startsWith('G:')) { const [, k, s, i] = id.split(':'); return GEN.item(k, +s, +i); } return ALL[id]; }
+const genItems = (g, offset = 0) => GEN.batch(g.kind, g.count, g.seed);
+const freshSeed = () => (Date.now() % 1e6) + Math.floor(Math.random() * 1000);
+
+// ---------- session building ----------
+function sessionFromSet(code) {
+  const s = BANK.sets[code];
+  const items = [...s.items, ...s.gen.flatMap(g => genItems(g))];
+  return { code, title: `${code} · ${s.title}`, intro: s.intro, kind: 'set', sections: [{ key: s.section, title: SECNAME[s.section], time: items.length * (+s.secs || SECPACE[s.section]), items: items.map(i => i.id) }] };
+}
+function sessionFromTest(code) {
+  const t = BANK.tests[code];
+  return { code, title: t.title, intro: t.intro, kind: 'test', essay: code, sections: t.sections.map(sec => ({ key: sec.key, title: sec.title, time: sec.time, items: [...sec.items.map(i => i.id), ...sec.gen.flatMap(g => genItems(g).map(i => i.id))] })) };
+}
+function sessionFromGen(kind, count) {
+  const seed = freshSeed(); const ids = GEN.batch(kind, count, seed).map(i => i.id);
+  return { code: 'gen-' + kind, title: `${GENNAME[kind]} · ${count} fresh items`, intro: kind === 'A' ? BANK.sets.A1.intro : kind === 'N' ? 'Work in your head or on scratch paper, never a calculator. Aim for 20 to 25 seconds an item; if an item is slow, guess and move on.' : 'Find the rule between neighbouring terms: differences, ratios, squares, two series taking turns, or letters skipping a fixed or growing number of places.', kind: 'gen', sections: [{ key: kind === 'A' ? 'abstract' : 'numerical', title: GENNAME[kind], time: count * GENPACE[kind], items: ids }] };
+}
+const SPRINT = { english: ['E1', 'E2', 'E3', 'E4', 'E5', 'E6', 'E7', 'E8', 'E9'], math: ['Q1', 'Q2', 'Q3', 'Q4', 'Q5'], logic: ['L1', 'L2'], gk: ['G1', 'G2', 'G3', 'G4', 'G5'] };
+function sessionSprint(sec, n) {
+  let pool = [];
+  const add = codes => codes.forEach(c => BANK.sets[c].items.forEach(it => { if (!it.passage) pool.push(it.id); }));
+  if (sec === 'mixed') { add(Object.values(SPRINT).flat()); const s = freshSeed(); ['N', 'S', 'A'].forEach((k, j) => pool.push(...GEN.batch(k, 8, s + j).map(i => i.id))); }
+  else { add(SPRINT[sec]); if (sec === 'logic') pool.push(...GEN.batch('S', 8, freshSeed()).map(i => i.id)); }
+  for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+  pool = pool.slice(0, n);
+  const pace = sec === 'mixed' ? 30 : SECPACE[sec];
+  return { code: 'sprint-' + sec, title: `${sec === 'mixed' ? 'Mixed' : SECNAME[sec]} sprint · ${pool.length} items`, intro: 'Random items from the drill banks at ACET pace. Two passes: answer the quick ones first, flag the rest, come back.', kind: 'sprint', sections: [{ key: sec === 'mixed' ? 'mixed' : sec, title: 'Sprint', time: pool.length * pace, items: pool }] };
+}
+const MISSGROUP = { english: ['english', 'reading'], math: ['math', 'numerical'], logic: ['logic', 'abstract'], gk: ['gk'] };
+function missIds(group) {
+  const m = load('miss', {}); const secs = group === 'all' ? null : MISSGROUP[group];
+  return Object.keys(m).filter(id => { const it = getItem(id); return it && (!secs || secs.includes(it.section)); });
+}
+function sessionMiss(group) {
+  const ids = missIds(group);
+  return { code: 'miss-' + group, title: `Retry my misses · ${group === 'all' ? 'all sections' : SECNAME[group] || group} · ${ids.length} items`, intro: 'Every item you missed or left blank, until you get it right. An item leaves this list once you answer it correctly. Practice mode shows the explanation right away.', kind: 'miss', practiceDefault: true, sections: [{ key: 'miss', title: 'Misses', time: Math.max(60, ids.length * 40), items: ids }] };
+}
+
+// ---------- state ----------
+let S = null; // running session
+let timer = null;
+let dayIdx = null;
+
+function startAction(a) {
+  if (!a) return;
+  const [k, x, y] = a.split(':');
+  if (k === 'set') return openIntro(sessionFromSet(x));
+  if (k === 'test') return openIntro(sessionFromTest(x));
+  if (k === 'gen') return openIntro(sessionFromGen(x, +y));
+  if (k === 'sprint') return openIntro(sessionSprint(x, +y));
+  if (k === 'miss') { const s = sessionMiss(x); if (!s.sections[0].items.length) { flash('No missed items in that group yet. Take a drill first.'); return; } return openIntro(s); }
+  if (k === 'essay') return openEssay(x);
+}
+function flash(msg) { const d = document.createElement('div'); d.className = 'overlay'; d.innerHTML = `<div><h2>${esc(msg)}</h2><button class="btn" id="okf">OK</button></div>`; document.body.appendChild(d); d.querySelector('#okf').onclick = () => d.remove(); d.querySelector('#okf').focus(); }
+
+// ---------- home ----------
+function lastScore(code) { const log = load('log', []); const e = [...log].reverse().find(x => x.code === code); return e ? `Last: ${e.c}/${e.n}` : ''; }
+function home() {
+  document.body.classList.remove('running');
+  stopTimer(); S = null; persist();
+  const today = todayStr();
+  const days = Math.round((TEST_DATE - parseD(today)) / 864e5);
+  $('#days').textContent = days > 0 ? days : (days === 0 ? 'Today' : 'Done');
+  $('#daysl').textContent = days > 1 ? 'days to the test' : days === 1 ? 'day to the test' : days === 0 ? 'Good luck' : 'Test day has passed';
+  if (dayIdx === null) { dayIdx = PLAN.findIndex(p => p.d === today); if (dayIdx < 0) dayIdx = today < PLAN[0].d ? 0 : PLAN.length - 1; }
+  const D = PLAN[dayIdx]; const done = load('done', {});
+  const miss = load('miss', {}); const mc = g => missIds(g).length;
+  const tile = (code, t, s, cls = '') => `<button class="tile ${cls}" data-a="${code}"><span class="code">${esc(t[0])}</span><span class="t">${esc(t[1])}</span><span class="s">${esc(s)}</span></button>`;
+  const setTiles = codes => codes.map(c => { const s = BANK.sets[c]; return tile('set:' + c, [c, s.title], (lastScore(c) || (s.items.length + s.gen.reduce((a, g) => a + g.count, 0)) + ' items')); }).join('');
+  app.innerHTML = `
+  <section class="today">
+    <div class="daycard">
+      <div class="dayhead"><h2>Day ${dayIdx + 1} of 33<small>${esc(fmtD(D.d))} · ${D.h} ${D.h === 1 ? 'hour' : 'hours'}${D.d === today ? ' · today' : ''}</small></h2>
+      <div class="navd"><button id="dprev" aria-label="Previous day">‹</button><button id="dtoday" aria-label="Today" style="width:auto;padding:0 12px;font-size:15px">Today</button><button id="dnext" aria-label="Next day">›</button></div></div>
+      <ul class="tasks">${D.t.map(([lab, a], i) => { const key = D.d + ':' + i; const dn = !!done[key]; return `<li class="${dn ? 'done' : ''}"><input type="checkbox" data-k="${key}" ${dn ? 'checked' : ''} aria-label="Mark done"><span>${esc(lab)}${a.startsWith('set:') ? `<span class="last">${esc(lastScore(a.slice(4)))}</span>` : ''}</span>${a ? `<button class="btn sm" data-a="${a}">Start</button>` : '<span></span>'}</li>`; }).join('')}</ul>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>No penalty for wrong answers</b><span>Shade every item. A guess can only help.</span></div>
+      <div class="fact"><b>No calculator</b><span>Scratch paper is provided. Practice all math by hand.</span></div>
+      <div class="fact"><b>Sections lock</b><span>Each section is timed separately; you cannot go back.</span></div>
+      <div class="fact"><b>Missed items: ${Object.keys(miss).length}</b><span>Retry them under "Retry my misses" below.</span></div>
+    </div>
+  </section>
+
+  <section class="sec"><h2>Full tests</h2><p class="lead">Timed like the real ACET: each section locks when its time is up, then the essay. Take them in the morning, in one sitting.</p>
+  <div class="grid">${['DX', 'M1', 'M2', 'M3'].map(c => { const t = BANK.tests[c]; const n = t.sections.reduce((a, s) => a + s.items.length + s.gen.reduce((b, g) => b + g.count, 0), 0); const m = Math.round((t.sections.reduce((a, s) => a + s.time, 0) + 1500) / 60); return tile('test:' + c, [c, t.title], (lastScore(c) || `${n} items · about ${m} min with essay`), 'big'); }).join('')}</div></section>
+
+  <section class="sec"><h2>Drills by question type</h2><p class="lead">Each drill opens with the method. Choose timed (ACET pace) or practice (answers shown as you go).</p>
+  <div class="grp"><h3>English</h3><div class="grid">${setTiles(SPRINT.english)}</div></div>
+  <div class="grp"><h3>Reading comprehension</h3><div class="grid">${setTiles(['R1', 'R2', 'R3'])}</div></div>
+  <div class="grp"><h3>Mathematics</h3><div class="grid">${setTiles(SPRINT.math)}</div></div>
+  <div class="grp"><h3>Logical and abstract reasoning</h3><div class="grid">${setTiles(['L1', 'L2', 'A1', 'A2'])}</div></div>
+  <div class="grp"><h3>General knowledge</h3><div class="grid">${setTiles(SPRINT.gk)}</div></div>
+  </section>
+
+  <section class="sec"><h2>Unlimited practice</h2><p class="lead">These make fresh items every time, so speed drills never run out.</p>
+  <div class="row"><select id="gk" aria-label="Generator"><option value="N">Speed math (N)</option><option value="S">Number and letter series (S)</option><option value="A">Abstract figures (A-gen)</option></select>
+  <select id="gn" aria-label="Number of items"><option>10</option><option selected>15</option><option>20</option><option>30</option></select><button class="btn" id="gstart">Start</button></div>
+  <div class="grp"><h3>Sprint from the drill banks</h3><div class="row"><select id="sk" aria-label="Section"><option value="english">English</option><option value="math">Mathematics</option><option value="logic">Logical reasoning</option><option value="gk">General knowledge</option><option value="mixed">Mixed</option></select>
+  <select id="sn" aria-label="Number of items"><option>16</option><option selected>20</option><option>25</option><option>30</option><option>40</option><option>60</option></select><button class="btn" id="sstart">Start sprint</button></div></div>
+  </section>
+
+  <section class="sec"><h2>Retry my misses</h2><p class="lead">Every missed or blank answer lands here until you get it right.</p>
+  <div class="grid">${[['all', 'All sections'], ['english', 'English and reading'], ['math', 'Math and numerical'], ['logic', 'Logic and abstract'], ['gk', 'General knowledge']].map(([g, l]) => `<button class="tile" data-a="miss:${g}"><span class="misscount">${mc(g)}</span><span class="t">${l}</span><span class="s">items to retry</span></button>`).join('')}</div></section>
+
+  <section class="sec"><h2>Essay practice</h2><p class="lead">25 minutes each: 3 to plan, 18 to write, 4 to reread. Drafts are kept in this browser.</p>
+  <div class="grid">${Object.entries(ESSAYS).map(([c, p]) => `<button class="tile" data-a="essay:${c}"><span class="code">${c}</span><span class="t">${esc(p.length > 110 ? p.slice(0, 107) + '...' : p)}</span><span class="s">${(load('essay.' + c, {}).text || '').trim() ? 'Draft saved' : '25 min'}</span></button>`).join('')}</div></section>
+
+  <section class="sec"><h2>Score history</h2>${historyHTML()}</section>
+  <p class="note" style="margin-top:30px">Scores, misses and essay drafts are saved in this browser only. Questions are original practice items modeled on reported ACET formats; Ateneo does not publish official sample tests.</p>`;
+  app.querySelectorAll('[data-a]').forEach(b => b.onclick = () => startAction(b.dataset.a));
+  app.querySelectorAll('.tasks input').forEach(c => c.onchange = () => { const d = load('done', {}); if (c.checked) d[c.dataset.k] = 1; else delete d[c.dataset.k]; save('done', d); c.closest('li').classList.toggle('done', c.checked); });
+  $('#dprev').onclick = () => { dayIdx = Math.max(0, dayIdx - 1); home(); };
+  $('#dnext').onclick = () => { dayIdx = Math.min(PLAN.length - 1, dayIdx + 1); home(); };
+  $('#dtoday').onclick = () => { dayIdx = null; home(); };
+  $('#gstart').onclick = () => startAction(`gen:${$('#gk').value}:${$('#gn').value}`);
+  $('#sstart').onclick = () => startAction(`sprint:${$('#sk').value}:${$('#sn').value}`);
+  const hc = $('#hclear'); if (hc) hc.onclick = () => { const d = document.createElement('div'); d.className = 'overlay'; d.innerHTML = `<div><h2>Clear all scores and misses?</h2><p>This cannot be undone.</p><div class="row" style="justify-content:center"><button class="btn red" id="y">Clear</button><button class="btn ghost" style="color:#fff;border-color:#fff" id="n">Cancel</button></div></div>`; document.body.appendChild(d); d.querySelector('#n').onclick = () => d.remove(); d.querySelector('#y').onclick = () => { save('log', []); save('miss', {}); d.remove(); home(); }; };
+  const hcp = $('#hcopy'); if (hcp) hcp.onclick = async () => { const log = load('log', []); const txt = log.map(e => `${new Date(e.t).toLocaleString()}\t${e.title}\t${e.mode}\t${e.c}/${e.n}\t${Object.entries(e.by || {}).map(([k, v]) => k + ' ' + v[0] + '/' + v[1]).join(', ')}`).join('\n'); try { await navigator.clipboard.writeText(txt); hcp.textContent = 'Copied'; } catch (e) { hcp.textContent = 'Copy failed'; } };
+}
+function historyHTML() {
+  const log = load('log', []);
+  if (!log.length) return '<p class="lead">No scores yet. Your first entry will be the diagnostic.</p>';
+  return `<div class="scroll"><table><thead><tr><th>When</th><th>Set</th><th>Mode</th><th>Score</th><th>By section</th></tr></thead><tbody>${[...log].reverse().slice(0, 60).map(e => `<tr><td>${esc(new Date(e.t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }))} ${esc(new Date(e.t).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }))}</td><td>${esc(e.title)}</td><td>${esc(e.mode)}</td><td><b>${e.c}/${e.n}</b> (${Math.round(100 * e.c / Math.max(1, e.n))}%)</td><td class="note">${esc(Object.entries(e.by || {}).map(([k, v]) => (SECNAME[k] || k) + ' ' + v[0] + '/' + v[1]).join(' · '))}</td></tr>`).join('')}</tbody></table></div>
+  <div class="row" style="margin-top:12px"><button class="btn ghost sm" id="hcopy">Copy history</button><button class="btn ghost sm" id="hclear">Clear history</button></div>`;
+}
+
+// ---------- intro ----------
+function openIntro(sess) {
+  stopTimer();
+  const n = sess.sections.reduce((a, s) => a + s.items.length, 0); const secs = sess.sections.reduce((a, s) => a + s.time, 0);
+  const multi = sess.sections.length > 1;
+  app.innerHTML = `<div class="intro"><h2>${esc(sess.title)}</h2><p>${esc(sess.intro || '')}</p>
+  <ul>${multi ? sess.sections.map(s => `<li>${esc(s.title)}: ${s.items.length} items, ${Math.round(s.time / 60)} min</li>`).join('') + '<li>Essay: 25 min</li>' : `<li>${n} items, ${Math.round(secs / 60)} min at ACET pace</li>`}</ul>
+  <div class="mode"><label><input type="radio" name="m" value="timed" ${sess.practiceDefault ? '' : 'checked'}> Timed (answers at the end)</label><label><input type="radio" name="m" value="practice" ${sess.practiceDefault ? 'checked' : ''}> Practice (answers as I go, no clock)</label></div>
+  <div class="row"><button class="btn" id="go">Start</button><button class="btn ghost" id="back">Back</button></div></div>`;
+  $('#go').onclick = () => { sess.mode = app.querySelector('input[name=m]:checked').value; begin(sess); };
+  $('#back').onclick = home; $('#go').focus();
+  window.scrollTo(0, 0);
+}
+function begin(sess) {
+  S = { ...sess, si: 0, qi: 0, ans: {}, flag: {}, checked: {}, left: sess.sections[0].time, started: Date.now(), secStart: true };
+  sectionStart();
+}
+function sectionStart() {
+  document.body.classList.add('running');
+  const sec = S.sections[S.si];
+  if (S.sections.length > 1) {
+    stopTimer();
+    app.innerHTML = `<div class="intro"><h2>Section ${S.si + 1} of ${S.sections.length}: ${esc(sec.title)}</h2><p>${sec.items.length} items · ${Math.round(sec.time / 60)} minutes${S.mode === 'timed' ? '. When time is up, this section closes and you move on.' : '.'}</p><button class="btn" id="go">Start section</button></div>`;
+    $('#go').onclick = () => { S.left = sec.time; S.qi = 0; drawQ(); startTimer(); }; $('#go').focus();
+    window.scrollTo(0, 0); persist();
+  } else { S.left = sec.time; drawQ(); startTimer(); }
+}
+function startTimer() { stopTimer(); if (S.mode !== 'timed') return; timer = setInterval(() => { S.left--; const c = $('#clock'); if (c) { c.textContent = mmss(S.left); c.classList.toggle('low', S.left <= 60); } if (S.left <= 0) { stopTimer(); endSection(true); } else if (S.left % 10 === 0) persist(); }, 1000); }
+function stopTimer() { if (timer) clearInterval(timer); timer = null; }
+const mmss = s => { s = Math.max(0, s); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+
+// ---------- question view ----------
+function drawQ() {
+  document.body.classList.add('running');
+  const sec = S.sections[S.si]; const id = sec.items[S.qi]; const it = getItem(id); const order = view(it);
+  const chosen = S.ans[id]; const checked = S.mode === 'practice' && S.checked[id];
+  const pas = it.passage ? BANK.passages[it.passage] : null;
+  const isErr = it.type === 'err'; const isFig = it.type === 'fig';
+  const stem = isErr ? `<p class="qnum">Choose the underlined part that contains an error, or E if there is none.</p><div class="stem">${errStem(it.stem)}</div>` : `<div class="stem">${richStem(it.stem)}</div>`;
+  const opts = order.map((oi, pos) => {
+    let cls = 'opt'; if (chosen === oi) cls += ' sel';
+    if (checked) { if (oi === it.ans) cls += ' right'; else if (chosen === oi) cls += ' wrong'; }
+    const body = isFig ? GEN.svgPanel(it.optFigs[oi], 84) : isErr ? (oi === 4 ? 'No error' : '') : esc(it.opts[oi]);
+    return `<button class="${cls}" data-o="${oi}" aria-label="Choice ${LET[pos]}"><span class="L">${LET[pos]}</span>${isErr ? (oi === 4 ? '<span>No error</span>' : '') : `<span>${body}</span>`}</button>`;
+  }).join('');
+  const pal = sec.items.map((x, i) => { let c = ''; if (S.ans[x] !== undefined) c += ' a'; if (S.flag[x]) c += ' f'; if (i === S.qi) c += ' c'; if (S.mode === 'practice' && S.checked[x]) c += getItem(x).ans === S.ans[x] ? ' ok' : ' no'; return `<button class="${c}" data-q="${i}" aria-label="Question ${i + 1}">${i + 1}</button>`; }).join('');
+  app.innerHTML = `<div class="run"><div class="rbar"><div><div class="ti">${esc(S.title)}</div><div class="st">${S.sections.length > 1 ? esc(sec.title) + ' · ' : ''}Question ${S.qi + 1} of ${sec.items.length}</div></div><span class="sp"></span>${S.mode === 'timed' ? `<span class="clock ${S.left <= 60 ? 'low' : ''}" id="clock">${mmss(S.left)}</span><button id="pause">Pause</button>` : ''}<button id="end">${S.sections.length > 1 && S.si < S.sections.length - 1 ? 'End section' : 'Finish'}</button></div>
+  <div class="qwrap ${pas ? 'wp' : ''}">${pas ? `<div class="passage"><h3>${esc(pas.title)}</h3>${pas.text.split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('')}</div>` : ''}
+  <div><div class="qnum">${esc(SECNAME[it.section] || '')}</div>${stem}${isFig ? GEN.figHTML(it.fig) : ''}<div class="opts ${isErr ? 'err' : ''} ${isFig ? 'figs' : ''}">${opts}</div>
+  ${checked ? `<div class="exp"><b class="${chosen === it.ans ? 'ok' : 'no'}">${chosen === it.ans ? 'Correct.' : 'Not quite. The answer is ' + LET[order.indexOf(it.ans)] + '.'}</b>${esc(it.exp || '')}</div>` : ''}
+  <div class="qnav"><button class="btn ghost" id="prev" ${S.qi === 0 ? 'disabled' : ''}>Previous</button>${S.mode === 'practice' && !checked ? `<button class="btn" id="check" ${chosen === undefined ? 'disabled' : ''}>Check</button>` : `<button class="btn" id="next">${S.qi < sec.items.length - 1 ? 'Next' : (S.si < S.sections.length - 1 ? 'End section' : 'Finish')}</button>`}<button class="btn ghost" id="flag">${S.flag[id] ? 'Unflag' : 'Flag for second pass'}</button></div>
+  <div class="pal">${pal}</div></div></div></div>`;
+  app.querySelectorAll('.opt').forEach(b => b.onclick = () => { if (checked) return; S.ans[id] = +b.dataset.o; drawQ(); });
+  app.querySelectorAll('.pal button').forEach(b => b.onclick = () => { S.qi = +b.dataset.q; drawQ(); });
+  const nx = $('#next'); if (nx) nx.onclick = next;
+  const ck = $('#check'); if (ck) ck.onclick = () => { S.checked[id] = 1; drawQ(); };
+  $('#prev').onclick = () => { if (S.qi > 0) { S.qi--; drawQ(); } };
+  $('#flag').onclick = () => { S.flag[id] = !S.flag[id]; drawQ(); };
+  $('#end').onclick = () => confirmEnd();
+  const pz = $('#pause'); if (pz) pz.onclick = pause;
+  persist();
+}
+function next() { const sec = S.sections[S.si]; if (S.qi < sec.items.length - 1) { S.qi++; drawQ(); window.scrollTo(0, 0); } else confirmEnd(); }
+function confirmEnd() {
+  const sec = S.sections[S.si]; const blank = sec.items.filter(x => S.ans[x] === undefined).length;
+  const d = document.createElement('div'); d.className = 'overlay';
+  d.innerHTML = `<div><h2>${S.si < S.sections.length - 1 ? 'End this section?' : 'Finish?'}</h2><p>${blank ? `${blank} item${blank > 1 ? 's are' : ' is'} still blank. With no penalty, shade a guess first.` : 'Every item has an answer.'}${S.si < S.sections.length - 1 ? ' You cannot return to this section.' : ''}</p><div class="row" style="justify-content:center"><button class="btn" id="y">${S.si < S.sections.length - 1 ? 'End section' : 'Finish'}</button><button class="btn ghost" style="color:#fff;border-color:#fff" id="n">Keep working</button></div></div>`;
+  document.body.appendChild(d); d.querySelector('#n').onclick = () => d.remove(); d.querySelector('#y').onclick = () => { d.remove(); endSection(false); }; d.querySelector('#y').focus();
+}
+function pause() { stopTimer(); const d = document.createElement('div'); d.className = 'overlay'; d.innerHTML = `<div><h2>Paused</h2><p>${mmss(S.left)} left in this section.</p><button class="btn" id="r">Resume</button></div>`; document.body.appendChild(d); d.querySelector('#r').onclick = () => { d.remove(); startTimer(); }; d.querySelector('#r').focus(); }
+function endSection(timeUp) {
+  stopTimer();
+  if (S.si < S.sections.length - 1) {
+    S.si++; S.qi = 0;
+    if (timeUp) { const d = document.createElement('div'); d.className = 'overlay'; d.innerHTML = `<div><h2>Time is up</h2><p>That section is closed.</p><button class="btn" id="r">Continue</button></div>`; document.body.appendChild(d); d.querySelector('#r').onclick = () => { d.remove(); sectionStart(); }; d.querySelector('#r').focus(); }
+    else sectionStart();
+    return;
+  }
+  results();
+}
+
+// ---------- results ----------
+function results() {
+  document.body.classList.remove('running');
+  const by = {}; let c = 0, n = 0; const miss = load('miss', {});
+  for (const sec of S.sections) for (const id of sec.items) {
+    const it = getItem(id); const k = it.section; by[k] = by[k] || [0, 0]; by[k][1]++; n++;
+    if (S.ans[id] === it.ans) { by[k][0]++; c++; delete miss[id]; } else miss[id] = { t: Date.now() };
+  }
+  save('miss', miss);
+  const log = load('log', []); log.push({ t: Date.now(), code: S.code, title: S.title, mode: S.mode, c, n, by }); save('log', log);
+  const essay = S.essay; const sess = S; S = null; persist();
+  app.innerHTML = `<div class="res"><h2 style="font-size:clamp(26px,4vw,38px)">${esc(sess.title)}</h2>
+  <div class="score" style="margin-top:14px"><div><b>${c}/${n}</b></div><div><div style="font:700 24px Archivo,sans-serif">${Math.round(100 * c / Math.max(1, n))}%</div><div class="note">${sess.mode === 'timed' ? 'Timed' : 'Practice'} · missed items saved to "Retry my misses"</div></div></div>
+  <div class="bars">${Object.entries(by).map(([k, v]) => { const p = Math.round(100 * v[0] / v[1]); return `<div class="bar"><span>${esc(SECNAME[k] || k)}</span><span class="tr"><i class="${p < 60 ? 'lo' : ''}" style="width:${Math.max(2, p)}%"></i></span><span>${v[0]}/${v[1]}</span></div>`; }).join('')}</div>
+  <div class="row" style="margin-top:20px">${essay ? `<button class="btn" id="ess">Go to the essay (25 min)</button>` : ''}<button class="btn ${essay ? 'ghost' : ''}" id="home">Back to the plan</button></div>
+  <div class="rev"><h3 style="font-size:22px">Review every item</h3>${sess.sections.map(sec => `${sess.sections.length > 1 ? `<h3 style="margin-top:18px">${esc(sec.title)}</h3>` : ''}${sec.items.map((id, i) => { const it = getItem(id); const order = view(it); const yours = sess.ans[id]; const ok = yours === it.ans; const L = x => x === undefined ? 'blank' : LET[order.indexOf(x)];
+    const pas = it.passage ? BANK.passages[it.passage] : null;
+    const st = it.type === 'err' ? errStem(it.stem) : richStem(it.stem);
+    const ops = it.type === 'fig' ? `<div class="opts figs" style="max-width:600px">${order.map((oi, p) => `<div class="opt ${oi === it.ans ? 'right' : (oi === yours ? 'wrong' : '')}"><span class="L">${LET[p]}</span>${GEN.svgPanel(it.optFigs[oi], 70)}</div>`).join('')}</div>` : it.type === 'err' ? '' : `<ol type="A" style="margin:6px 0">${order.map(oi => `<li class="${oi === it.ans ? 'ok' : (oi === yours ? 'no' : '')}">${esc(it.opts[oi])}</li>`).join('')}</ol>`;
+    return `<details ${ok ? '' : ''}><summary><span class="m ${ok ? 'ok' : 'no'}">${ok ? '✓' : '✗'}</span><span>${i + 1}. ${esc((it.type === 'err' ? it.stem.replace(/\{[A-D]\|([^}]*)\}/g, '$1') : it.stem.replace(/<\/?u>/g, '')).slice(0, 110))}</span></summary>
+    <div style="padding:8px 0 4px 30px">${pas ? `<p class="note">Passage: ${esc(pas.title)}</p>` : ''}<div class="stem" style="font-size:16px">${st}</div>${it.type === 'fig' ? GEN.figHTML(it.fig) : ''}${ops}<p><b>Your answer:</b> ${L(yours)} · <b>Correct:</b> ${L(it.ans)}</p><div class="exp">${esc(it.exp || '')}</div></div></details>`; }).join('')}`).join('')}</div></div>`;
+  $('#home').onclick = home; const e = $('#ess'); if (e) e.onclick = () => openEssay(essay);
+  window.scrollTo(0, 0);
+}
+
+// ---------- essay ----------
+let etimer = null;
+function openEssay(code) {
+  stopTimer(); if (etimer) clearInterval(etimer);
+  const st = load('essay.' + code, { text: '', left: 1500 });
+  let left = st.left ?? 1500; let running = false;
+  app.innerHTML = `<div class="essay" style="margin-top:24px"><div class="row" style="justify-content:space-between"><h2 style="font-size:clamp(24px,3.6vw,32px)">Essay ${esc(code)}</h2><div class="row"><span class="clock" id="eclock" style="color:var(--blue2)">${mmss(left)}</span><button class="btn" id="est">Start timer</button></div></div>
+  <p class="stem">${esc(ESSAYS[code])}</p><p class="note">Plan 3 min · write 18 min · reread 4 min. One clear point, one specific story, an ending that ties back to the prompt.</p>
+  <textarea id="et" aria-label="Your essay" placeholder="Write here...">${esc(st.text)}</textarea>
+  <div class="row" style="margin-top:10px;justify-content:space-between"><span class="note" id="wc"></span><div class="row"><button class="btn ghost sm" id="ecopy">Copy essay</button><button class="btn ghost sm" id="ereset">Reset timer</button><button class="btn sm" id="eback">Back to the plan</button></div></div>
+  <h3 style="margin-top:24px;font-size:20px">Tutor's scoring guide (out of 20)</h3><div class="scroll"><table class="rub"><tbody><tr><td>Answers the prompt (5)</td><td>Every paragraph serves one clear main point that answers the question.</td></tr><tr><td>Specific evidence (5)</td><td>A concrete story, scene or example, not general statements.</td></tr><tr><td>Organization (5)</td><td>Clear opening, a body that develops the point, an ending that ties back.</td></tr><tr><td>Language (5)</td><td>Correct grammar, varied sentences, precise words, no spelling slips.</td></tr></tbody></table></div></div>`;
+  const ta = $('#et'); const wc = () => { $('#wc').textContent = (ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0) + ' words'; };
+  const keep = () => save('essay.' + code, { text: ta.value, left });
+  wc(); ta.oninput = () => { wc(); keep(); };
+  $('#est').onclick = () => { running = !running; $('#est').textContent = running ? 'Pause timer' : 'Start timer'; if (running) { etimer = setInterval(() => { left--; $('#eclock').textContent = mmss(left); $('#eclock').style.color = left <= 240 ? 'var(--red)' : 'var(--blue2)'; if (left % 5 === 0) keep(); if (left <= 0) { clearInterval(etimer); running = false; keep(); flash('Time is up. Put your pencil down.'); } }, 1000); } else { clearInterval(etimer); keep(); } };
+  $('#ereset').onclick = () => { clearInterval(etimer); running = false; left = 1500; $('#eclock').textContent = mmss(left); $('#est').textContent = 'Start timer'; keep(); };
+  $('#ecopy').onclick = async () => { try { await navigator.clipboard.writeText(ESSAYS[code] + '\n\n' + ta.value); $('#ecopy').textContent = 'Copied'; } catch (e) { $('#ecopy').textContent = 'Copy failed'; } };
+  $('#eback').onclick = () => { clearInterval(etimer); keep(); home(); };
+  window.scrollTo(0, 0);
+}
+
+// ---------- printable booklet, key and answer sheet (used to make the PDFs) ----------
+function printView(kind, code) {
+  const t = BANK.tests[code]; document.querySelector('.top').style.display = 'none';
+  let n = 0; const rows = [];
+  const secs = t.sections.map(sec => ({ ...sec, ids: [...sec.items.map(i => i.id), ...sec.gen.flatMap(g => genItems(g).map(i => i.id))] }));
+  if (kind === 'sheet') {
+    app.innerHTML = `<div class="pb"><h1>${esc(t.title)}: answer sheet</h1><p>Name: ______________________ Date: ____________ Shade one circle per item. No penalty for wrong answers.</p>${secs.map(sec => { const s0 = n; return `<h2>${esc(sec.title)} (${Math.round(sec.time / 60)} min)</h2><div class="sheet">${sec.ids.map(id => { n++; const it = getItem(id); return `<div>${n}.${[...Array(it.opts.length)].map((_, j) => `<i>${LET[j]}</i>`).join('')}</div>`; }).join('')}</div>`; }).join('')}</div>`;
+    return;
+  }
+  if (kind === 'key') {
+    app.innerHTML = `<div class="pb"><h1>${esc(t.title)}: answer key</h1>${secs.map(sec => `<h2>${esc(sec.title)}</h2>${sec.ids.map(id => { n++; const it = getItem(id); const order = view(it); return `<p style="margin:4px 0"><b>${n}. ${LET[order.indexOf(it.ans)]}</b> ${esc(it.exp || '')}</p>`; }).join('')}`).join('')}</div>`;
+    return;
+  }
+  let lastP = null;
+  app.innerHTML = `<div class="pb"><h1>${esc(t.title)}</h1><p>${esc(t.intro)} No calculators. Shade answers on the answer sheet.</p>${secs.map(sec => `<h2>${esc(sec.title)} · ${sec.ids.length} items · ${Math.round(sec.time / 60)} minutes</h2>${sec.ids.map(id => { n++; const it = getItem(id); const order = view(it); let pre = '';
+    if (it.passage && it.passage !== lastP) { const p = BANK.passages[it.passage]; pre = `<div class="pp"><b>${esc(p.title)}</b>${p.text.split(/\n+/).map(x => `<p>${esc(x)}</p>`).join('')}</div>`; } lastP = it.passage;
+    const st = it.type === 'err' ? errStem(it.stem) + '<br><span class="note">(A) (B) (C) (D) (E) No error</span>' : richStem(it.stem);
+    const ops = it.type === 'err' ? '' : it.type === 'fig' ? `<div class="po figs">${order.map((oi, p) => `<div><b>${LET[p]}</b> ${GEN.svgPanel(it.optFigs[oi], 64)}</div>`).join('')}</div>` : `<div class="po">${order.map((oi, p) => `<div>(${LET[p]}) ${esc(it.opts[oi])}</div>`).join('')}</div>`;
+    return `${pre}<div class="pq"><div class="stem"><b>${n}.</b> ${st}</div>${it.type === 'fig' ? GEN.figHTML(it.fig) : ''}${ops}</div>`; }).join('')}`).join('')}<h2>Essay · 25 minutes</h2><p class="stem">${esc(t.essay)}</p></div>`;
+}
+
+// ---------- keep a test in progress across reloads ----------
+function persist() { try { window.claude?.hot?.snapshot?.(() => S ? { S } : {}); } catch (e) { } save('cur', S); }
+document.addEventListener('keydown', e => {
+  if (!S || document.querySelector('.overlay') || /TEXTAREA|INPUT|SELECT/.test(document.activeElement.tagName)) return;
+  const k = e.key.toUpperCase(); const btns = [...app.querySelectorAll('.opt')];
+  const i = LET.indexOf(k); if (i >= 0 && btns[i]) { btns[i].click(); return; }
+  if (e.key === 'ArrowRight') { const b = $('#next') || $('#check'); if (b && !b.disabled) b.click(); }
+  if (e.key === 'ArrowLeft') { const b = $('#prev'); if (b && !b.disabled) b.click(); }
+});
+
+function start(data) {
+  const h = location.hash.slice(1); const m = h.match(/^(print|key|sheet)-(DX|M1|M2|M3)$/);
+  if (m) return printView(m[1], m[2]);
+  const cur = (data && data.S) || load('cur', null);
+  if (cur && cur.sections) {
+    home(); S = cur; save('cur', S);
+    const d = document.createElement('div'); d.className = 'overlay';
+    d.innerHTML = `<div><h2>Resume ${esc(S.title)}?</h2><p>Your answers so far were saved.</p><div class="row" style="justify-content:center"><button class="btn" id="y">Resume</button><button class="btn ghost" style="color:#fff;border-color:#fff" id="n">Discard</button></div></div>`;
+    document.body.appendChild(d);
+    d.querySelector('#y').onclick = () => { d.remove(); drawQ(); startTimer(); };
+    d.querySelector('#n').onclick = () => { d.remove(); S = null; save('cur', null); home(); };
+    return;
+  }
+  home();
+}
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+}
+</script>
+</body>
+</html>

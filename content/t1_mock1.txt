@@ -1,0 +1,666 @@
+@test M1
+title: Mock exam 1
+intro: Full timed mock. Take it in one sitting in the morning, with only pencil and scratch paper. Each section locks when its time runs out, as on the real ACET.
+essay: Write about a tradition from either of your cultures that you would like to keep alive. Why does it matter to you? (25 minutes)
+
+@section english | English proficiency | 720
+?e The quality of the mangoes {A|have} {B|improved} {C|since} the farmers {D|began} using organic methods.
+!A
+= The subject is "quality" (singular): "has improved."
+
+?e Hiroshi {A|speaks} Tagalog {B|more fluent} than {C|any} other student {D|in} our class.
+!B
+= "Speaks" is an action verb, so it needs the adverb: "more fluently."
+
+?e {A|Whom} do you think {B|will win} the {C|regional} quiz bee {D|this year}?
+!A
+= The pronoun is the subject of "will win" ("do you think" is an aside), so it must be "Who."
+
+?e The museum {A|has} {B|displayed} {C|their} newest collection {D|since} March.
+!C
+= "Museum" is singular, so the possessive is "its."
+
+?e Sinigang {A|is} a sour soup {B|that} is {C|usually} made {D|with} tamarind.
+!E
+= Every part is correct. No error.
+
+?e By the time we {A|reached} the stadium, the concert {B|already started} {C|and} the gates {D|were} closed.
+!B
+= The concert started before we arrived, so it needs the past perfect: "had already started."
+
+? The report was <u>written by Lea and I</u>.
+a) written by Lea and I
+b) written by Lea and me
+c) written by me and Lea's
+d) wrote by Lea and me
+!b
+= After the preposition "by," use the object pronoun "me."
+
+? <u>Each of the dancers have</u> a costume made by hand.
+a) Each of the dancers have
+b) Each of the dancers has
+c) Each dancers has
+d) All of the dancer has
+!b
+= "Each" is singular: "Each ... has."
+
+? We visited Kyoto, Nara, <u>and also went to Osaka</u>.
+a) and also went to Osaka
+b) and Osaka
+c) and going to Osaka
+d) also Osaka was visited
+!b
+= The list is three places after "visited": Kyoto, Nara, and Osaka.
+
+? The typhoon was strong, <u>therefore classes were suspended</u>.
+a) therefore classes were suspended
+b) so classes were suspended
+c) therefore, classes suspended
+d) classes therefore suspending
+!b
+= "Therefore" cannot join two sentences after a comma. "So" can.
+
+? LIBRARY : BOOKS :: ARMORY : ____
+a) soldiers
+b) weapons
+c) castles
+d) battles
+!b
+= A library stores books; an armory stores weapons.
+
+? ACORN : OAK :: ____
+a) egg : bird
+b) leaf : tree
+c) apple : orchard
+d) seed : soil
+!a
+= An acorn grows into an oak; an egg develops into a bird. A leaf is part of a tree, a different relationship.
+
+? GLOVE : HAND :: ____
+a) hat : head
+b) shoe : lace
+c) ring : finger
+d) sock : shoe
+!a
+= A glove covers the hand; a hat covers the head. A ring is worn on a finger but does not cover it.
+
+? TIMID : BOLD :: ____
+a) generous : kind
+b) humble : arrogant
+c) quick : fast
+d) quiet : silent
+!b
+= Timid and bold are opposites; humble and arrogant are opposites. The other pairs are synonyms.
+
+? ODOMETER : DISTANCE :: SEISMOGRAPH : ____
+a) earthquakes
+b) weight
+c) speed
+d) rainfall
+!a
+= An odometer measures distance traveled; a seismograph records earthquakes.
+
+? Choose the word closest in meaning to ARDUOUS.
+a) difficult and tiring
+b) loving
+c) quick
+d) dry
+!a
+= An arduous climb or task needs great effort.
+
+? Choose the word OPPOSITE in meaning to VERBOSE.
+a) wordy
+b) concise
+c) loud
+d) false
+!b
+= Verbose means using too many words; concise means brief and clear.
+
+? Choose the word closest in meaning to PRAGMATIC.
+a) practical
+b) dramatic
+c) magical
+d) proud
+!a
+= Pragmatic means dealing with things in a practical way.
+
+? The mayor's speech was so ____ that many listeners fell asleep.
+a) riveting
+b) tedious
+c) brief
+d) inspiring
+!b
+= Listeners falling asleep means the speech was boring, or tedious.
+
+? Unlike her ____ brother, who spends every peso he earns, Aiko saves carefully.
+a) thrifty
+b) extravagant
+c) wealthy
+d) honest
+!b
+= "Unlike" signals contrast with saving; someone who spends everything is extravagant.
+
+? The witness's account was ____; every detail matched the security video.
+a) accurate
+b) vague
+c) false
+d) emotional
+!a
+= Details that match the video show the account was accurate.
+
+? Kenji practiced the piano for hours every day. ____, he won first prize at the competition.
+a) However
+b) As a result
+c) For instance
+d) On the other hand
+!b
+= The prize is a result of the practice.
+
+? Arrange the sentences in logical order. (P) She soon realized the menu was in Japanese only. (Q) Lina entered a small restaurant in Osaka. (R) Luckily, the owner drew pictures to help her order. (S) Hungry, she sat down by the window.
+a) Q S P R
+b) S Q P R
+c) Q P S R
+d) Q S R P
+!a
+= She enters (Q), sits (S), sees the problem (P), gets help (R).
+
+? (1) Mangroves grow along tropical coasts. (2) Their roots trap mud and protect shores from waves. (3) They also shelter young fish and crabs. (4) Many people enjoy eating ripe mangoes in summer. (5) Losing mangroves leaves coastal towns exposed to storms. Which sentence does not belong?
+a) Sentence 2
+b) Sentence 3
+c) Sentence 4
+d) Sentence 5
+!c
+= Sentence 4 is about mangoes, a fruit, not mangrove trees.
+
+@section reading | Reading comprehension | 600
+@passage P-M1a Why Coral Turns White
+A coral reef looks like a garden of rocks and plants, but corals are animals. Each coral is a colony of tiny creatures called polyps. Inside their tissues live microscopic algae, which use sunlight to make food through photosynthesis. The algae share much of that food with the coral, and in return they get shelter. The algae also give corals most of their color.
+
+This partnership is sensitive to heat. When seawater stays even one or two degrees above its usual summer maximum for several weeks, the stressed corals expel their algae. Without them, the coral's tissue becomes nearly transparent, and the white skeleton underneath shows through. Scientists call this bleaching.
+
+A bleached coral is not yet dead. If the water cools soon enough, the algae can return and the coral can recover. But if the heat lasts, the coral starves. Repeated bleaching gives reefs too little time to recover between events. This is a serious concern for the Philippines, which lies within the Coral Triangle, the region with the greatest variety of marine life on Earth. Millions of Filipinos depend on reef fish for food and income.
+@endpassage
+
+? What is the main purpose of the passage?
+a) To explain what coral bleaching is, why it happens and why it matters
+b) To describe how to snorkel safely
+c) To argue that corals are plants
+d) To list the fish found in the Coral Triangle
+!a
+= The passage defines bleaching, explains its cause and recovery, and ends with why it matters to the Philippines.
+
+? According to the passage, corals turn white because
+a) their skeletons change color in sunlight
+b) they expel the algae that give them color
+c) fish eat their outer layer
+d) the water becomes polluted with paint
+!b
+= Without the algae, the tissue is nearly transparent and the white skeleton shows.
+
+? The word "partnership" in the second paragraph refers to the relationship between
+a) scientists and fishermen
+b) corals and algae
+c) fish and reefs
+d) the Philippines and its neighbors
+!b
+= It points back to the coral and algae sharing food and shelter, described in paragraph 1.
+
+? Which statement is supported by the passage?
+a) A bleached coral is always dead.
+b) A bleached coral can recover if the water cools soon enough.
+c) Bleaching is caused by cold water.
+d) Corals make their own food without help.
+!b
+= Paragraph 3: "If the water cools soon enough, the algae can return and the coral can recover."
+
+? Why does the author mention that millions of Filipinos depend on reef fish?
+a) To show that bleaching is a human problem as well as an environmental one
+b) To recommend eating less fish
+c) To prove that the Coral Triangle is shrinking
+d) To explain photosynthesis
+!a
+= It connects reef damage to people's food and income.
+@endgroup
+
+@passage P-M1b A Language for a Nation
+When the Commonwealth of the Philippines was created in 1935, its leaders faced a question that many new nations face: which language should unite a country where people speak dozens of languages? English was the language of government and schools, introduced by the Americans. Spanish was still used by the older elite. Yet most Filipinos spoke neither as their first language.
+
+In 1937, President Manuel L. Quezon proclaimed that the national language would be based on Tagalog, the language of Manila and the surrounding provinces. The choice was not universally popular. Speakers of Cebuano, Ilocano, Hiligaynon and other languages felt that their own tongues had been passed over. To soften this feeling, the national language was later renamed "Pilipino," and the 1987 Constitution calls it "Filipino," describing a language that should continue to develop by drawing on other Philippine and foreign languages.
+
+Today, Filipino and English are both official languages. Most Filipinos are at least bilingual, and many switch freely between languages in a single sentence, a habit sometimes called Taglish. Critics worry that this mixing weakens both languages; others see it as proof of a flexible, living national language.
+@endpassage
+
+? The passage is mainly about
+a) how English came to the Philippines
+b) the choice and development of the Philippine national language
+c) the life of Manuel L. Quezon
+d) how to learn Tagalog quickly
+!b
+= It covers the problem, Quezon's choice, the renaming and the language today.
+
+? Why was the choice of Tagalog "not universally popular"?
+a) It was a foreign language.
+b) Speakers of other Philippine languages felt passed over.
+c) No one in Manila spoke it.
+d) It had no written form.
+!b
+= The passage names Cebuano, Ilocano and Hiligaynon speakers who felt their languages were passed over.
+
+? According to the passage, the national language was renamed "Pilipino" in order to
+a) make it easier to spell
+b) reduce resentment among speakers of other languages
+c) follow an American law
+d) replace English in schools
+!b
+= "To soften this feeling" refers to the resentment just described.
+
+? How does the 1987 Constitution describe Filipino, according to the passage?
+a) As identical to Tagalog
+b) As a language that should keep developing by drawing on other languages
+c) As a language for government use only
+d) As a dialect of English
+!b
+= It describes a language that "should continue to develop by drawing on other Philippine and foreign languages."
+
+? The author presents the debate about Taglish by
+a) supporting only the critics
+b) supporting only the defenders
+c) giving both views without deciding
+d) refusing to mention it
+!c
+= The last sentence states the critics' worry and the opposing view, and stops there.
+@endgroup
+
+@section math | Mathematics | 1200
+? 2 1/2 x 1 3/5 =
+a) 2 3/10
+b) 3 1/2
+c) 4
+d) 4 1/2
+!c
+= 5/2 x 8/5 = 40/10 = 4.
+
+? 0.6 / 0.02 =
+a) 0.3
+b) 3
+c) 30
+d) 300
+!c
+= Multiply both by 100: 60 / 2 = 30.
+
+? 35 is what percent of 140?
+a) 20%
+b) 25%
+c) 30%
+d) 35%
+!b
+= 35 / 140 = 1/4 = 25%.
+
+? If 3(x - 2) = 2x + 4, what is x?
+a) 2
+b) 6
+c) 8
+d) 10
+!d
+= 3x - 6 = 2x + 4, so x = 10.
+
+? What is the positive solution of x^2 - x - 12 = 0?
+a) 3
+b) 4
+c) 6
+d) 12
+!b
+= (x - 4)(x + 3) = 0, so x = 4 or x = -3.
+
+? If x + 1/x = 5, what is x^2 + 1/x^2?
+a) 23
+b) 25
+c) 27
+d) 10
+!a
+= Square both sides: x^2 + 2 + 1/x^2 = 25, so x^2 + 1/x^2 = 23.
+
+? (3a^2 b)^3 =
+a) 9a^6 b^3
+b) 27a^5 b^3
+c) 27a^6 b^3
+d) 3a^6 b^3
+!c
+= Cube each factor: 3^3 = 27, (a^2)^3 = a^6, b^3.
+
+? A line has slope 3 and y-intercept -2. What is y when x = 4?
+a) 10
+b) 12
+c) 14
+d) 6
+!a
+= y = 3x - 2 = 12 - 2 = 10.
+
+? |-7| - |3 - 5| =
+a) 5
+b) -9
+c) 9
+d) -5
+!a
+= 7 - 2 = 5.
+
+? What is the sum of the interior angles of a pentagon?
+a) 360°
+b) 540°
+c) 720°
+d) 900°
+!b
+= (5 - 2) x 180° = 540°.
+
+? What is the area of a triangle with base 12 and height 7?
+a) 42
+b) 84
+c) 19
+d) 38
+!a
+= (1/2)(12)(7) = 42.
+
+? A square has a diagonal of 8. What is its area?
+a) 16
+b) 32
+c) 64
+d) 16 sqrt(2)
+!b
+= Area of a square = (diagonal^2) / 2 = 64 / 2 = 32.
+
+? Kenji is 4 years older than Rin. The sum of their ages is 30. How old is Rin?
+a) 11
+b) 13
+c) 15
+d) 17
+!b
+= R + (R + 4) = 30, so R = 13.
+
+? A can finish a job in 4 days and B in 12 days. Working together, how many days do they take?
+a) 3
+b) 4
+c) 6
+d) 8
+!a
+= 1/4 + 1/12 = 4/12 = 1/3 job per day, so 3 days.
+
+? How many liters of pure alcohol must be added to 12 liters of a 25% alcohol solution to make a 40% solution?
+a) 2
+b) 3
+c) 4
+d) 6
+!b
+= (3 + a) / (12 + a) = 0.4, so 3 + a = 4.8 + 0.4a, 0.6a = 1.8, a = 3.
+
+? What is the median of 12, 15, 11, 20, 18, 15, 9?
+a) 14
+b) 15
+c) 16
+d) 18
+!b
+= Sorted: 9, 11, 12, 15, 15, 18, 20. The middle (4th) value is 15.
+
+? In how many different orders can the letters of MANGO be arranged?
+a) 25
+b) 60
+c) 120
+d) 720
+!c
+= Five different letters: 5! = 120.
+
+? A card is drawn from a standard 52-card deck. What is the probability it is a king?
+a) 1/4
+b) 1/13
+c) 1/26
+d) 1/52
+!b
+= 4 kings / 52 cards = 1/13.
+
+? What is the 6th term of the sequence 2, 6, 18, 54, ...?
+a) 162
+b) 324
+c) 486
+d) 1458
+!c
+= Multiply by 3 each time: 162 (5th), 486 (6th).
+
+? ₱5,000 is divided among A, B and C in the ratio 2 : 3 : 5. How much does C get?
+a) ₱1,000
+b) ₱1,500
+c) ₱2,000
+d) ₱2,500
+!d
+= 10 parts of ₱500; C gets 5 parts = ₱2,500.
+
+@section numerical | Numerical ability | 350
+@gen N 8 2101
+@gen S 6 2102
+
+@section logic | Logical reasoning | 480
+? Some books are novels. All novels are stories. Which must be true?
+a) All books are stories.
+b) Some books are stories.
+c) All stories are novels.
+d) No book is a story.
+!b
+= The books that are novels must be stories.
+
+? No reptiles have fur. All snakes are reptiles. Which must be true?
+a) Some snakes have fur.
+b) No snakes have fur.
+c) All reptiles are snakes.
+d) Some furry animals are snakes.
+!b
+= Snakes are inside the reptile circle, which shares nothing with furry animals.
+
+? If the store is open, the lights are on. The lights are off. Which must be true?
+a) The store is open.
+b) The store is closed.
+c) The power is out.
+d) Nothing can be concluded.
+!b
+= If the store were open, the lights would be on. They are off, so the store is closed.
+
+? All cats meow. Tom meows. Which must be true?
+a) Tom is a cat.
+b) Tom is not a cat.
+c) Tom may or may not be a cat.
+d) All animals that meow are cats.
+!c
+= The statements do not say only cats meow.
+
+? Five people sit in seats 1 to 5 in a row. A sits in seat 1 and E in seat 5. B sits immediately between A and D. C sits next to E. Who sits in seat 3?
+a) B
+b) C
+c) D
+d) E
+!c
+= A(1), B(2), D(3), C(4), E(5).
+
+? Ana's mother is the only daughter of Pedro. How is Pedro related to Ana?
+a) Father
+b) Uncle
+c) Grandfather
+d) Brother
+!c
+= Pedro is the father of Ana's mother.
+
+? In a code, PEN is written 16-5-14. How is INK written?
+a) 9-14-11
+b) 9-13-11
+c) 8-14-11
+d) 9-14-10
+!a
+= Each letter becomes its position in the alphabet: I = 9, N = 14, K = 11.
+
+? You face east, turn left, turn left again, then turn right. Which way do you face?
+a) North
+b) South
+c) East
+d) West
+!a
+= East, then north, then west, then north.
+
+@section abstract | Abstract reasoning | 480
+@gen A 12 2103
+
+@section gk | General knowledge | 480
+? Ferdinand Magellan's 1519 to 1522 expedition sailed for which country?
+a) Portugal
+b) Spain
+c) England
+d) Netherlands
+!b
+= Magellan was Portuguese but sailed for Spain.
+
+? Who wrote the Kartilya ng Katipunan, the Katipunan's code of conduct?
+a) Andres Bonifacio
+b) Emilio Jacinto
+c) Apolinario Mabini
+d) Jose Rizal
+!b
+= Emilio Jacinto, the "Brains of the Katipunan."
+
+? Who founded the newspaper La Solidaridad in 1889?
+a) Graciano Lopez Jaena
+b) Jose Rizal
+c) Antonio Luna
+d) Andres Bonifacio
+!a
+= Graciano Lopez Jaena founded it in Barcelona; Marcelo H. del Pilar later edited it.
+
+? Where was Jose Rizal exiled from 1892 to 1896?
+a) Palawan
+b) Dapitan
+c) Guam
+d) Hong Kong
+!b
+= Dapitan, in Zamboanga del Norte.
+
+? Who was elected president at the Tejeros Convention in 1897?
+a) Andres Bonifacio
+b) Emilio Aguinaldo
+c) Mariano Trias
+d) Artemio Ricarte
+!b
+= Aguinaldo was elected president; Bonifacio was elected Director of the Interior but his election was challenged.
+
+? Which young general died defending Tirad Pass in 1899?
+a) Antonio Luna
+b) Gregorio del Pilar
+c) Emilio Jacinto
+d) Miguel Malvar
+!b
+= Gregorio del Pilar, aged 24, held the pass to cover Aguinaldo's retreat.
+
+? The Thomasites who arrived in 1901 were American
+a) soldiers
+b) teachers
+c) missionaries
+d) engineers
+!b
+= They were teachers, named after the ship USAT Thomas.
+
+? In what year was the Commonwealth of the Philippines established?
+a) 1916
+b) 1935
+c) 1941
+d) 1946
+!b
+= November 15, 1935.
+
+? In what year did the Bataan Death March take place?
+a) 1941
+b) 1942
+c) 1944
+d) 1945
+!b
+= April 1942, after the fall of Bataan.
+
+? Who was the first president of the Third Republic, after independence in 1946?
+a) Elpidio Quirino
+b) Manuel Roxas
+c) Sergio Osmena
+d) Ramon Magsaysay
+!b
+= Manuel Roxas took office on July 4, 1946.
+
+? What does EDSA stand for?
+a) Epifanio de los Santos Avenue
+b) East Diliman Street Avenue
+c) Emilio de Santos Avenue
+d) Ermita District South Avenue
+!a
+= The highway is named after Epifanio de los Santos, a historian and writer.
+
+? Under the 1987 Constitution, party-list representatives make up what share of the House?
+a) 10%
+b) 20%
+c) 25%
+d) 50%
+!b
+= Party-list representatives make up 20% of the total membership of the House.
+
+? Who appoints the justices of the Supreme Court?
+a) The Senate
+b) The President, from nominees of the Judicial and Bar Council
+c) The people, by election
+d) The Chief Justice
+!b
+= The President appoints from a list prepared by the Judicial and Bar Council.
+
+? The Puerto Princesa Underground River is in which province?
+a) Bohol
+b) Palawan
+c) Surigao del Norte
+d) Cebu
+!b
+= Palawan; it is a UNESCO World Heritage site.
+
+? Mayon Volcano, known for its near-perfect cone, is in which province?
+a) Albay
+b) Sorsogon
+c) Batangas
+d) Camarines Sur
+!a
+= Albay, in the Bicol Region.
+
+? What is the capital of South Korea?
+a) Busan
+b) Seoul
+c) Pyongyang
+d) Incheon
+!b
+= Seoul. Pyongyang is the capital of North Korea.
+
+? In what year did Japan attack Pearl Harbor?
+a) 1939
+b) 1941
+c) 1942
+d) 1945
+!b
+= December 7, 1941 (December 8 in Asia). Japan attacked the Philippines within hours.
+
+? Which element has the chemical symbol Fe?
+a) Fluorine
+b) Iron
+c) Lead
+d) Francium
+!b
+= Fe comes from the Latin ferrum.
+
+? Which institution issues Philippine peso bills and coins?
+a) Department of Finance
+b) Bangko Sentral ng Pilipinas
+c) Land Bank of the Philippines
+d) Bureau of Internal Revenue
+!b
+= The Bangko Sentral ng Pilipinas is the central bank.
+
+? Ateneo de Manila University was founded by which religious order?
+a) Dominicans
+b) Jesuits (Society of Jesus)
+c) Franciscans
+d) Augustinians
+!b
+= Ateneo was founded by the Jesuits in 1859. (The Dominicans founded the University of Santo Tomas.)
