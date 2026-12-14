@@ -809,7 +809,7 @@ function printView(kind, code) {
 }
 
 // ---------- accounts and tracking (Google Sheets through Apps Script) ----------
-const API = ""; // Apps Script web app URL (Deploy > Web app); empty = tracking off
+const API = "https://script.google.com/macros/s/AKfycbxKmBLgeIktVnTymv2RSVw6AYPBBXovZCmcZkdxXdrX5Or8_mMU_l59aqTr3Z_q70TT/exec"; // Apps Script web app URL (Deploy > Web app); empty = tracking off
 const user = () => (load('auth', null) || {}).user || null;
 async function api(action, data = {}) {
   if (!API) throw new Error('Tracking is not connected yet.');
