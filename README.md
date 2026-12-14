@@ -21,3 +21,15 @@ python3 build.py
 ```
 
 Scores, missed items and essay drafts are saved in the browser's localStorage only.
+
+## Tracking (admin, parent and student accounts)
+
+Results, daily plan ticks and essays sync to a Google Sheet through a small Apps Script, so the tutor (admin) and the parent can follow the student from any device.
+
+1. Open the tracker Sheet, then **Extensions > Apps Script**.
+2. Replace everything in `Code.gs` with [`apps-script/Code.gs`](apps-script/Code.gs) and save.
+3. **Deploy > New deployment**, type **Web app**, *Execute as:* **Me**, *Who has access:* **Anyone**. Authorize, then copy the web app URL.
+4. Put the URL in `config.json` (`"api": "https://script.google.com/macros/s/.../exec"`) and run `python3 build.py`.
+5. Open the site and click **Sign in**: the first account becomes the admin. The admin then adds the student and the parent (linked to the student) under **Manage accounts**.
+
+Passwords are stored salted and hashed in the Accounts tab; every request is checked against the account's role on the server. If you change `Code.gs` later, use **Deploy > Manage deployments > Edit > New version** so the URL stays the same.

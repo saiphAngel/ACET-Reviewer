@@ -3,3 +3,4 @@ __pycache__/
 build/print-*.pdf
 build/sheet-*.pdf
 build/key-*.pdf
+build/test.html
