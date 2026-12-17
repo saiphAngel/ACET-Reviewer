@@ -42,7 +42,7 @@ b) more interesting than the book
 c) most interesting than the book
 d) interesting more than the book
 !b
-= The repetition is unnecessary; B is concise and correct.
+= The repetition is unnecessary; "more interesting than the book" is concise and correct.
 
 ? Running down the hall, <u>a backpack fell off Yuki's shoulder</u>.
 a) a backpack fell off Yuki's shoulder
@@ -162,7 +162,7 @@ b) Rizal was a doctor, he was also a novelist.
 c) Being a doctor, Rizal's novels.
 d) Rizal, a doctor, and also novels.
 !a
-= A is concise and grammatical. B is a comma splice; C and D are fragments.
+= "Rizal was both a doctor and a novelist" is concise and grammatical. The others are a comma splice or fragments.
 
 ? Which sentence is most likely the topic sentence of a paragraph that contains the other three?
 a) The Philippines has a rich tradition of festivals.
@@ -170,7 +170,7 @@ b) The Sinulog in Cebu honors the Santo Nino.
 c) The Panagbenga in Baguio celebrates flowers.
 d) The Ati-Atihan in Aklan features dancers with painted faces.
 !a
-= A is the general statement; B, C and D are examples of festivals.
+= "The Philippines has a rich tradition of festivals" is the general statement; the others are examples.
 
 @section reading | Reading comprehension | 600
 @passage P-M2a The Last Ferry

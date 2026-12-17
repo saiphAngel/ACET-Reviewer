@@ -102,7 +102,7 @@ b) Mika was allowed by the proctor to leave
 c) Mika being allowed to leave
 d) leaving was allowed for Mika
 !b
-= Mika finished the exam, so "Mika" must come right after the opening phrase. Choice C is not a complete sentence.
+= Mika finished the exam, so "Mika" must come right after the opening phrase. "Mika being allowed to leave" is not a complete sentence.
 
 ? The festival was <u>colorful, it attracted</u> thousands of visitors.
 a) colorful, it attracted
@@ -544,7 +544,7 @@ b) Baybayin, each character stands for a syllable, was used across Luzon and the
 c) Baybayin was a script and each character, standing for a syllable, in Luzon and the Visayas.
 d) Each character standing for a syllable, Luzon and the Visayas used baybayin.
 !a
-= Only A keeps both ideas in one clear, grammatical sentence.
+= Only the "in which each character stands for a syllable" version keeps both ideas in one clear, grammatical sentence.
 
 ? In sentence 7, the word "However" signals
 a) a contrast
@@ -601,7 +601,7 @@ b) Many are decorated with bright paint and chrome.
 c) Some display religious images or family names.
 d) The first ones were built from US military jeeps left after World War II.
 !a
-= A states the general idea; B, C and D are supporting details about jeepneys.
+= "Jeepneys are a symbol of Philippine street culture" states the general idea; the other three are supporting details.
 
 ? Which choice best combines these sentences? "The library opened in 1950. It is the oldest in the province."
 a) The library, which opened in 1950, is the oldest in the province.
@@ -609,7 +609,7 @@ b) The library opened in 1950, it is the oldest in the province.
 c) Opening in 1950, the oldest library is in the province.
 d) The library is the oldest in the province, opened 1950 it is.
 !a
-= A uses a "which" clause correctly. B is a comma splice; C and D change or garble the meaning.
+= The "which opened in 1950" version is correct. The others are a comma splice or change the meaning.
 
 @set E9
 title: Idioms, prepositions and confused words

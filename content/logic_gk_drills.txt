@@ -10,7 +10,7 @@ b) All athletes are students.
 c) All students are Ateneans.
 d) None of these must be true.
 !d
-= The athletes might be students who are not Ateneans, so A is not certain. B and C reverse the statements.
+= The athletes might be students who are not Ateneans, so "Some Ateneans are athletes" is not certain. The other two reverse the statements.
 
 ? All squares are rectangles. All rectangles have four sides. Which conclusion must be true?
 a) All squares have four sides.

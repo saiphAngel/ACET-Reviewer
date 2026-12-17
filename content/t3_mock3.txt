@@ -170,7 +170,7 @@ b) Japanese uses three writing systems.
 c) Some languages are older than others.
 d) Many people enjoy listening to music.
 !a
-= Only A gives a practical benefit. The others are true facts that do not support the claim.
+= Only the sentence about bilingual employees gives a practical benefit. The others are true but do not support the claim.
 
 @section reading | Reading comprehension | 600
 @passage P-M3a Families Across Borders
@@ -459,7 +459,7 @@ b) If you do not study, you will not pass.
 c) If you do not pass, you did not study.
 d) You will pass only if you study.
 !c
-= The contrapositive is always equivalent. A and D are the converse; B is the inverse.
+= The contrapositive is always equivalent. "If you pass, you studied" and "You will pass only if you study" are the converse; "If you do not study, you will not pass" is the inverse.
 
 ? Either the lamp is broken or the outlet has no power. The lamp is not broken. Which must be true?
 a) The lamp is broken.
