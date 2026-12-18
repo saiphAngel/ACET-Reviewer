@@ -1,670 +1,2324 @@
 @test M2
-title: Mock exam 2
-intro: Second full timed mock. Use the two-pass method in every section and shade a guess for every item before time runs out.
-essay: Describe a challenge you faced in adapting to a new place, language or group of people. What helped you through it? (25 minutes)
+title: Mock exam 2 (ACET pattern)
+intro: A second full mock built on the ACET Practice Test 1 pattern, at about the same level. Same sections, item types and timing as the booklet, plus a short abstract reasoning section. Each section locks when its time runs out. Use the two-pass method and shade a guess for every item. The essay comes last.
+order: fixed
+essay: "The unexamined life is not worth living." (Socrates, in Plato's Apology) Do you agree? Is it possible to think too much about one's own life? Support your answer with examples from your own experience, history or literature. (25 minutes)
 
-@section english | English proficiency | 720
-?e There {A|is} {B|many} reasons {C|why} students {D|choose} Ateneo.
-!A
-= The subject comes after the verb: "many reasons," which is plural. Correct: "There are."
+# ===================== Section 1: Language proficiency =====================
+@section english | Language proficiency | 3600
 
-?e The coach told {A|him and I} {B|to arrive} early {C|for} the {D|final} game.
-!A
-= The pronouns are objects of "told": "him and me."
-
-?e She {A|has lived} in Tokyo {B|since} five years, and she {C|still} loves {D|it}.
+# I. Error identification (D = No error)
+?e {A|Neither} of the two candidates {B|have} filed the required documents {C|with} the Commission.
 !B
-= Use "for" with a length of time (five years) and "since" with a starting point (2021).
+= "Neither" is singular, so the verb is "has filed."
 
-?e The children {A|felt} {B|badly} about breaking the window {C|and} apologized {D|immediately}.
-!B
-= "Felt" is a linking verb here, so it takes the adjective: "felt bad."
+?e The jeepney, {A|which} first appeared after World War II, {B|was built} from surplus military vehicles {C|left behind} by the Americans.
+!D
+= "Which" is right for a thing, "was built" agrees with "jeepney," and "left behind" is correct. No error.
 
-?e Not only {A|did} Mia win the championship, {B|but} she {C|also} {D|set} a new record.
-!E
-= "Not only ... but also" is used correctly. No error.
+?e Mayumi has lived in Osaka {A|since} 2015 and {B|has studied} Filipino {C|for} three years.
+!D
+= "Since" goes with a starting point and "for" with a length of time. No error.
 
-?e The {A|amount} of tourists visiting Boracay {B|has} risen {C|sharply} {D|over} the past decade.
+?e Each of the volunteers {A|were given} a map {B|of the town} and a list {C|of families} to visit.
 !A
-= Tourists can be counted, so use "number," not "amount."
+= "Each" is singular: "was given."
 
-? <u>Although he was tired, but he</u> finished the report.
-a) Although he was tired, but he
-b) Although he was tired, he
-c) He was tired, although he
-d) Although tired, but he
+?e The museum's collection of Spanish-era santos is larger than {A|any} museum {B|in} the region, {C|according to} its curator.
+!A
+= A collection must be compared with other collections, and the museum is in the region itself: "than that of any other museum."
+
+?e The coach insisted that every player arrive at the gym {A|by} six o'clock and {B|that} no one {C|leaves} before the drills end.
+!C
+= After "insisted that," both verbs take the base form: "arrive" and "leave."
+
+?e Between you and {A|me}, the new schedule {B|is} far more demanding {C|then} the old one.
+!C
+= Comparisons use "than"; "then" refers to time.
+
+?e There were {A|less} applicants this year {B|than} last year, {C|so} the waiting list was short.
+!A
+= Applicants can be counted, so the word is "fewer."
+
+?e If the delegates {A|had arrived} earlier, they {B|would have seen} the {C|opening} ceremony.
+!D
+= A past condition that did not happen takes "had arrived ... would have seen." No error.
+
+?e The professor, {A|along with} her research assistants, {B|are presenting} the findings {C|at} the conference.
+!B
+= The subject is "the professor"; "along with her research assistants" is an aside. Use "is presenting."
+
+# II. Sentence completion
+? The students were told to bring a pencil, an eraser, ____ a valid ID.
+a) or
+b) and
+c) but
+d) nor
 !b
-= Use "although" or "but," never both.
+= A list of things to bring ends with "and."
 
-? The movie was <u>more interesting than the book was interesting</u>.
-a) more interesting than the book was interesting
-b) more interesting than the book
-c) most interesting than the book
-d) interesting more than the book
-!b
-= The repetition is unnecessary; "more interesting than the book" is concise and correct.
-
-? Running down the hall, <u>a backpack fell off Yuki's shoulder</u>.
-a) a backpack fell off Yuki's shoulder
-b) Yuki's backpack fell off her shoulder
-c) Yuki felt her backpack fall off her shoulder
-d) a backpack was falling from Yuki
+? Neither the teacher nor the students ____ aware of the fire drill.
+a) was
+b) is
+c) were
+d) has been
 !c
-= Yuki is the one running, so "Yuki" must be the subject right after the phrase. In B, the backpack is still the subject.
+= With "neither ... nor," the verb agrees with the nearer subject, "students": "were."
 
-? Neither the manager nor the employees <u>was informed</u> about the change.
-a) was informed
-b) were informed
-c) has been informed
-d) is informed
+? Mayumi is the ____ of the two sisters.
+a) taller
+b) tallest
+c) more tall
+d) most tallest
+!a
+= Compare two people with the -er form: "the taller."
+
+? By the time the bus arrived, we ____ for over an hour.
+a) waited
+b) have waited
+c) had been waiting
+d) are waiting
+!c
+= An action that continued up to a past moment takes the past perfect progressive.
+
+? The committee could not reach a decision because its members ____ among themselves.
+a) disagrees
+b) disagreed
+c) disagreeing
+d) has disagreed
 !b
-= The verb agrees with the nearer subject, "employees": "were informed."
+= "Members" is plural and the sentence is in the past: "disagreed."
 
-? ARCHITECT : BLUEPRINT :: ____
-a) composer : score
-b) carpenter : wood
-c) singer : stage
-d) painter : museum
+? He apologized for ____ late to the meeting.
+a) arrive
+b) arrived
+c) to arrive
+d) arriving
+!d
+= After a preposition ("for"), use the -ing form.
+
+? The scholarship is open to ____ who qualifies.
+a) whoever
+b) whomever
+c) anyone
+d) them
+!c
+= "Anyone who qualifies" is correct; "whoever who" repeats the pronoun.
+
+? The principal's decision will ____ every student in the school.
+a) affect
+b) effect
+c) effects
+d) affection
 !a
-= An architect writes a blueprint, the plan for a building; a composer writes a score, the plan for a performance.
+= "Affect" is the verb meaning to influence; "effect" is usually the noun.
 
-? FAMINE : FOOD :: DROUGHT : ____
-a) water
-b) heat
-c) desert
-d) crops
-!a
-= A famine is a severe lack of food; a drought is a severe lack of water.
-
-? ISLAND : WATER :: OASIS : ____
-a) palm
-b) desert
-c) water
-d) camel
+? If I ____ more time, I would join the debate team.
+a) have
+b) had
+c) will have
+d) am having
 !b
-= An island is surrounded by water; an oasis is surrounded by desert.
+= An imagined present situation takes the past form: "If I had ... I would."
 
-? FRAGILE : BREAK :: FLEXIBLE : ____
-a) bend
-b) snap
-c) stiff
-d) shatter
+? The cake was divided ____ the five children.
+a) besides
+b) beside
+c) along
+d) among
+!d
+= Use "among" for more than two.
+
+# III. Vocabulary: synonyms
+? The speaker's <i>candid</i> remarks surprised the audience.
+a) Frank
+b) Rude
+c) Clever
+d) Brief
 !a
-= Something fragile breaks easily; something flexible bends easily.
+= Candid means honest and direct.
 
-? OPTIMIST : HOPEFUL :: PESSIMIST : ____
-a) cheerful
-b) gloomy
-c) angry
-d) realistic
+? The old stone fortress was thought to be <i>impregnable</i>.
+a) Ancient
+b) Unconquerable
+c) Abandoned
+d) Crumbling
 !b
-= An optimist is characteristically hopeful; a pessimist is characteristically gloomy.
+= Impregnable means impossible to capture or break into.
 
-? Choose the word closest in meaning to ABUNDANT.
-a) plentiful
-b) absent
-c) rare
-d) wealthy
+? The <i>meticulous</i> scientist checked every measurement three times.
+a) Careless
+b) Famous
+c) Very careful
+d) Nervous
+!c
+= Meticulous means paying great attention to detail; the context (checking three times) confirms it.
+
+? Her <i>benevolent</i> uncle paid for the tuition of six nephews and nieces.
+a) Kind and generous
+b) Wealthy
+c) Strict
+d) Elderly
 !a
-= Abundant means existing in large quantities.
+= Bene- means good: benevolent means kind and generous.
 
-? Choose the word OPPOSITE in meaning to CONCEAL.
-a) hide
-b) reveal
-c) protect
-d) cover
+? The rumor <i>proliferated</i> online within hours.
+a) Died out
+b) Spread rapidly
+c) Was denied
+d) Began
 !b
-= To conceal is to hide; to reveal is to show.
+= To proliferate is to multiply or spread quickly.
 
-? Choose the word closest in meaning to TENACIOUS.
-a) persistent
-b) tense
-c) careless
-d) gentle
+? The town's <i>nascent</i> tourism industry needs government support.
+a) Declining
+b) Profitable
+c) Foreign
+d) Newly formed
+!d
+= Nascent means just beginning to exist.
+
+? The general's <i>audacious</i> plan took the enemy by surprise.
+a) Bold
+b) Secret
+c) Foolish
+d) Slow
 !a
-= Tenacious means holding on firmly; not giving up.
+= Audacious means daringly bold.
 
-? Because the road was ____, the bus moved at a crawl.
-a) congested
-b) empty
-c) wide
-d) new
+? Every spring, tourists come to see the <i>ephemeral</i> beauty of the cherry blossoms.
+a) Bright
+b) Short-lived
+c) Fragrant
+d) Famous
+!b
+= Ephemeral means lasting a very short time; cherry blossoms fall within days.
+
+? The city built canals to <i>mitigate</i> the effects of the floods.
+a) Worsen
+b) Predict
+c) Lessen
+d) Record
+!c
+= To mitigate is to make less severe.
+
+? The defendant remained <i>taciturn</i> throughout the hearing.
+a) Angry
+b) Calm
+c) Guilty
+d) Silent, saying little
+!d
+= Taciturn means reserved, saying very little.
+
+# III. Vocabulary: antonyms
+? Give the OPPOSITE: The committee rejected the <i>verbose</i> report.
+a) Concise
+b) Lengthy
+c) Accurate
+d) Boring
 !a
-= A bus moving slowly points to a crowded, or congested, road.
+= Verbose means using too many words; the opposite is concise.
 
-? The documentary presented a(n) ____ view of the war, showing the suffering of soldiers on both sides.
-a) balanced
-b) biased
-c) narrow
-d) cheerful
+? Give the OPPOSITE: The visiting team faced a <i>hostile</i> crowd.
+a) Noisy
+b) Friendly
+c) Large
+d) Angry
+!b
+= Hostile means unfriendly; the opposite is friendly.
+
+? Give the OPPOSITE: The <i>scarcity</i> of water forced farmers to leave the valley.
+a) Shortage
+b) Purity
+c) Abundance
+d) Cost
+!c
+= Scarcity is a shortage; the opposite is abundance.
+
+? Give the OPPOSITE: Paolo is known as a <i>diligent</i> student.
+a) Lazy
+b) Bright
+c) Careful
+d) Quiet
 !a
-= Showing both sides means the view was balanced.
+= Diligent means hardworking; the opposite is lazy.
 
-? Her ____ remarks offended several guests at the dinner.
-a) tactless
-b) diplomatic
-c) polite
-d) witty
+? Give the OPPOSITE: The ancient port city <i>flourished</i> for three centuries.
+a) Grew
+b) Prospered
+c) Moved
+d) Declined
+!d
+= To flourish is to thrive; the opposite is to decline.
+
+? Give the OPPOSITE: The farm hires <i>transient</i> workers during the harvest.
+a) Permanent
+b) Foreign
+c) Seasonal
+d) Skilled
 !a
-= Remarks that offend are tactless.
+= Transient means staying only a short time; the opposite is permanent. (Seasonal is close to a synonym.)
 
-? Tokyo is one of the largest cities in the world. ____, it is known for being remarkably clean and safe.
-a) Moreover
-b) Instead
-c) Otherwise
-d) Therefore
+? Give the OPPOSITE: Her <i>lucid</i> explanation helped the whole class.
+a) Clear
+b) Confusing
+c) Brief
+d) Loud
+!b
+= Lucid means clear; the opposite is confusing.
+
+? Give the OPPOSITE: A good judge must be <i>impartial</i>.
+a) Fair
+b) Strict
+c) Biased
+d) Wise
+!c
+= Impartial means not favoring either side; the opposite is biased.
+
+? Give the OPPOSITE: The council voted to <i>augment</i> the library's budget.
+a) Increase
+b) Review
+c) Approve
+d) Reduce
+!d
+= To augment is to increase; the opposite is to reduce.
+
+? Give the OPPOSITE: The champion gave a <i>humble</i> reply to the reporters.
+a) Modest
+b) Arrogant
+c) Polite
+d) Quiet
+!b
+= Humble means modest; the opposite is arrogant.
+
+# IV. Improving sentences (A = no change)
+? <u>Walking to school, the rain started to fall heavily.</u>
+a) Walking to school, the rain started to fall heavily.
+b) Walking to school, heavily the rain started to fall.
+c) While I was walking to school, the rain started to fall heavily.
+d) The rain, walking to school, started to fall heavily.
+!c
+= The rain was not walking. Naming who was walking ("While I was walking") fixes the dangling modifier.
+
+? The children enjoyed <u>singing, dancing, and to play games</u> at the party.
+a) singing, dancing, and to play games
+b) singing, dancing, and playing games
+c) to sing, dancing, and playing games
+d) singing, to dance, and games
+!b
+= Items in a list must share one form: singing, dancing, playing.
+
+? <u>The book that I borrowed from Paolo, it was</u> very interesting.
+a) The book that I borrowed from Paolo, it was
+b) The book, that I borrowed from Paolo, it was
+c) I borrowed the book from Paolo, it was
+d) The book that I borrowed from Paolo was
+!d
+= "The book" is already the subject, so the extra "it" must go. Joining two sentences with a comma is a comma splice.
+
+? Mayumi's essay was <u>better than any</u> student in her class.
+a) better than any
+b) better than any other
+c) better than the essay of any other
+d) best than any other
+!c
+= Compare an essay with an essay, and use "other" because Mayumi is in the class.
+
+? <u>The results of the survey shows</u> that most students prefer online classes.
+a) The results of the survey shows
+b) The survey's results shows
+c) The results of the survey showing
+d) The results of the survey show
+!d
+= The subject is "results" (plural), so the verb is "show."
+
+? <u>She is one of those teachers who always arrive early.</u>
+a) She is one of those teachers who always arrive early.
+b) She is one of those teachers who always arrives early.
+c) She is one of those teachers whom always arrive early.
+d) She is one of those teacher who always arrive early.
 !a
-= The second sentence adds another notable fact, so "Moreover." Size does not cause cleanliness, so "Therefore" is wrong.
+= "Who" refers to "teachers" (plural), so "arrive" is correct. No change.
 
-? Which choice best combines these sentences? "Rizal was a doctor. He was also a novelist."
-a) Rizal was both a doctor and a novelist.
-b) Rizal was a doctor, he was also a novelist.
-c) Being a doctor, Rizal's novels.
-d) Rizal, a doctor, and also novels.
+? <u>Because the road was flooded, so we took another route.</u>
+a) Because the road was flooded, so we took another route.
+b) Because the road was flooded, we took another route.
+c) The road was flooded, therefore we took another route.
+d) Because of the road was flooded, we took another route.
+!b
+= Use "because" or "so," not both. "Flooded, therefore we took" is a comma splice.
+
+? <u>Not only did she win the debate, but she also</u> received the best speaker award.
+a) Not only did she win the debate, but she also
+b) Not only she won the debate, but she also
+c) She not only won the debate, also she
+d) Not only did she win the debate, she also has
 !a
-= "Rizal was both a doctor and a novelist" is concise and grammatical. The others are a comma splice or fragments.
+= "Not only did she ... but she also" is correct. No change.
 
-? Which sentence is most likely the topic sentence of a paragraph that contains the other three?
-a) The Philippines has a rich tradition of festivals.
-b) The Sinulog in Cebu honors the Santo Nino.
-c) The Panagbenga in Baguio celebrates flowers.
-d) The Ati-Atihan in Aklan features dancers with painted faces.
-!a
-= "The Philippines has a rich tradition of festivals" is the general statement; the others are examples.
+? The manager asked <u>Ken and I to prepare</u> the report.
+a) Ken and I to prepare
+b) Ken and myself to prepare
+c) Ken and me to prepare
+d) I and Ken to prepare
+!c
+= The pronoun is an object of "asked": "asked me," so "asked Ken and me."
 
-@section reading | Reading comprehension | 600
-@passage P-M2a The Last Ferry
-By the time Rina reached the pier, the last ferry to the island was already a white shape on the dark water. She stood with her suitcase and watched it go, feeling the hot, foolish sting of tears she refused to let fall. Her mother would be waiting at the other dock. Her phone, of course, had died an hour ago.
+? <u>Hardly had we sat down than</u> the movie started.
+a) Hardly had we sat down than
+b) Hardly had we sat down when
+c) Hardly we had sat down when
+d) No sooner we sat down than
+!b
+= The idiom is "hardly ... when" (or "no sooner ... than").
 
-"Missed it?" An old man was sitting on an overturned bucket nearby, mending a fishing net by the light of a single bulb. He did not look up.
-
-"Obviously," Rina said, and immediately regretted her tone.
-
-The man only chuckled. "My son missed that ferry every week when he was your age. Always running late, always in a hurry." He tied a knot with fingers that seemed to work on their own. "There's a boat at five in the morning. My nephew takes the fish across. He won't mind a passenger, if the passenger doesn't mind the smell."
-
-Rina sat down on her suitcase. She did not mind the smell, it turned out, or the long wait, or the stars that came out one by one over the water while the old man told her about the island as it had been fifty years ago. When the fishing boat finally pushed off at dawn, she found that she was almost sorry the night was over.
+# V. Improving paragraphs
+@passage P-M2-bay Draft essay: Bayanihan
+> This is the first draft of a student's essay. It has several errors in usage and organization.
+(1) Many Filipino families have kept a tradition called "bayanihan" for generations.
+(2) The word comes from "bayan," which means town or community.
+(3) In the past, when a family moved, their neighbors would literally carry the entire nipa hut to its new location.
+(4) Dozens of men would place bamboo poles under the house and lift it on their shoulders.
+(5) Me and my cousins once saw this happen in our province.
+(6) Today, the spirit of bayanihan can still be seen when communities help each other after typhoons and floods.
+(7) Volunteers pack relief goods, cook for evacuees, and they clean up the debris.
+(8) My favorite Filipino food is adobo.
+(9) Bayanihan reminds us that no family has to face hardship alone.
 @endpassage
 
-? At the beginning of the passage, Rina feels
-a) relieved and calm
-b) frustrated and close to tears
-c) excited and curious
-d) bored and sleepy
-!b
-= She feels "the hot, foolish sting of tears she refused to let fall."
-
-? Rina "immediately regretted her tone" because she
-a) realized she had been rude to someone who was trying to help
-b) did not speak the old man's language
-c) knew the ferry would come back
-d) wanted to sound more confident
-!a
-= Her sharp answer "Obviously" was unkind to a stranger who had spoken to her.
-
-? The old man's story about his son mainly serves to
-a) criticize Rina
-b) show he understands her situation and is not judging her
-c) explain how to mend a fishing net
-d) warn her about the sea
-!b
-= By comparing her to his son, he shows sympathy, not judgment.
-
-? The phrase "fingers that seemed to work on their own" suggests that the old man
-a) is clumsy
-b) has mended nets for so long that he hardly needs to think about it
-c) is in pain
-d) is a magician
-!b
-= The image shows long practice and skill.
-
-? How has Rina changed by the end of the passage?
-a) She is angrier than before.
-b) She has come to value the unexpected night instead of resenting it.
-c) She has decided never to visit the island again.
-d) She still has not spoken to the old man.
-!b
-= She is "almost sorry the night was over," a reversal of her earlier frustration.
-@endgroup
-
-@passage P-M2b Living on the Ring of Fire
-Japan and the Philippines are thousands of kilometers apart, but they share a restless neighbor beneath them. Both countries lie on the Pacific Ring of Fire, a horseshoe-shaped belt around the Pacific Ocean where most of the world's earthquakes and many of its active volcanoes occur. The cause is plate tectonics. The Earth's outer shell is broken into huge plates that move a few centimeters each year. Around the Pacific, heavier ocean plates are pushed beneath lighter ones in a process called subduction. The grinding of the plates causes earthquakes, and rock melting deep underground feeds volcanoes.
-
-Living on the Ring of Fire means living with risk. Undersea earthquakes can push up the sea floor and send tsunamis racing toward the coast. Volcanic eruptions can bury farmland in ash, as Mount Pinatubo did in 1991.
-
-Both countries have learned to prepare. Japan enforces some of the world's strictest building codes and holds regular earthquake drills in schools and offices. In the Philippines, the Philippine Institute of Volcanology and Seismology (PHIVOLCS) monitors active volcanoes and faults, and schools hold quarterly earthquake drills. Preparation cannot stop a disaster, but it can greatly reduce the loss of life.
-@endpassage
-
-? According to the passage, what causes most earthquakes on the Ring of Fire?
-a) Tsunamis
-b) The movement and grinding of tectonic plates
-c) Heavy rainfall
-d) Volcanic ash
-!b
-= "The grinding of the plates causes earthquakes."
-
-? The word "subduction" refers to
-a) one plate being pushed beneath another
-b) the melting of glaciers
-c) the eruption of a volcano
-d) the measurement of earthquakes
-!a
-= The passage defines it: heavier ocean plates are pushed beneath lighter ones.
-
-? The author mentions Mount Pinatubo as an example of
-a) a tsunami
-b) a volcano whose eruption buried land in ash
-c) Japan's building codes
-d) a safe place to live
-!b
-= It follows the sentence about eruptions burying farmland in ash.
-
-? Which statement would the author most likely agree with?
-a) Disasters on the Ring of Fire can be completely prevented.
-b) Preparation can save many lives even though disasters cannot be stopped.
-c) Japan and the Philippines should move their cities inland.
-d) Earthquake drills are a waste of time.
-!b
-= The last sentence: preparation "cannot stop a disaster, but it can greatly reduce the loss of life."
-
-? The passage is organized mainly by
-a) telling a story in time order
-b) explaining a cause, its effects and responses to it
-c) comparing two volcanoes
-d) listing definitions
-!b
-= Paragraph 1 gives the cause, paragraph 2 the effects and paragraph 3 the responses.
-@endgroup
-
-@section math | Mathematics | 1200
-? 4/9 / 2/3 =
-a) 8/27
-b) 2/3
-c) 3/2
-d) 6/9
-!b
-= Multiply by the reciprocal: 4/9 x 3/2 = 12/18 = 2/3.
-
-? What is 12.5% of 64?
-a) 6
-b) 8
-c) 12.5
-d) 16
-!b
-= 12.5% = 1/8; 64 / 8 = 8.
-
-? A number increased by 30% is 260. What is the number?
-a) 182
-b) 200
-c) 230
-d) 338
-!b
-= 1.3n = 260, so n = 200.
-
-? If 5x - 3 = 3x + 9, what is x?
-a) 3
-b) 4
-c) 6
-d) 12
-!c
-= 2x = 12, so x = 6.
-
-? Which is the factored form of 2x^2 + 7x + 3?
-a) (2x + 1)(x + 3)
-b) (2x + 3)(x + 1)
-c) (x + 1)(x + 3)
-d) (2x - 1)(x - 3)
-!a
-= (2x + 1)(x + 3) = 2x^2 + 6x + x + 3 = 2x^2 + 7x + 3.
-
-? If x + y = 10 and x - y = 4, what is xy?
-a) 21
-b) 24
-c) 16
-d) 40
-!a
-= x = 7 and y = 3, so xy = 21.
-
-? (x^5)(x^-2) =
-a) x^-10
-b) x^3
-c) x^7
-d) x^2.5
-!b
-= Add the exponents: 5 + (-2) = 3.
-
-? sqrt(72) in simplest form is
-a) 6 sqrt(2)
-b) 2 sqrt(6)
-c) 8 sqrt(3)
-d) 36 sqrt(2)
-!a
-= 72 = 36 x 2, so sqrt(72) = 6 sqrt(2).
-
-? If g(x) = 3x - 4, what is g(g(2))?
+? Which sentence should be removed?
 a) 2
-b) 6
-c) 10
-d) -4
-!a
-= g(2) = 6 - 4 = 2, so g(g(2)) = g(2) = 2.
-
-? How many real solutions does x^2 + 4x + 5 = 0 have?
-a) 0
-b) 1
-c) 2
-d) Infinitely many
-!a
-= The discriminant b^2 - 4ac = 16 - 20 = -4 is negative, so there are no real solutions.
-
-? What is each exterior angle of a regular octagon?
-a) 30°
-b) 45°
-c) 60°
-d) 135°
-!b
-= Exterior angles total 360°; 360 / 8 = 45°. (135° is each interior angle.)
-
-? A circle has area 49π. What is its circumference?
-a) 7π
-b) 14π
-c) 49π
-d) 98π
-!b
-= r^2 = 49, so r = 7 and C = 2π(7) = 14π.
-
-? An isosceles right triangle has legs of length 5. How long is the hypotenuse?
-a) 5
-b) 10
-c) 5 sqrt(2)
-d) 5 sqrt(3)
+b) 4
+c) 8
+d) 9
 !c
-= In a 45-45-90 triangle, the hypotenuse is leg x sqrt(2).
+= Sentence 8 (favorite food) has nothing to do with bayanihan.
 
-? How far is the point (3, -4) from the origin?
-a) 1
+? How should sentence 5 be revised?
+a) It is correct as written.
+b) Change "Me and my cousins" to "My cousins and I"
+c) Change "saw" to "seen"
+d) Change "happen" to "happened"
+!b
+= The pronoun is a subject: "My cousins and I saw."
+
+? How can sentence 7 be improved?
+a) It cannot be improved.
+b) Change "pack" to "packs"
+c) Change "and they clean up" to "and clean up"
+d) Remove "for evacuees"
+!c
+= The list should be parallel: pack, cook, and clean up.
+
+? After which sentence is it most appropriate to begin a new paragraph?
+a) 2
 b) 5
 c) 7
-d) 25
+d) 9
 !b
-= sqrt(9 + 16) = 5.
+= Sentences 1 to 5 are about the past; sentence 6 begins "Today."
 
-? A train travels at 80 km/h for 45 minutes. How far does it go?
-a) 45 km
-b) 60 km
-c) 80 km
-d) 36 km
+? What does sentence 9 do in the essay?
+a) It introduces a new topic.
+b) It gives an example.
+c) It concludes with the main lesson.
+d) It contradicts sentence 6.
+!c
+= It sums up the meaning of bayanihan.
+
+? Which is the best title for the essay?
+a) Typhoons and Floods
+b) My Province
+c) Moving Houses
+d) Bayanihan: The Filipino Spirit of Community
+!d
+= The essay covers bayanihan past and present; the other titles cover only one detail.
+@endgroup
+
+# VI. Paragraph arrangement
+@passage P-M2-tea Arrange the sentences
+(a) Once the water boils, the leaves are added and left to steep for three to five minutes.
+(b) Finally, the tea is poured into small cups and served to the guests with both hands.
+(c) Making tea in the traditional way begins with heating fresh water in a kettle.
+(d) While the water heats, the teapot is warmed with hot water so the tea will not cool too quickly.
+@endpassage
+
+? What should be the first sentence?
+a) (a)
+b) (b)
+c) (c)
+d) (d)
+!c
+= Sentence (c) says where the process "begins." Order: c, d, a, b.
+
+? What should be the second sentence?
+a) (a)
+b) (b)
+c) (c)
+d) (d)
+!d
+= "While the water heats" follows heating the water. Order: c, d, a, b.
+
+? What should be the last sentence?
+a) (a)
+b) (b)
+c) (c)
+d) (d)
 !b
-= 45 minutes = 3/4 hour; 80 x 3/4 = 60 km.
+= "Finally" signals the last step. Order: c, d, a, b.
 
-? In 5 years, Mia will be twice as old as she was 10 years ago. How old is Mia now?
-a) 15
+? What could be the title of this paragraph?
+a) A Short History of Tea
+b) Steps in Preparing Tea
+c) Why Guests Prefer Coffee
+d) The Tea Plantations of Japan
+!b
+= The paragraph describes the steps of making tea.
+@endgroup
+
+# ===================== Section 2: General information =====================
+@section gk | General information | 600
+? Who was the first President of the Commonwealth of the Philippines?
+a) Emilio Aguinaldo
+b) Manuel L. Quezon
+c) Sergio Osmeña
+d) Manuel Roxas
+!b
+= Quezon became Commonwealth President in 1935. (Aguinaldo led the First Republic.)
+
+? Which is the largest planet in the solar system?
+a) Saturn
+b) Neptune
+c) Jupiter
+d) Earth
+!c
+= Jupiter is the largest planet.
+
+? Who wrote the novel Noli Me Tangere?
+a) Marcelo H. del Pilar
+b) Graciano López Jaena
+c) Andrés Bonifacio
+d) José Rizal
+!d
+= Rizal published Noli Me Tangere in Berlin in 1887.
+
+? What is the chemical symbol for gold?
+a) Au
+b) Ag
+c) Go
+d) Gd
+!a
+= Au, from the Latin aurum. Ag is silver.
+
+? Which treaty ended the Spanish-American War and transferred the Philippines from Spain to the United States?
+a) Treaty of Versailles
+b) Treaty of Paris (1898)
+c) Treaty of Tordesillas
+d) Treaty of Ghent
+!b
+= The Treaty of Paris was signed in December 1898.
+
+? What is the longest river in the Philippines?
+a) Pasig River
+b) Agusan River
+c) Cagayan River
+d) Pampanga River
+!c
+= The Cagayan River in northern Luzon is the longest.
+
+? Who painted the Spoliarium?
+a) Juan Luna
+b) Fernando Amorsolo
+c) Félix Resurrección Hidalgo
+d) Carlos "Botong" Francisco
+!a
+= Juan Luna's Spoliarium won a gold medal in Madrid in 1884.
+
+? What is the capital of Australia?
+a) Sydney
+b) Melbourne
+c) Perth
+d) Canberra
+!d
+= Canberra is the capital; Sydney is the largest city.
+
+? Which part of the cell is called its "powerhouse" because it releases energy from food?
+a) Nucleus
+b) Mitochondrion
+c) Ribosome
+d) Chloroplast
+!b
+= Mitochondria produce most of the cell's energy (ATP).
+
+? In what year did the Berlin Wall fall?
+a) 1989
+b) 1991
+c) 1985
+d) 1979
+!a
+= The wall fell in November 1989. The Soviet Union broke up in 1991.
+
+? Who wrote Romeo and Juliet?
+a) Christopher Marlowe
+b) Charles Dickens
+c) William Shakespeare
+d) John Milton
+!c
+= William Shakespeare wrote it in the 1590s.
+
+? What is the highest mountain in the Philippines?
+a) Mount Pulag
+b) Mayon Volcano
+c) Mount Kitanglad
+d) Mount Apo
+!d
+= Mount Apo in Mindanao is the highest (about 2,954 m). Pulag is the highest in Luzon.
+
+? The 1986 People Power Revolution took place mainly along which road?
+a) EDSA
+b) Taft Avenue
+c) España Boulevard
+d) Roxas Boulevard
+!a
+= Millions gathered on EDSA in February 1986.
+
+? What is the smallest prime number?
+a) 0
+b) 1
+c) 3
+d) 2
+!d
+= 2 is the smallest prime (and the only even one). 1 is not prime.
+
+? Which gas do plants take in from the air for photosynthesis?
+a) Oxygen
+b) Nitrogen
+c) Carbon dioxide
+d) Hydrogen
+!c
+= Plants take in carbon dioxide and release oxygen.
+
+? In which period did Japan's imperial capital move from Kyoto to Tokyo?
+a) Edo period
+b) Meiji period
+c) Taishō period
+d) Shōwa period
+!b
+= The emperor moved to Tokyo (formerly Edo) at the start of the Meiji period, 1868 to 1869.
+
+? Who was the first woman President of the Philippines?
+a) Corazon Aquino
+b) Gloria Macapagal Arroyo
+c) Imelda Marcos
+d) Leni Robredo
+!a
+= Corazon Aquino became President in 1986.
+
+? Which is the largest ocean?
+a) Atlantic Ocean
+b) Indian Ocean
+c) Arctic Ocean
+d) Pacific Ocean
+!d
+= The Pacific is the largest and deepest.
+
+? Who developed the theory of general relativity?
+a) Isaac Newton
+b) Albert Einstein
+c) Niels Bohr
+d) Galileo Galilei
+!b
+= Einstein published general relativity in 1915.
+
+? Which Filipino hero is known as the "Brains of the Katipunan"?
+a) Apolinario Mabini
+b) Andrés Bonifacio
+c) Emilio Jacinto
+d) Antonio Luna
+!c
+= Emilio Jacinto wrote the Kartilya of the Katipunan. Mabini is the "Brains of the Revolution."
+
+? Which of the Seven Wonders of the Ancient World is still standing?
+a) Hanging Gardens of Babylon
+b) Colossus of Rhodes
+c) Great Pyramid of Giza
+d) Lighthouse of Alexandria
+!c
+= The Great Pyramid is the only ancient wonder that survives.
+
+? What is the currency of Japan?
+a) Yuan
+b) Won
+c) Ringgit
+d) Yen
+!d
+= Japan uses the yen. The yuan is China's, the won Korea's, the ringgit Malaysia's.
+
+? In which city was the newspaper La Solidaridad first published in 1889?
+a) Madrid
+b) Barcelona
+c) Manila
+d) Hong Kong
+!b
+= La Solidaridad began in Barcelona and later moved to Madrid.
+
+? Which organ produces insulin?
+a) Pancreas
+b) Liver
+c) Kidney
+d) Stomach
+!a
+= The pancreas makes insulin, which controls blood sugar.
+
+? Which explorer led the first expedition to sail around the world but was killed in Mactan in 1521?
+a) Ferdinand Magellan
+b) Miguel López de Legazpi
+c) Juan Sebastián Elcano
+d) Christopher Columbus
+!a
+= Magellan died at Mactan; Elcano completed the voyage in 1522.
+
+# ===================== Section 3: Mathematics =====================
+@section math | Mathematics | 3000
+? A university received 1,200 applications and accepted 18% of them. How many applicants were accepted?
+a) 216
+b) 180
+c) 240
+d) 196
+!a
+= 0.18 × 1,200 = 216.
+
+? Simplify: (x² − 9) / (x + 3)
+a) x + 3
+b) x − 3
+c) x² − 3
+d) 9 − x
+!b
+= x² − 9 = (x + 3)(x − 3); cancel (x + 3).
+
+? If 3x − 7 = 2x + 5, what is x?
+a) −2
+b) 2
+c) 12
+d) −12
+!c
+= Subtract 2x and add 7: x = 12.
+
+? If f(x) = 2x² − 3x + 1, what is f(−2)?
+a) 3
+b) −1
+c) 11
+d) 15
+!d
+= 2(4) − 3(−2) + 1 = 8 + 6 + 1 = 15.
+
+? A phone costs 18,000 pesos and loses 10% of its value every year. What is it worth after 2 years?
+a) 14,400 pesos
+b) 16,200 pesos
+c) 14,580 pesos
+d) 15,000 pesos
+!c
+= 18,000 × 0.9 × 0.9 = 14,580. (14,400 subtracts 10% of the original twice.)
+
+? What is the x-intercept of y = 4x − 20?
+a) −5
 b) 20
+c) 4
+d) 5
+!d
+= Set y = 0: 4x = 20, x = 5.
+
+? Simplify: x⁵ · x³ / x²
+a) x⁶
+b) x¹⁰
+c) x⁴
+d) x<sup>15/2</sup>
+!a
+= Add exponents when multiplying and subtract when dividing: 5 + 3 − 2 = 6.
+
+? √50 + √18 = ?
+a) √68
+b) 8√2
+c) 15√2
+d) 4√2
+!b
+= √50 = 5√2 and √18 = 3√2, so the sum is 8√2.
+
+? The angles of a triangle are in the ratio 2 : 3 : 4. What is the largest angle?
+a) 60°
+b) 90°
+c) 80°
+d) 100°
+!c
+= 9 parts = 180°, so one part is 20° and the largest is 4 × 20 = 80°.
+
+? A circle has an area of 49π. What is its circumference?
+a) 7π
+b) 49π
+c) 28π
+d) 14π
+!d
+= r² = 49, so r = 7 and C = 2π(7) = 14π.
+
+? A taxi charges a flag-down rate of 40 pesos plus 13.50 pesos per kilometer. Which equation gives the fare F for k kilometers?
+a) F = 40 + 13.5k
+b) F = 13.5(40 + k)
+c) F = 53.5k
+d) F = 40k + 13.5
+!a
+= A fixed 40 plus 13.50 for each kilometer.
+
+? A right triangle has legs of 9 and 12. How long is the hypotenuse?
+a) 21
+b) 15
+c) 13
+d) √63
+!b
+= √(81 + 144) = √225 = 15.
+
+? Which of the following is a solution of x² − 5x + 6 = 0?
+a) −2
+b) −3
+c) 3
+d) 6
+!c
+= (x − 2)(x − 3) = 0, so x = 2 or x = 3.
+
+? log₂ 32 = ?
+a) 16
+b) 4
+c) 6
+d) 5
+!d
+= 2⁵ = 32.
+
+? What is the mean of 4, 8, 10, 12 and 16?
+a) 10
+b) 12
+c) 8
+d) 11
+!a
+= 50 ÷ 5 = 10.
+
+? What is the median of {3, 9, 4, 7, 12, 5}?
+a) 5.5
+b) 6
+c) 7
+d) 6.5
+!b
+= Sorted: 3, 4, 5, 7, 9, 12. The middle two are 5 and 7, so the median is 6.
+
+? What is the volume of a cylinder with radius 3 and height 10?
+a) 30π
+b) 60π
+c) 90π
+d) 900π
+!c
+= V = πr²h = π(9)(10) = 90π.
+
+? What is the slope of the line through (1, 2) and (4, 11)?
+a) 1/3
+b) −3
+c) 2
+d) 3
+!d
+= (11 − 2) ÷ (4 − 1) = 9 ÷ 3 = 3.
+
+? sin²θ + cos²θ = ?
+a) 1
+b) 0
+c) tan θ
+d) 2
+!a
+= This is the basic Pythagorean identity.
+
+? (2x + 3)² = ?
+a) 4x² + 9
+b) 4x² + 12x + 9
+c) 4x² + 6x + 9
+d) 2x² + 12x + 9
+!b
+= (2x)² + 2(2x)(3) + 3² = 4x² + 12x + 9.
+
+? Given |x − 4| = 7, which is a possible value of x?
+a) 3
+b) −11
+c) −3
+d) 4
+!c
+= x − 4 = 7 gives 11; x − 4 = −7 gives −3.
+
+? A rectangle has a perimeter of 34 and a length of 12. What is its area?
+a) 60
+b) 72
+c) 48
+d) 84
+!a
+= 2(12 + w) = 34, so w = 5 and the area is 12 × 5 = 60.
+
+? The sum of two numbers is 30 and their difference is 8. What is the larger number?
+a) 11
+b) 19
+c) 22
+d) 15
+!b
+= Add the equations: 2x = 38, x = 19 (the other is 11).
+
+? What is the sum of the interior angles of a hexagon?
+a) 540°
+b) 900°
+c) 1080°
+d) 720°
+!d
+= (6 − 2) × 180° = 720°.
+
+? If 2<sup>x + 1</sup> = 64, what is x?
+a) 6
+b) 32
+c) 4
+d) 5
+!d
+= 64 = 2⁶, so x + 1 = 6 and x = 5.
+
+? One card is drawn from a standard deck of 52 cards. What is the probability that it is red?
+a) 1/4
+b) 1/2
+c) 1/13
+d) 1/26
+!b
+= 26 of the 52 cards are red.
+
+? What is the next term? 2, 6, 18, 54, …
+a) 108
+b) 72
+c) 162
+d) 216
+!c
+= Each term is 3 times the one before: 54 × 3 = 162.
+
+? What is the slope of a line perpendicular to y = 3x − 2?
+a) −1/3
+b) 3
+c) −3
+d) 1/3
+!a
+= Perpendicular slopes are negative reciprocals: −1/3.
+
+? Solve: 5 − 2x > 11
+a) x > −3
+b) x < −3
+c) x > 3
+d) x < 3
+!b
+= −2x > 6. Dividing by a negative flips the sign: x < −3.
+
+? Simplify: (a²b³)²
+a) a⁴b⁶
+b) a⁴b⁵
+c) a²b⁶
+d) 2a²b³
+!a
+= Multiply each exponent by 2.
+
+? What is the area of a trapezoid with bases 8 and 12 and height 5?
+a) 100
+b) 60
+c) 50
+d) 40
+!c
+= ½(8 + 12)(5) = 50.
+
+? What is the distance between (−2, 3) and (4, 11)?
+a) 14
+b) 8
+c) √52
+d) 10
+!d
+= √(6² + 8²) = √100 = 10.
+
+? A 12-meter flagpole casts a 9-meter shadow. At the same time, a nearby tree casts a 6-meter shadow. How tall is the tree?
+a) 4.5 m
+b) 8 m
+c) 9 m
+d) 18 m
+!b
+= Similar triangles: 12/9 = h/6, so h = 8.
+
+? What is the sum of the first 20 positive integers?
+a) 200
+b) 190
+c) 400
+d) 210
+!d
+= n(n + 1)/2 = 20 × 21 ÷ 2 = 210.
+
+? If f(x) = 3x − 1 and g(x) = x², what is g(f(2))?
+a) 11
+b) 12
+c) 25
+d) 35
+!c
+= f(2) = 5, then g(5) = 25.
+
+? Solve: x/4 + x/6 = 5
+a) 12
+b) 10
+c) 15
+d) 24
+!a
+= Multiply by 12: 3x + 2x = 60, so x = 12.
+
+? A cube has a surface area of 150 cm². What is its volume?
+a) 125 cm³
+b) 25 cm³
+c) 150 cm³
+d) 216 cm³
+!a
+= 6s² = 150, so s = 5 and V = 125.
+
+? tan 45° = ?
+a) 0
+b) √3
+c) 1
+d) 1/2
+!c
+= In a 45-45-90 triangle the legs are equal, so tan 45° = 1.
+
+? A price rose from 250 pesos to 300 pesos. What is the percent increase?
+a) 50%
+b) 25%
+c) 16.7%
+d) 20%
+!d
+= 50 ÷ 250 = 20%. (16.7% divides by the new price.)
+
+? What is the axis of symmetry of y = x² − 6x + 5?
+a) x = −3
+b) x = 3
+c) x = 5
+d) x = 6
+!b
+= x = −b/(2a) = 6/2 = 3.
+
+? What is the volume of a sphere with radius 3?
+a) 36π
+b) 27π
+c) 12π
+d) 108π
+!a
+= (4/3)π(27) = 36π.
+
+? Solve the system: x + y = 10 and x − y = 4.
+a) (6, 4)
+b) (7, 3)
+c) (8, 2)
+d) (3, 7)
+!b
+= Adding gives 2x = 14, so x = 7 and y = 3.
+
+? A car travels 180 km in 2 hours 15 minutes. What is its average speed?
+a) 90 km/h
+b) 75 km/h
+c) 80 km/h
+d) 85 km/h
+!c
+= 2 h 15 min = 2.25 h; 180 ÷ 2.25 = 80.
+
+? Simplify: 3/√3
+a) 1
+b) 3√3
+c) 1/√3
+d) √3
+!d
+= Multiply top and bottom by √3: 3√3/3 = √3.
+
+? An arithmetic sequence starts at 5 and has a common difference of 4. What is the 15th term?
+a) 61
+b) 65
+c) 60
+d) 57
+!a
+= 5 + 14 × 4 = 61.
+
+? How many diagonals does an octagon have?
+a) 16
+b) 20
+c) 24
+d) 28
+!b
+= n(n − 3)/2 = 8 × 5 ÷ 2 = 20.
+
+? If x = −3, what is x³ − x?
+a) −30
+b) 24
+c) −24
+d) 30
+!c
+= (−27) − (−3) = −24.
+
+? What is the domain of f(x) = √(x − 2)?
+a) x > 2
+b) x ≤ 2
+c) All real numbers
+d) x ≥ 2
+!d
+= The value under the square root cannot be negative: x − 2 ≥ 0.
+
+? What is the mode of {2, 3, 3, 5, 7, 7, 7, 9}?
+a) 3
+b) 5
+c) 9
+d) 7
+!d
+= 7 appears three times.
+
+? An equilateral triangle has a perimeter of 18. What is its area?
+a) 9√3
+b) 18√3
+c) 36
+d) 6√3
+!a
+= Side 6; area = (√3/4)(36) = 9√3.
+
+? 40% of a number is 56. What is the number?
+a) 22.4
+b) 140
+c) 96
+d) 150
+!b
+= 56 ÷ 0.4 = 140.
+
+? Factor completely: 2x² − 8
+a) 2(x − 4)²
+b) (2x − 2)(x + 4)
+c) 2(x − 2)(x + 2)
+d) 2(x² + 4)
+!c
+= Take out 2: 2(x² − 4) = 2(x − 2)(x + 2).
+
+? If 1/x = 0.25, what is x?
+a) 0.25
+b) 2.5
+c) 25
+d) 4
+!d
+= 1/0.25 = 4.
+
+? Which expression is equal to x<sup>−2</sup>?
+a) −x²
+b) 1/x²
+c) −2x
+d) √x
+!b
+= A negative exponent means the reciprocal.
+
+? The diagonals of a rhombus are 10 and 24. How long is each side?
+a) 13
+b) 17
+c) 26
+d) 12
+!a
+= Half-diagonals 5 and 12 form a right triangle: √(25 + 144) = 13.
+
+? The ratio of boys to girls in a class of 40 is 3 : 5. How many girls are there?
+a) 15
+b) 24
 c) 25
 d) 30
 !c
-= x + 5 = 2(x - 10), so x + 5 = 2x - 20 and x = 25.
+= 8 parts = 40, so one part is 5 and girls = 5 × 5 = 25.
 
-? A bag holds 30 coins, all ₱1 and ₱5 coins, worth ₱90. How many ₱5 coins are there?
-a) 10
-b) 12
-c) 15
-d) 18
-!c
-= If all were ₱1: ₱30. Each ₱5 coin adds ₱4; ₱60 / ₱4 = 15.
-
-? The mean of five test scores is 84. After a sixth test, the mean is 85. What was the sixth score?
-a) 85
-b) 86
-c) 89
-d) 90
-!d
-= 6 x 85 - 5 x 84 = 510 - 420 = 90.
-
-? How many diagonals does a hexagon have?
-a) 6
-b) 9
-c) 12
+? In a 30-60-90 triangle, the shorter leg is 5. How long is the hypotenuse?
+a) 5√3
+b) 10
+c) 5√2
 d) 15
 !b
-= n(n - 3)/2 = 6 x 3 / 2 = 9.
+= The hypotenuse is twice the shorter leg.
 
-? A box has 4 red and 6 blue balls. Two are drawn without replacement. What is the probability both are red?
-a) 4/25
-b) 2/15
-c) 1/5
-d) 2/5
-!b
-= (4/10) x (3/9) = 12/90 = 2/15.
+? 2√12 − √27 = ?
+a) √3
+b) −√15
+c) 7√3
+d) √−15
+!a
+= 2√12 = 4√3 and √27 = 3√3, so the difference is √3.
 
-@section numerical | Numerical ability | 350
-@gen N 8 3101
-@gen S 6 3102
-
-@section logic | Logical reasoning | 480
-? All poets are dreamers. No dreamer is practical. Which must be true?
-a) Some poets are practical.
-b) No poet is practical.
-c) All dreamers are poets.
-d) Some practical people are poets.
-!b
-= Poets sit inside dreamers, and dreamers share nothing with practical people.
-
-? Some athletes are vegetarians. Some vegetarians are chefs. Which must be true?
-a) Some athletes are chefs.
-b) All chefs are athletes.
-c) No athlete is a chef.
-d) None of these must be true.
+? What is the value of 5! / 3! ?
+a) 2
+b) 60
+c) 120
+d) 20
 !d
-= The vegetarian athletes and the vegetarian chefs may be completely different people.
+= 120 ÷ 6 = 20 (or 5 × 4).
 
-? "Unless it rains, we will go to the beach." We did not go to the beach. If the statement is true, which must be true?
+? Where does the line y = −2x + 6 cross the y-axis?
+a) (6, 0)
+b) (3, 0)
+c) (0, 6)
+d) (0, −2)
+!c
+= At the y-axis x = 0, so y = 6.
+
+# ===================== Section 4: Verbal analogy =====================
+@section english | Verbal analogy | 600
+? Bird : Nest :: Bee : _____
+a) Honey
+b) Hive
+c) Flower
+d) Sting
+!b
+= A bird lives in a nest; a bee lives in a hive.
+
+? Generous : Stingy :: Brave : _____
+a) Bold
+b) Strong
+c) Cowardly
+d) Proud
+!c
+= Opposites: the opposite of brave is cowardly.
+
+? Pen : Writer :: Brush : _____
+a) Painter
+b) Canvas
+c) Paint
+d) Studio
+!a
+= A writer uses a pen; a painter uses a brush.
+
+? Hungry : Ravenous :: Tired : _____
+a) Sleepy
+b) Bored
+c) Rested
+d) Exhausted
+!d
+= Ravenous is extremely hungry; exhausted is extremely tired.
+
+? Teacher : School :: Doctor : _____
+a) Medicine
+b) Hospital
+c) Patient
+d) Nurse
+!b
+= A teacher works in a school; a doctor works in a hospital.
+
+? Seed : Tree :: Egg : _____
+a) Shell
+b) Nest
+c) Chicken
+d) Yolk
+!c
+= A seed grows into a tree; an egg develops into a chicken.
+
+? Kilometer : Distance :: Kilogram : _____
+a) Mass
+b) Volume
+c) Speed
+d) Height
+!a
+= A kilometer measures distance; a kilogram measures mass.
+
+? Drought : Famine :: Flood : _____
+a) Rain
+b) River
+c) Dam
+d) Destruction
+!d
+= Cause and effect: a drought causes famine; a flood causes destruction.
+
+? Novel : Chapter :: Poem : _____
+a) Rhyme
+b) Stanza
+c) Poet
+d) Title
+!b
+= A novel is divided into chapters; a poem into stanzas.
+
+? Ignite : Extinguish :: Arrive : _____
+a) Come
+b) Travel
+c) Depart
+d) Wait
+!c
+= Opposite actions: the opposite of arrive is depart.
+
+? Thermometer : Temperature :: ___ : ___
+a) Clock : Hands
+b) Scale : Weight
+c) Ruler : Wood
+d) Compass : North
+!b
+= A thermometer measures temperature; a scale measures weight. A compass shows direction, not "north" as a quantity.
+
+? Shepherd : Sheep :: ___ : ___
+a) Farmer : Field
+b) Teacher : Lesson
+c) Librarian : Books
+d) Pilot : Sky
+!c
+= A shepherd looks after sheep; a librarian looks after books.
+
+? Chapter : Book :: ___ : ___
+a) Page : Paper
+b) Verse : Song
+c) Author : Story
+d) Cover : Novel
+!b
+= A chapter is a section of a book; a verse is a section of a song.
+
+? Carpenter : Hammer :: ___ : ___
+a) Surgeon : Scalpel
+b) Singer : Song
+c) Painter : Gallery
+d) Chef : Restaurant
+!a
+= A carpenter's tool is a hammer; a surgeon's tool is a scalpel.
+
+? Caterpillar : Butterfly :: ___ : ___
+a) Cocoon : Silk
+b) Bird : Egg
+c) Tadpole : Frog
+d) Puppy : Kennel
+!c
+= A caterpillar changes form (metamorphosis) into a butterfly; a tadpole changes into a frog.
+
+? Prudent : Careless :: ___ : ___
+a) Happy : Joyful
+b) Ancient : Modern
+c) Large : Huge
+d) Quiet : Silent
+!b
+= Opposites; the other pairs are synonyms.
+
+? Island : Archipelago :: ___ : ___
+a) Star : Constellation
+b) Ocean : Sea
+c) Mountain : Valley
+d) Tree : Leaf
+!a
+= Many islands make an archipelago; many stars make a constellation.
+
+? Tokyo : Japan :: ___ : ___
+a) Osaka : Japan
+b) Sydney : Australia
+c) Hanoi : Vietnam
+d) Mumbai : India
+!c
+= Tokyo is Japan's capital; Hanoi is Vietnam's capital. The other cities are not capitals.
+
+? Applause : Approval :: ___ : ___
+a) Smile : Mouth
+b) Cheer : Stadium
+c) Tear : Eye
+d) Frown : Displeasure
+!d
+= Applause shows approval; a frown shows displeasure.
+
+? Rizal : Noli Me Tangere :: ___ : ___
+a) Balagtas : Florante at Laura
+b) Bonifacio : Katipunan
+c) Quezon : Commonwealth
+d) Aguinaldo : Kawit
+!a
+= Rizal wrote the Noli; Francisco Balagtas wrote Florante at Laura (author : work).
+
+# ===================== Section 5: Logical reasoning =====================
+@section logic | Logical reasoning | 600
+? All mammals breathe air. Whales are mammals. Therefore, ______.
+a) Whales live on land.
+b) Whales breathe air.
+c) All animals that breathe air are mammals.
+d) Some whales are not mammals.
+!b
+= Whales belong to the group "mammals," and every mammal breathes air.
+
+? Some students in the club are athletes. All athletes train every morning. Which must be true?
+a) All club members train every morning.
+b) No club member trains every morning.
+c) Some club members train every morning.
+d) All athletes are in the club.
+!c
+= The club members who are athletes must train every morning.
+
+? If it rains, the game is cancelled. The game was not cancelled. Therefore, ______.
 a) It rained.
-b) It did not rain.
-c) The beach was closed.
-d) Nothing can be concluded.
+b) It might have rained.
+c) The game was moved.
+d) It did not rain.
+!d
+= If it had rained, the game would have been cancelled. It wasn't, so it did not rain.
+
+? Ana is taller than Ben. Carlo is shorter than Ben. Dina is taller than Ana. Who is the shortest?
+a) Carlo
+b) Ana
+c) Ben
+d) Dina
 !a
-= "Unless it rains" means "if it does not rain, we go." We did not go, so it must have rained.
+= Order from tallest: Dina, Ana, Ben, Carlo.
 
-? Which is the contrapositive of "If a shape is a square, then it has four sides"?
-a) If a shape has four sides, then it is a square.
-b) If a shape is not a square, then it does not have four sides.
-c) If a shape does not have four sides, then it is not a square.
-d) A shape is a square only if it is a rectangle.
-!c
-= The contrapositive reverses and negates both parts. It is always equivalent to the original.
-
-? In a race, P finished ahead of Q. R finished behind S but ahead of P. T finished last. Who finished first?
-a) P
-b) R
-c) S
-d) Q
-!c
-= The order is S, R, P, Q, T.
-
-? Rosa's brother's wife is Rosa's
-a) sister
-b) cousin
-c) sister-in-law
-d) aunt
-!c
-= The wife of one's brother is one's sister-in-law.
-
-? In a code, SCHOOL is written TDIPPM. Which word is written CPPL?
-a) COOK
-b) BOOK
-c) BOOT
-d) LOOK
-!b
-= Each letter moves forward one place, so move each back: C to B, P to O, P to O, L to K.
-
-? If March 1 falls on a Monday, what day of the week is March 22?
-a) Sunday
-b) Monday
-c) Tuesday
-d) Wednesday
-!b
-= March 22 is 21 days, exactly 3 weeks, after March 1.
-
-@section abstract | Abstract reasoning | 480
-@gen A 12 3103
-
-@section gk | General knowledge | 480
-? Which sultanate, founded in the 15th century, ruled much of the Sulu Archipelago?
-a) Sultanate of Brunei
-b) Sultanate of Sulu
-c) Sultanate of Malacca
-d) Sultanate of Johor
-!b
-= The Sultanate of Sulu was founded around the mid-1400s.
-
-? Where was the first Christian Mass in the Philippines held in 1521?
-a) Cebu
-b) Limasawa
-c) Mactan
-d) Manila
-!b
-= On Limasawa, on March 31, 1521 (Easter Sunday).
-
-? In what year did Legazpi make Manila the capital of the Spanish colony?
-a) 1521
-b) 1565
-c) 1571
-d) 1600
-!c
-= June 24, 1571.
-
-? The British occupied Manila from 1762 to 1764 during which war?
-a) Thirty Years' War
-b) Seven Years' War
-c) War of the Spanish Succession
-d) Napoleonic Wars
-!b
-= Britain captured Manila during the Seven Years' War against Spain and France.
-
-? Which of Rizal's novels is dedicated to the three martyred priests, Gomburza?
-a) Noli Me Tangere
-b) El Filibusterismo
-c) Florante at Laura
-d) Makamisa
-!b
-= El Filibusterismo (1891) is dedicated to Gomez, Burgos and Zamora.
-
-? Which general, known for his discipline and fiery temper, was killed in Cabanatuan in 1899?
-a) Gregorio del Pilar
-b) Antonio Luna
-c) Miguel Malvar
-d) Macario Sakay
-!b
-= Antonio Luna was killed in Cabanatuan, Nueva Ecija, on June 5, 1899.
-
-? Where was Emilio Aguinaldo captured by American forces in 1901?
-a) Kawit, Cavite
-b) Palanan, Isabela
-c) Malolos, Bulacan
-d) Tirad Pass
-!b
-= In Palanan, Isabela, on March 23, 1901.
-
-? In what year did the elected Philippine Assembly first convene?
-a) 1898
-b) 1907
-c) 1916
-d) 1935
-!b
-= The Philippine Assembly opened in 1907.
-
-? In what month and year did Japanese forces attack the Philippines?
-a) December 1941
-b) April 1942
-c) October 1944
-d) February 1945
+? In a certain code, CAT is written as DBU. How is DOG written in the same code?
+a) EPH
+b) EPG
+c) CNF
+d) FQI
 !a
-= December 8, 1941 (Philippine time), hours after Pearl Harbor.
+= Each letter moves one place forward: D→E, O→P, G→H.
 
-? The Battle of Leyte Gulf in October 1944 is known as
-a) one of the largest naval battles in history
-b) the battle that ended the Philippine Revolution
-c) the first battle of the Philippine-American War
-d) a battle fought only on land
+? Every time the store holds a sale, its parking lot is full. Today the parking lot is full. Therefore, ______.
+a) The store is holding a sale.
+b) The store may or may not be holding a sale.
+c) The store is not holding a sale.
+d) The store will hold a sale tomorrow.
+!b
+= A full lot can have other causes, so we cannot be sure there is a sale.
+
+? Five friends sit in a row of five seats. Lia sits at the left end. Mark sits next to Lia. Nina sits in the middle. Omar is not next to Nina. Where does Pia sit?
+a) Second from the left
+b) At the right end
+c) Fourth from the left
+d) In the middle
+!c
+= Lia 1, Mark 2, Nina 3. Omar cannot be in 4 (next to Nina), so Omar is 5 and Pia is 4.
+
+? Three boxes are labeled "Apples," "Oranges" and "Mixed," and every label is wrong. You take one fruit from the box labeled "Mixed" and it is an apple. What is in the box labeled "Oranges"?
+a) Mixed fruit
+b) Apples only
+c) Oranges only
+d) It cannot be determined.
 !a
-= It was one of the largest naval battles in history, between US and Japanese fleets.
+= The "Mixed" box is wrong, so it holds apples only. The "Oranges" box cannot hold oranges or apples, so it is the mixed box.
 
-? In what year was Benigno "Ninoy" Aquino Jr. assassinated?
-a) 1972
-b) 1981
-c) 1983
-d) 1986
+@passage P-M2-off Club officers
+Three officers will be chosen from five students: Andy, Bea, Carl, Dana and Ella.
+Andy and Bea cannot both be officers. Carl must be an officer. If Dana is an officer, Ella must also be an officer.
+@endpassage
+
+? Which of the following could be the three officers?
+a) Andy, Bea, Carl
+b) Carl, Dana, Bea
+c) Andy, Dana, Ella
+d) Carl, Dana, Ella
+!d
+= Andy with Bea breaks the first rule, Dana without Ella breaks the third, and any group without Carl breaks the second.
+
+? If Bea is an officer, who must the third officer be?
+a) Andy
+b) Dana
+c) Ella
+d) Either Dana or Ella
 !c
-= August 21, 1983, at the Manila International Airport, now named after him.
+= Bea and Carl take two places. Andy is out (with Bea), and Dana would need Ella too, making four. So the third is Ella.
+@endgroup
 
-? In what year was martial law formally lifted?
-a) 1972
-b) 1977
-c) 1981
-d) 1986
+# ===================== Section 6: Reading comprehension =====================
+@section reading | Reading comprehension | 4200
+@passage P-M2-r1 Passage 1: The Galleon Trade
+[1] For two and a half centuries, from 1565 to 1815, a single trade route tied Manila to the other side of the world. Once or twice a year, a great Spanish galleon sailed from Manila Bay to Acapulco in Mexico, carrying Chinese silk, porcelain and spices that had been brought to Manila by merchants from Fujian. Months later, the ship returned loaded with Mexican silver, which was then traded back to China.
+[2] The voyage east across the Pacific was dangerous and slow, often lasting four to six months. Storms sank many ships, and scurvy killed sailors by the dozen. Yet the profits were so great that a single successful voyage could make a merchant rich for life.
+[3] The trade changed the Philippines in lasting ways. Many galleons were built in the shipyards of Cavite from Philippine hardwood, often by Filipino laborers who were forced into service. The ships also carried plants and words across the ocean: maize, cacao and tomatoes came to the islands from Mexico, and words such as "tiyangge" and "kamatis" entered Filipino from Nahuatl, the language of the Aztecs. When the trade finally ended in 1815, Manila lost much of its wealth, but the islands kept the crops, foods and words the galleons had brought.
+@endpassage
+
+? How long did the galleon trade last?
+a) About 50 years
+b) About 100 years
+c) About 250 years
+d) About 400 years
 !c
-= Proclamation 2045 lifted martial law in January 1981.
+= From 1565 to 1815 is 250 years ("two and a half centuries").
 
-? The Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) is located in
-a) Luzon
-b) the Visayas
-c) Mindanao
-d) Palawan
-!c
-= BARMM is in Mindanao; it was created in 2019.
-
-? Under the 1987 Constitution, which body has the sole power to declare the existence of a state of war?
-a) The President
-b) Congress
-c) The Supreme Court
-d) The Armed Forces
+? What did the galleons carry on the return trip from Acapulco to Manila?
+a) Chinese silk
+b) Mexican silver
+c) Philippine hardwood
+d) Spices
 !b
-= Congress, by a two-thirds vote of both houses in joint session, voting separately.
+= "The ship returned loaded with Mexican silver."
 
-? Tubbataha Reefs Natural Park lies in which sea?
-a) Sulu Sea
-b) Celebes Sea
-c) Philippine Sea
-d) Bohol Sea
+? Why did merchants continue the trade despite its dangers?
+a) The Spanish king forced them to.
+b) The voyages were short and easy.
+c) They wanted to explore the Pacific.
+d) The profits were very large.
+!d
+= Paragraph 2: one successful voyage "could make a merchant rich for life."
+
+? According to paragraph 3, which of the following came to the Philippines through the galleon trade?
+a) Maize and cacao
+b) Rice and coconuts
+c) Silk and porcelain
+d) Hardwood and iron
 !a
-= Tubbataha is in the middle of the Sulu Sea and is a UNESCO World Heritage site.
+= Maize, cacao and tomatoes came from Mexico.
 
-? Which body of water lies to the west of the Philippines?
-a) Philippine Sea
-b) West Philippine Sea (part of the South China Sea)
-c) Celebes Sea
-d) Pacific Ocean
-!b
-= The West Philippine Sea is the Philippine name for the parts of the South China Sea west of the country.
+? Which statement best expresses the main idea of the passage?
+a) The galleon trade was a failure for Spain.
+b) Filipino workers built the best ships in Asia.
+c) The galleon trade linked Manila to Mexico and left lasting marks on the Philippines.
+d) Chinese merchants controlled Manila for 250 years.
+!c
+= The passage describes the route and the lasting changes it brought.
+@endgroup
 
-? What is the capital of Thailand?
-a) Chiang Mai
-b) Bangkok
-c) Phuket
-d) Pattaya
-!b
-= Bangkok.
+@passage P-M2-r2 Passage 2: Ozymandias, by Percy Bysshe Shelley (1818)
+| [1] I met a traveller from an antique land,
+| [2] Who said—"Two vast and trunkless legs of stone
+| [3] Stand in the desert. . . . Near them, on the sand,
+| [4] Half sunk a shattered visage lies, whose frown,
+| [5] And wrinkled lip, and sneer of cold command,
+| [6] Tell that its sculptor well those passions read
+| [7] Which yet survive, stamped on these lifeless things,
+| [8] The hand that mocked them, and the heart that fed;
+| [9] And on the pedestal, these words appear:
+| [10] My name is Ozymandias, King of Kings;
+| [11] Look on my Works, ye Mighty, and despair!
+| [12] Nothing beside remains. Round the decay
+| [13] Of that colossal Wreck, boundless and bare
+| [14] The lone and level sands stretch far away."
+@endpassage
 
-? What is Japan's national legislature called?
-a) Parliament
-b) National Diet
-c) Congress
-d) Senate
-!b
-= The National Diet, with the House of Representatives and the House of Councillors.
+? Who describes the statue in the poem?
+a) Ozymandias himself
+b) The sculptor
+c) A king of Egypt
+d) A traveller the speaker met
+!d
+= Line 1: the speaker met a traveller, who tells the rest.
 
-? Who proposed the theory of evolution by natural selection?
-a) Gregor Mendel
-b) Charles Darwin
-c) Louis Pasteur
-d) Isaac Newton
-!b
-= Charles Darwin, in On the Origin of Species (1859).
+? What does the word "visage" in line 4 most nearly mean?
+a) Face
+b) Crown
+c) Hand
+d) Body
+!a
+= A visage is a face; it has a frown and a "wrinkled lip."
 
-? The Philippine national hero Jose Rizal studied medicine and specialized in treating diseases of the
-a) heart
-b) eyes
-c) lungs
-d) skin
+? What do lines 4 to 5 ("whose frown, / And wrinkled lip, and sneer of cold command") suggest about Ozymandias?
+a) He was kind and gentle.
+b) He was proud and harsh.
+c) He was afraid of death.
+d) He was a talented artist.
 !b
-= Rizal was an ophthalmologist; he operated on his own mother's eyes.
+= A frown and a "sneer of cold command" show arrogance and cruelty.
+
+? In line 11, Ozymandias tells the "Mighty" to despair. What did he originally mean?
+a) That his works were so great that no one could match them
+b) That his kingdom had fallen into ruin
+c) That the desert would swallow everything
+d) That the sculptor had mocked him
+!a
+= He boasted that other rulers should despair of ever equalling his works.
+
+? What is ironic about the inscription in lines 10 to 11?
+a) It is written in a foreign language.
+b) The king's great works have disappeared, leaving only sand.
+c) The sculptor wrote it without the king's permission.
+d) The statue is still perfectly preserved.
+!b
+= He boasts of his works, but "nothing beside remains."
+
+? What is the main theme of the poem?
+a) Love lasts forever.
+b) Travel teaches us about other cultures.
+c) Human power and pride do not last; time destroys them.
+d) Artists are more important than kings.
+!c
+= The broken statue in empty sand shows that even the mightiest rulers are forgotten.
+@endgroup
+
+@passage P-M2-r3 Passage 3: Why Hawker Centres Survived
+[1] When Singapore began building shopping malls and air-conditioned food courts in the 1980s, many people predicted the end of the hawker centre. These open-air halls, where dozens of small stalls sell cheap plates of chicken rice, laksa and satay, seemed old-fashioned next to the gleaming new malls. Surely, the critics said, a modern city would leave them behind.
+[2] Forty years later, the hawker centres are still crowded at lunchtime. In 2020, UNESCO even added Singapore's hawker culture to its list of the Intangible Cultural Heritage of Humanity. How did such a humble institution survive?
+[3] Part of the answer is price. Because the government owns most hawker centres and keeps stall rents low, a hawker can sell a full meal for a fraction of what a mall restaurant charges. For office workers, students and retirees, the hawker centre is not a luxury but a daily necessity.
+[4] Another part of the answer is skill. Many hawkers specialize in a single dish, which they may have cooked every day for thirty years. A stall that sells only one kind of noodle can perfect it in a way that a restaurant with a hundred-item menu cannot. Some hawker stalls have even been awarded stars by famous restaurant guides.
+[5] But the hawker centre also faces real dangers. The work is hot, tiring and poorly paid, and many hawkers' children have chosen office jobs instead. As the older generation retires, some well-loved dishes may disappear with them. The government has responded by offering training programs and grants to young hawkers, but whether these will be enough is uncertain.
+[6] In the end, the hawker centre survived because it gave people something the malls could not: good food at a fair price, served in a place where bankers and construction workers sit side by side. Whether it survives the next forty years will depend on whether young Singaporeans are willing to take up the ladle.
+@endpassage
+
+? What did many people predict when Singapore began building malls in the 1980s?
+a) That hawker centres would become more popular
+b) That food prices would fall
+c) That UNESCO would protect hawker culture
+d) That hawker centres would disappear
+!d
+= Paragraph 1: they "predicted the end of the hawker centre."
+
+? Why is the fact about UNESCO mentioned in paragraph 2?
+a) To show that hawker centres have gained international recognition
+b) To criticize the government of Singapore
+c) To explain why food prices are low
+d) To show that malls have failed
+!a
+= Being listed as cultural heritage shows how valued hawker culture has become.
+
+? According to paragraph 3, why can hawkers sell meals cheaply?
+a) They use low-quality ingredients.
+b) They serve very small portions.
+c) The government keeps stall rents low.
+d) Customers pay in advance.
+!c
+= "The government owns most hawker centres and keeps stall rents low."
+
+? The phrase "not a luxury but a daily necessity" in paragraph 3 suggests that hawker centres are ______.
+a) expensive
+b) an important part of ordinary people's lives
+c) used only by tourists
+d) open only on holidays
+!b
+= People rely on them every day.
+
+? According to paragraph 4, why can a single-dish stall make better food than a large restaurant?
+a) It has more workers.
+b) It buys more expensive equipment.
+c) It is open longer hours.
+d) It can focus on perfecting one dish.
+!d
+= Specializing lets a hawker perfect one dish.
+
+? What is the main danger to hawker centres described in paragraph 5?
+a) Competition from foreign restaurants
+b) Rising food prices
+c) A lack of young people willing to become hawkers
+d) Government plans to close them
+!c
+= Many hawkers' children choose office jobs, so dishes may disappear when the older hawkers retire.
+
+? How has the government responded to this danger?
+a) By raising stall rents
+b) By offering training and grants to young hawkers
+c) By building more malls
+d) By banning office jobs
+!b
+= Paragraph 5 mentions training programs and grants.
+
+? The image of "bankers and construction workers sit[ting] side by side" in paragraph 6 emphasizes that hawker centres ______.
+a) are too crowded
+b) are mainly for workers
+c) are located near banks
+d) bring together people from all walks of life
+!d
+= People of very different jobs and incomes eat together there.
+
+? What does "take up the ladle" in the last sentence mean?
+a) Become hawkers themselves
+b) Eat at hawker centres more often
+c) Complain about food prices
+d) Wash dishes in restaurants
+!a
+= A ladle is a cooking tool; taking it up means becoming a cook or hawker.
+
+? Which best describes the author's attitude toward hawker centres?
+a) Indifferent
+b) Openly hostile
+c) Appreciative but concerned about their future
+d) Certain they will disappear soon
+!c
+= The author praises them but notes that their survival is "uncertain."
+@endgroup
+
+@passage P-M2-r4 Passages 4A and 4B: Homework
+## Passage 4A
+[1] Every night, millions of students sit at kitchen tables, bent over worksheets until long after dinner. Parents assume that all this homework makes their children smarter. The evidence suggests otherwise.
+[2] Studies of younger students have found little connection between the amount of homework they do and how well they perform in school. Even for older students, the benefits seem to level off after an hour or two a night. Beyond that point, extra assignments do not raise test scores; they only raise stress.
+[3] And the costs are real. Students who spend their evenings on homework have less time to sleep, to play, to read for pleasure, or simply to talk with their families. Teenagers who are chronically short of sleep have more trouble concentrating, which means that an extra hour of homework at midnight may actually make the next day's learning harder.
+[4] None of this means that practice is useless. A student learning a language or an instrument must practice. But practice works best when it is short, focused and freely chosen, not when it is a pile of worksheets assigned simply because "homework is what schools do." Schools should assign less homework, and make every assignment count.
+## Passage 4B
+[1] It has become fashionable to blame homework for everything from student stress to the decline of family dinners. But before we abolish it, we should remember what homework is for.
+[2] The classroom is where students are introduced to new ideas; homework is where they make those ideas their own. A student may follow a teacher's explanation of quadratic equations perfectly in class, only to discover at home that she cannot solve one alone. That discovery is not a failure. It is the beginning of real learning, and it can only happen when the student works without help.
+[3] Homework also builds habits that no test can measure: managing time, keeping promises, finishing a task one does not feel like doing. These are exactly the skills that college and work will demand. A student who has never had to plan an evening around an assignment will struggle when a professor gives a reading list and a deadline three weeks away.
+[4] Of course, too much homework is harmful, and busywork helps no one. The answer is not to eliminate homework but to design it well: assignments that are challenging, purposeful and reasonable in length. Good homework is not the enemy of a good education. It is part of it.
+@endpassage
+
+? According to Passage 4A, what happens when students do more than an hour or two of homework a night?
+a) Their test scores rise sharply.
+b) The benefits level off, but stress increases.
+c) They learn to manage their time.
+d) They sleep better.
+!b
+= Paragraph 2 of 4A: beyond that point, extra work raises only stress.
+
+? In Passage 4A, why might an extra hour of homework at midnight make the next day's learning harder?
+a) Lack of sleep makes it harder to concentrate.
+b) The student will forget what was taught.
+c) The teacher will assign even more work.
+d) The student will not finish the assignment.
+!a
+= Sleep-deprived teenagers "have more trouble concentrating."
+
+? What does the author of Passage 4A say about practice?
+a) It is always useless.
+b) It should be done only in school.
+c) It matters only for music and language.
+d) It works best when it is short, focused and freely chosen.
+!d
+= Paragraph 4 of 4A.
+
+? The phrase "homework is what schools do" in Passage 4A is placed in quotation marks to ______.
+a) show that it is a famous saying by an expert
+b) suggest that it is a thoughtless reason for assigning homework
+c) praise schools for being consistent
+d) quote a student directly
+!b
+= The author is mocking homework given out of habit rather than for a purpose.
+
+? What does the author of Passage 4B mean by saying that homework is where students "make those ideas their own"?
+a) Students practice alone until they truly understand.
+b) Students copy their classmates' ideas.
+c) Students invent new theories.
+d) Parents explain the lesson again.
+!a
+= Working without help turns understanding into real skill.
+
+? In Passage 4B, the student who cannot solve a quadratic equation at home is presented as ______.
+a) a failure who should repeat the class
+b) proof that the teacher explained badly
+c) an example of the beginning of real learning
+d) evidence that homework causes stress
+!c
+= "That discovery is not a failure. It is the beginning of real learning."
+
+? According to Passage 4B, which skill does homework build that tests cannot measure?
+a) Memorizing formulas
+b) Speaking in public
+c) Working in groups
+d) Managing time and finishing tasks
+!d
+= Paragraph 3 of 4B lists managing time, keeping promises and finishing tasks.
+
+? What is the tone of the first sentence of Passage 4B?
+a) Slightly skeptical of homework's critics
+b) Angry at teachers
+c) Sad and nostalgic
+d) Neutral and scientific
+!a
+= "It has become fashionable to blame homework" hints that the criticism is a trend, not a careful judgment.
+
+? Both authors would most likely agree that ______.
+a) homework should be eliminated completely
+b) homework is the most important part of school
+c) too much homework or busywork is harmful
+d) students should do at least three hours of homework a night
+!c
+= 4A wants less homework; 4B also admits too much is harmful and busywork helps no one.
+
+? The main difference between the two passages is that ______.
+a) 4A is about college, while 4B is about elementary school
+b) 4A uses personal stories, while 4B uses statistics
+c) 4A supports homework, while 4B opposes it
+d) 4A focuses on homework's costs, while 4B focuses on its purposes
+!d
+= 4A stresses stress and lost sleep; 4B stresses learning and habits.
+
+? Which piece of evidence would most strengthen Passage 4A's argument?
+a) A survey showing that students enjoy homework
+b) A study showing that students who do less homework sleep more and score just as well
+c) A report that teachers spend hours grading homework
+d) A story about a student who became successful by studying hard
+!b
+= It would show that cutting homework costs nothing academically and helps sleep.
+
+? How would the author of Passage 4B most likely respond to 4A's call to "assign less homework"?
+a) Agree completely and call for no homework at all
+b) Agree that busywork should go, but argue that well-designed homework is still necessary
+c) Argue that students need more homework than ever
+d) Say that sleep is not important for students
+!b
+= 4B's last paragraph: design homework well rather than eliminate it.
+
+? The word "chronically" in Passage 4A, paragraph 3, most nearly means ______.
+a) constantly, over a long time
+b) occasionally
+c) seriously ill
+d) in the morning
+!a
+= Chronically means persistently or for a long time.
+
+? Which title would fit both passages?
+a) Why Students Hate School
+b) How to Sleep Better
+c) The Debate over Homework
+d) The History of Education
+!c
+= The two passages take different sides on homework.
+@endgroup
+
+@passage P-M2-r5 Passage 5: The Library Comes Back
+[1] Ten years ago, the public library of San Isidro seemed to be dying. Fewer than twenty people visited on an average weekday. The building's roof leaked, its books were decades old, and the town council debated whether to close it and turn the space into a parking lot.
+[2] Today the library is one of the busiest buildings in town. On a Saturday afternoon, high school students crowd around tables preparing for college entrance exams, retirees attend a free smartphone class, and a reading circle of young mothers meets in a corner filled with picture books. "We stopped thinking of ourselves as a warehouse for books," said Marites Dela Cruz, the head librarian. "We started thinking of ourselves as the town's living room."
+[3] The change began with a simple survey. The staff asked residents what they needed, and the answers surprised them. Students wanted a quiet place with reliable internet. Parents wanted somewhere safe for their children after school. Older residents wanted help with online banking and government forms. Almost no one asked for more books.
+[4] So the library changed. It replaced half of its oldest shelves with study tables and electrical outlets, extended its hours into the evening, and recruited volunteers from a nearby college to tutor students. A small grant paid for a set of laptops that residents can borrow for two weeks at a time.
+[5] Not everyone approved. Some longtime patrons complained that the library had become too noisy, and a few accused it of abandoning its purpose. Dela Cruz takes the criticism seriously. The second floor is now a "silent zone," and the library still buys new books every month. "A library that people don't use isn't protecting reading," she said. "It's just protecting a building."
+[6] Other towns have taken notice. Librarians from three nearby municipalities visited last year to study San Isidro's approach, and two have already begun their own surveys.
+@endpassage
+
+? What was the condition of the San Isidro library ten years ago?
+a) It was the busiest building in town.
+b) It had just been built.
+c) It had too many new books.
+d) It had few visitors and was in poor condition.
+!d
+= Fewer than twenty visitors a day, a leaking roof and old books.
+
+? What does Dela Cruz mean by calling the library "the town's living room"?
+a) It sells furniture.
+b) It is a comfortable gathering place for the whole community.
+c) It is part of her own house.
+d) It is closed to the public.
+!b
+= A living room is where people gather; the library became a shared community space.
+
+? What did the survey reveal?
+a) Residents mainly wanted more books.
+b) Residents wanted the library closed.
+c) Residents did not know where the library was.
+d) Residents wanted spaces and services more than new books.
+!d
+= Paragraph 3: they wanted internet, a safe place and help with forms; "almost no one asked for more books."
+
+? Which change did the library make, according to paragraph 4?
+a) It closed on weekends.
+b) It sold its old books.
+c) It added study tables and extended its hours.
+d) It became a parking lot.
+!c
+= It replaced old shelves with tables and outlets and stayed open into the evening.
+
+? Why does the author include the complaints in paragraph 5?
+a) To give a balanced picture and show how the library responded
+b) To show that the changes were a complete failure
+c) To prove that Dela Cruz ignores criticism
+d) To argue that libraries should be silent
+!a
+= The author presents the criticism and the library's response (the silent zone, new books).
+
+? What does Dela Cruz mean when she says a library nobody uses is "just protecting a building"?
+a) The building is the most valuable part of a library.
+b) A library only serves reading if people actually come.
+c) Libraries should hire security guards.
+d) Old buildings should be preserved.
+!b
+= Without users, the library does nothing for reading.
+
+? The word "patrons" in paragraph 5 most nearly means ______.
+a) regular users
+b) sponsors who give money
+c) employees
+d) saints
+!a
+= Here, patrons are the people who use the library.
+
+? What can be inferred from paragraph 6?
+a) San Isidro's library will soon close.
+b) The nearby towns have no libraries.
+c) Other towns think San Isidro's approach might work for them.
+d) Dela Cruz has moved to another town.
+!c
+= They visited to study it and have begun their own surveys.
+
+? The passage is organized mainly ______.
+a) as a list of instructions
+b) by comparing two libraries in detail
+c) in reverse chronological order
+d) by describing a problem, a solution and its results
+!d
+= Dying library, survey and changes, then results and reactions.
+
+? Which would be the best title for this passage?
+a) The Death of Reading
+b) How a Small-Town Library Reinvented Itself
+c) Parking Problems in San Isidro
+d) Why Books Are Obsolete
+!b
+= The passage tells how the library changed to meet residents' needs.
+@endgroup
+
+@passage P-M2-r6 Passage 6: The Store at the Corner
+[1] For forty-one years, my grandmother ran a sari-sari store from the front window of her house in Batangas. It was not much to look at: a wooden counter, a wire screen with a small opening for passing coins and goods, and shelves crowded with sachets of shampoo, single cigarettes, candy in glass jars and bottles of soy sauce. Above the counter hung a calendar from a local hardware store, always two years out of date.
+[2] As a child, I thought the store was a kind of magic box. Anyone could knock on the screen at any hour and Lola would appear, as if she had been waiting just for them. I did not understand then that she had been waiting. The store was open from six in the morning until ten at night, every day of the year except Good Friday.
+[3] What I remember most is not the goods but the notebook. It was a thick, battered ledger in which Lola wrote down the debts of half the barangay: three eggs for Aling Nena, a kilo of rice for the tricycle driver whose wife was sick, school supplies for a boy whose father was working in Saudi Arabia. Some of these debts were paid back within days. Others stayed in the notebook for years. When I asked her once why she kept giving credit to people who never paid, she looked at me as if I had asked why she kept breathing. "Because they need it," she said, "and because one day I might need them."
+[4] I understood what she meant only after she died. At her wake, people I had never seen came from three towns away. A middle-aged engineer told me that Lola had given him notebooks and pencils on credit for his entire elementary school career. A woman pressed an envelope into my mother's hand and said it was a debt from 1987. The notebook, it turned out, had been recording more than debts. It had been recording a web of trust that held the whole neighborhood together.
+[5] The store is closed now. My uncle uses the front room as an office, and the wire screen has been replaced with a glass window. But I still have the notebook. Sometimes I open it and read the names, most of them crossed out, a few still waiting, and I think that my grandmother was never really in the business of selling things.
+@endpassage
+
+? Where did the author's grandmother run her store?
+a) In the front of her house in Batangas
+b) In a market in Manila
+c) In a mall
+d) In Saudi Arabia
+!a
+= Paragraph 1: "from the front window of her house in Batangas."
+
+? Why does the author mention the calendar that was "always two years out of date"?
+a) To show that the store sold calendars
+b) To criticize the hardware store
+c) To add a detail suggesting the store was simple and unchanging
+d) To give the exact year the story took place
+!c
+= The small detail shows the store's humble, old-fashioned character.
+
+? In paragraph 2, what does the author realize about the grandmother "waiting"?
+a) She was impatient with customers.
+b) She disliked running the store.
+c) She waited for the author to visit.
+d) She was actually always there, working long hours.
+!d
+= The store was open sixteen hours a day, every day but Good Friday.
+
+? What was recorded in the grandmother's notebook?
+a) Her recipes
+b) The debts of people in the neighborhood
+c) The store's profits
+d) Her diary
+!b
+= Paragraph 3: the ledger listed the debts of "half the barangay."
+
+? How did the grandmother explain why she kept giving credit?
+a) She expected to earn interest.
+b) She was required by law.
+c) People needed it, and she might need them someday.
+d) She did not know they would not pay.
+!c
+= "Because they need it, and because one day I might need them."
+
+? The grandmother looked at the author "as if I had asked why she kept breathing." This suggests that she ______.
+a) thought helping others was as natural as breathing
+b) found the question rude
+c) was having trouble breathing
+d) did not understand the question
+!a
+= Giving credit was so natural to her that the question seemed strange.
+
+? What did the author learn at the grandmother's wake?
+a) That the store had been losing money
+b) That her uncle wanted the store
+c) That the notebook had been lost
+d) That many people remembered and valued her kindness
+!d
+= People came from far away, and one even repaid a debt from 1987.
+
+? What does the author mean by "a web of trust that held the whole neighborhood together"?
+a) The grandmother's credit created relationships of trust among neighbors.
+b) The neighborhood had a fishing net business.
+c) The notebook was written in code.
+d) The neighbors did not trust each other.
+!a
+= The debts were also bonds of trust linking the community.
+
+? What is the meaning of the last sentence, that the grandmother "was never really in the business of selling things"?
+a) Her store did not make any money.
+b) Her real work was caring for and connecting her community.
+c) She preferred to give things away for free.
+d) She sold services instead of goods.
+!b
+= The store's true value was the trust and help it gave.
+
+? What is the overall tone of the passage?
+a) Bitter and resentful
+b) Humorous and mocking
+c) Objective and scientific
+d) Affectionate and reflective
+!d
+= The author looks back on the grandmother with love and thought.
+@endgroup
+
+@passage P-M2-r7 Passage 7: from A Christmas Carol, by Charles Dickens (1843)
+[1] Marley was dead: to begin with. There is no doubt whatever about that. The register of his burial was signed by the clergyman, the clerk, the undertaker, and the chief mourner. Scrooge signed it: and Scrooge's name was good upon 'Change, for anything he chose to put his hand to. Old Marley was as dead as a door-nail.
+[2] Mind! I don't mean to say that I know, of my own knowledge, what there is particularly dead about a door-nail. I might have been inclined, myself, to regard a coffin-nail as the deadest piece of ironmongery in the trade. But the wisdom of our ancestors is in the simile; and my unhallowed hands shall not disturb it, or the Country's done for. You will therefore permit me to repeat, emphatically, that Marley was as dead as a door-nail.
+[3] Scrooge knew he was dead? Of course he did. How could it be otherwise? Scrooge and he were partners for I don't know how many years. Scrooge was his sole executor, his sole administrator, his sole assign, his sole residuary legatee, his sole friend, and sole mourner. And even Scrooge was not so dreadfully cut up by the sad event, but that he was an excellent man of business on the very day of the funeral, and solemnised it with an undoubted bargain.
+[4] Oh! But he was a tight-fisted hand at the grindstone, Scrooge! a squeezing, wrenching, grasping, scraping, clutching, covetous, old sinner! Hard and sharp as flint, from which no steel had ever struck out generous fire; secret, and self-contained, and solitary as an oyster.
+@endpassage
+
+? Why does the narrator insist so strongly that Marley was dead?
+a) Because the narrator was Marley's friend
+b) Because no one attended the funeral
+c) Because Marley's death is important to the story that follows
+d) Because Scrooge did not believe it
+!c
+= The narrator stresses it ("to begin with") because the story depends on it.
+
+? Who signed the register of Marley's burial, according to paragraph 1?
+a) Only Scrooge
+b) The clergyman, the clerk, the undertaker and the chief mourner
+c) Marley's children
+d) The narrator
+!b
+= Paragraph 1 lists all four, and adds that Scrooge signed it.
+
+? The statement that "Scrooge's name was good upon 'Change" means that Scrooge ______.
+a) was well known as a kind man
+b) had recently changed his name
+c) was trusted in business, so his signature was reliable
+d) worked at a bank
+!c
+= 'Change is the Exchange, where merchants traded; his signature was trusted there.
+
+? What is the narrator doing in paragraph 2?
+a) Explaining the history of nails
+b) Criticizing Scrooge
+c) Describing Marley's coffin
+d) Joking about the expression "dead as a door-nail" in a playful tone
+!d
+= He playfully questions the simile, then keeps it anyway.
+
+? The word "solitary" in paragraph 4 most nearly means ______.
+a) alone, keeping to himself
+b) generous
+c) wealthy
+d) noisy
+!a
+= Scrooge is "solitary as an oyster": closed off and alone.
+
+? What does paragraph 3 reveal about Scrooge's reaction to Marley's death?
+a) He was so heartbroken that he closed his business.
+b) He was not very upset and even made a bargain on the day of the funeral.
+c) He refused to attend the funeral.
+d) He gave away Marley's money.
+!b
+= He "solemnised it with an undoubted bargain."
+
+? The long repetition of "sole" in paragraph 3 emphasizes that ______.
+a) Scrooge and Marley had many friends
+b) Marley owed Scrooge money
+c) Scrooge was Marley's only connection in the world
+d) Scrooge was a lawyer
+!c
+= Scrooge was his only executor, heir, friend and mourner: Marley had no one else.
+
+? The list of words "squeezing, wrenching, grasping, scraping, clutching, covetous" in paragraph 4 shows that Scrooge is ______.
+a) greedy and miserly
+b) physically strong
+c) hardworking and honest
+d) sick and weak
+!a
+= Every word describes grabbing and holding on to money.
+
+? What does the comparison "Hard and sharp as flint, from which no steel had ever struck out generous fire" mean?
+a) Scrooge was a skilled blacksmith.
+b) Scrooge liked to start fires.
+c) Scrooge was very intelligent.
+d) Nothing could make Scrooge feel warmth or generosity.
+!d
+= Steel strikes sparks from flint, but no one had ever struck any "generous fire" from Scrooge.
+
+? What is the narrator's attitude toward Scrooge in paragraph 4?
+a) Admiring
+b) Disapproving, but in a lively, humorous way
+c) Sympathetic and pitying
+d) Neutral
+!b
+= The exclamations and colorful insults ("old sinner!") are critical but playful.
+@endgroup
+
+@passage P-M2-r8 Passage 8: I Wandered Lonely as a Cloud, by William Wordsworth (1807)
+| [1] I wandered lonely as a cloud
+| [2] That floats on high o'er vales and hills,
+| [3] When all at once I saw a crowd,
+| [4] A host, of golden daffodils;
+| [5] Beside the lake, beneath the trees,
+| [6] Fluttering and dancing in the breeze.
+| [7] Continuous as the stars that shine
+| [8] And twinkle on the milky way,
+| [9] They stretched in never-ending line
+| [10] Along the margin of a bay:
+| [11] Ten thousand saw I at a glance,
+| [12] Tossing their heads in sprightly dance.
+| [13] The waves beside them danced; but they
+| [14] Out-did the sparkling waves in glee:
+| [15] A poet could not but be gay,
+| [16] In such a jocund company:
+| [17] I gazed—and gazed—but little thought
+| [18] What wealth the show to me had brought:
+| [19] For oft, when on my couch I lie
+| [20] In vacant or in pensive mood,
+| [21] They flash upon that inward eye
+| [22] Which is the bliss of solitude;
+| [23] And then my heart with pleasure fills,
+| [24] And dances with the daffodils.
+@endpassage
+
+? In line 1, the speaker compares himself to a cloud. What does this suggest about his mood at the start?
+a) Angry
+b) Excited
+c) Afraid
+d) Lonely and drifting
+!d
+= A single cloud floating high above suggests loneliness and aimlessness.
+
+? What figure of speech is used in lines 3 to 4, where the daffodils are a "crowd" and a "host"?
+a) Personification
+b) Hyperbole
+c) Onomatopoeia
+d) Alliteration
+!a
+= Words for groups of people give the flowers human qualities.
+
+? Lines 7 to 8 compare the daffodils to ______.
+a) waves in the sea
+b) clouds in the sky
+c) stars in the Milky Way
+d) dancers on a stage
+!c
+= "Continuous as the stars that shine / And twinkle on the milky way."
+
+? "Ten thousand saw I at a glance" (line 11) is an example of ______.
+a) understatement
+b) hyperbole
+c) a question
+d) a metaphor for loneliness
+!b
+= The speaker exaggerates to show how many flowers there were.
+
+? In lines 13 to 14, the daffodils "out-did the sparkling waves in glee." This means that the flowers ______.
+a) seemed even more joyful than the waves
+b) were destroyed by the waves
+c) were wetter than the waves
+d) were hidden by the waves
+!a
+= Both "danced," but the daffodils showed more glee.
+
+? The word "jocund" in line 16 most nearly means ______.
+a) gloomy
+b) silent
+c) strange
+d) cheerful
+!d
+= Jocund means merry; it echoes "glee" and "gay."
+
+? In lines 17 to 18, the speaker says he "little thought / What wealth the show to me had brought." What "wealth" does he mean?
+a) Money from selling flowers
+b) A famous poem
+c) A lasting memory that brings him joy later
+d) A new house by the lake
+!c
+= The next stanza explains: the memory returns and fills his heart with pleasure.
+
+? What is the "inward eye" in line 21?
+a) A medical condition
+b) The speaker's memory or imagination
+c) A window in his house
+d) His reading glasses
+!b
+= He sees the daffodils again in his mind.
+
+? How does the speaker's mood change from the beginning to the end of the poem?
+a) From joyful to sad
+b) From angry to calm
+c) From lonely to happy
+d) From hopeful to hopeless
+!c
+= He begins "lonely" and ends with his heart filled with pleasure.
+
+? Which best states the theme of the poem?
+a) Nature is dangerous and should be avoided.
+b) Poets should live in cities.
+c) Loneliness can never be cured.
+d) The memory of natural beauty can bring joy long after the moment has passed.
+!d
+= The final stanza shows the memory bringing joy in solitude.
+@endgroup
+
+# ===================== Section 7: Abstract reasoning =====================
+@section abstract | Abstract reasoning | 600
+@gen A 15 3203
+
+# ===================== Section 8: Numerical ability =====================
+@section numerical | Numerical ability | 900
+? What is the mode of this set of numbers?
+{4, 6, 6, 8, 9, 9, 9, 10}
+a) 6
+b) 8
+c) 9
+d) 10
+!c
+= 9 appears three times.
+
+? Your average on four quizzes is 80. What score do you need on the fifth quiz to raise your average to 82?
+a) 90
+b) 84
+c) 88
+d) 92
+!a
+= You need 5 × 82 = 410 in total and have 4 × 80 = 320, so 90.
+
+? A test has 2 items, each with 4 choices. If you guess on both, what is the probability of getting both right?
+a) 1/8
+b) 1/16
+c) 1/4
+d) 2/4
+!b
+= ¼ × ¼ = 1/16.
+
+? A jeepney travels at 45 km per hour for 40 minutes. How far does it go?
+a) 18 km
+b) 45 km
+c) 25 km
+d) 30 km
+!d
+= 40 minutes is 2/3 of an hour: 45 × 2/3 = 30 km.
+
+? Ana is 4 years older than Ben. In 5 years, the sum of their ages will be 40. How old is Ben now?
+a) 17
+b) 11
+c) 13
+d) 15
+!c
+= (B + 9) + (B + 5) = 40, so 2B = 26 and B = 13.
+
+? Pipe A can fill a tank in 4 hours and pipe B in 12 hours. How long will it take both pipes together?
+a) 8 hours
+b) 3 hours
+c) 6 hours
+d) 2 hours
+!b
+= 1/4 + 1/12 = 4/12 = 1/3 of the tank per hour, so 3 hours.
+
+? A school has 2,400 students. 35% of them are in Grade 12, and 20% of the Grade 12 students are on the honor roll. How many Grade 12 students are on the honor roll?
+a) 480
+b) 840
+c) 120
+d) 168
+!d
+= 2,400 × 0.35 = 840; 20% of 840 = 168.
+
+? How much water must be added to 10 liters of 30% juice concentrate to make a 20% mixture?
+a) 5 liters
+b) 2 liters
+c) 10 liters
+d) 15 liters
+!a
+= The juice stays 3 liters: 3 = 0.20(10 + w), so w = 5.
+
+? 50,000 pesos is deposited at 6% simple interest per year. How much is in the account after 3 years?
+a) 53,000 pesos
+b) 56,000 pesos
+c) 59,550 pesos
+d) 59,000 pesos
+!d
+= Simple interest: 50,000 × 0.06 × 3 = 9,000, so 59,000. (59,550 would be compound interest.)
+
+? In a class of 30, 18 students like math, 15 like science and 7 like both. How many like neither?
+a) 3
+b) 4
+c) 7
+d) 0
+!b
+= 18 + 15 − 7 = 26 like at least one, so 4 like neither.
+
+? What is the median of {12, 7, 3, 15, 9}?
+a) 9
+b) 7
+c) 12
+d) 9.2
+!a
+= Sorted: 3, 7, 9, 12, 15. The middle value is 9.
+
+? A shirt costs 800 pesos. It is sold at a 25% discount, and then 12% VAT is added to the discounted price. What is the final price?
+a) 696 pesos
+b) 704 pesos
+c) 672 pesos
+d) 600 pesos
+!c
+= 800 × 0.75 = 600; 600 × 1.12 = 672.
+
+? One card is drawn from a standard deck. What is the probability that it is a heart?
+a) 1/13
+b) 1/2
+c) 1/4
+d) 4/13
+!c
+= 13 of the 52 cards are hearts.
+
+? A plane flies 3,000 km in 4 hours. What is its average speed?
+a) 700 km/h
+b) 750 km/h
+c) 800 km/h
+d) 1,200 km/h
+!b
+= 3,000 ÷ 4 = 750.
+
+? Rina can paint a fence in 6 hours; Sam can paint it in 3 hours. Rina works alone for 2 hours, then Sam joins her. How long does the whole job take?
+a) 3 hours 20 minutes
+b) 4 hours
+c) 3 hours
+d) 2 hours 40 minutes
+!a
+= Rina paints 1/3 in 2 hours. Together they paint 1/6 + 1/3 = 1/2 per hour, so the last 2/3 takes 4/3 hours (1 h 20 min). Total: 3 h 20 min.
+
+? In a town of 8,000 people, 15% are vaccinated. How many more people must be vaccinated to reach 40%?
+a) 3,200
+b) 1,200
+c) 2,800
+d) 2,000
+!d
+= 25% more of 8,000 = 2,000.
+
+? How many liters of a 50% acid solution must be added to 6 liters of a 20% acid solution to make a 30% solution?
+a) 2 liters
+b) 3 liters
+c) 4 liters
+d) 6 liters
+!b
+= 0.5v + 0.2(6) = 0.3(6 + v), so 0.2v = 0.6 and v = 3.
+
+? Leo invests 30,000 pesos at 4% a year. How much more must he invest at 8% a year to earn 3,000 pesos a year in total?
+a) 22,500 pesos
+b) 37,500 pesos
+c) 15,000 pesos
+d) 18,000 pesos
+!a
+= The first investment earns 1,200. He needs 1,800 more: 1,800 ÷ 0.08 = 22,500.
+
+? A bag costs a store 2,000 pesos. The store marks it up 30%, then sells it at 10% off the marked price. What is the selling price?
+a) 2,400 pesos
+b) 2,600 pesos
+c) 2,200 pesos
+d) 2,340 pesos
+!d
+= 2,000 × 1.3 = 2,600; 2,600 × 0.9 = 2,340.
+
+? Mia has 22 coins, all 5-peso and 10-peso coins, worth 155 pesos in total. How many 10-peso coins does she have?
+a) 13
+b) 11
+c) 9
+d) 7
+!c
+= 5(22 − t) + 10t = 155, so 110 + 5t = 155 and t = 9.
+
+? A boat goes 18 km/h downstream and 12 km/h upstream. What is its speed in still water?
+a) 3 km/h
+b) 15 km/h
+c) 30 km/h
+d) 6 km/h
+!b
+= Still-water speed is the average: (18 + 12) ÷ 2 = 15.
+
+? How many 3-digit codes can be made from the digits 0 to 9 if no digit is repeated?
+a) 720
+b) 1,000
+c) 504
+d) 30
+!a
+= 10 × 9 × 8 = 720.
+
+? Six workers can build a wall in 10 days. How long would 4 workers take, working at the same rate?
+a) 12 days
+b) 6.7 days
+c) 15 days
+d) 20 days
+!c
+= The job takes 60 worker-days; 60 ÷ 4 = 15.
+
+? Eight people meet, and each shakes hands with every other person once. How many handshakes are there?
+a) 56
+b) 64
+c) 16
+d) 28
+!d
+= 8 × 7 ÷ 2 = 28.
+
+? Three coins are tossed. What is the probability that all three land heads?
+a) 1/3
+b) 1/6
+c) 1/4
+d) 1/8
+!d
+= ½ × ½ × ½ = 1/8.

@@ -1,666 +1,2310 @@
 @test M3
-title: Mock exam 3 (dress rehearsal)
-intro: Dress rehearsal for January 16. Start at 8:00 AM, use pencil on the printed answer sheet, eat the same breakfast you plan to eat on test day, and take the break between sections only where the real test would allow it.
-essay: Ateneo's motto is "Lux in Domino," or "Light in the Lord." Write about a time you brought light, hope or help to someone else, or someone brought it to you. (25 minutes)
+title: Mock exam 3 (ACET pattern, harder · dress rehearsal)
+intro: Dress rehearsal for January 16, built on the ACET Practice Test 1 pattern but a little harder: more advanced vocabulary, longer passages and multi-step math. Start at 8:00 AM, use pencil on the printed answer sheet, and eat the breakfast you plan to eat on test day. Each section locks when its time runs out. The essay comes last.
+order: fixed
+essay: "The mass of men lead lives of quiet desperation." (Henry David Thoreau, Walden, 1854) Thoreau believed most people settle for lives they do not truly want. Is he right? What keeps people from living the lives they want, and what can a young person do about it? (25 minutes)
 
-@section english | English proficiency | 720
-?e Each of the boxes {A|contain} {B|old} photographs {C|that} my grandmother {D|took}.
+# ===================== Section 1: Language proficiency =====================
+@section english | Language proficiency | 3600
+
+# I. Error identification (D = No error)
+?e The number of students who {A|apply} to the university {B|have grown} steadily over the {C|past} decade.
+!B
+= The subject is "the number" (singular): "has grown."
+
+?e {A|Whom} do you think {B|will win} the {C|upcoming} election?
 !A
-= "Each" is singular: "contains."
+= The pronoun is the subject of "will win" (he will win), so it should be "who." "Do you think" is an aside.
 
-?e The scientist {A|who} we interviewed {B|explained} the results {C|clearly} and {D|patiently}.
-!A
-= The pronoun is the object of "interviewed" (we interviewed him), so formal English uses "whom."
+?e Had the senator {A|known} about the audit, she {B|would have} {C|withdrawn} her proposal.
+!D
+= "Had the senator known" is a correct inverted past condition. No error.
 
-?e My friends and I {A|was} {B|planning} a trip to Siargao {C|before} the {D|typhoon} hit.
-!A
-= "My friends and I" is plural: "were planning."
-
-?e Lucia is the {A|most} talented of the {B|two} sisters, {C|but} she is also the {D|shyer}.
-!A
-= Comparing two people uses the comparative: "the more talented." "The shyer" is already correct.
-
-?e The guide asked the tourists {A|to stay} together, {B|to listen} carefully, and {C|that they} {D|should not} wander off.
+?e The committee {A|is} expected to announce {B|its} decision, {C|irregardless} of the protests.
 !C
-= The list should keep the pattern "to stay, to listen, and not to wander." "That they should not" breaks it.
+= "Irregardless" is nonstandard; use "regardless."
 
-?e During the rainy season, the streets of Manila {A|often} {B|flood}, {C|which} makes commuting {D|difficult}.
-!E
-= Every part is correct. No error.
+?e Not only {A|did} the typhoon destroy the crops, {B|but also it} {C|flooded} several towns.
+!B
+= The correct pattern is "but it also flooded."
 
-? She sings <u>beautiful</u>.
-a) beautiful
-b) beautifully
-c) more beautiful
-d) beauty
+?e Lying on the beach for hours, {A|Mayumi's skin} {B|was} badly {C|sunburned}.
+!A
+= Her skin was not lying on the beach. The phrase must be followed by "Mayumi": "Mayumi got badly sunburned."
+
+?e The jury {A|has} reached {B|their} verdict after {C|deliberating} for two days.
+!B
+= "Has" treats the jury as one body, so the pronoun must be "its."
+
+?e Of the two proposals, the second is clearly the {A|more} {B|practical}, {C|given} the limited budget.
+!D
+= With two items, "the more practical" is correct. No error.
+
+?e The ancient manuscript, {A|together with} several letters, {B|was discovered} {C|laying} in a wooden trunk.
+!C
+= "Laying" needs an object; the manuscript was "lying" in the trunk.
+
+?e She {A|would of} attended the seminar {B|if} she {C|had received} the invitation in time.
+!A
+= "Would of" is a mishearing of "would have."
+
+# II. Sentence completion
+? The professor's lecture was so ____ that even the most attentive students struggled to follow it.
+a) lucid
+b) abstruse
+c) succinct
+d) engaging
 !b
-= "Sings" is an action verb, so it takes the adverb "beautifully."
+= Students struggled, so the lecture was abstruse (hard to understand). The other choices are positive.
 
-? The reason for the delay <u>was because of</u> heavy traffic.
-a) was because of
-b) was
-c) is because
-d) being
-!b
-= "Reason" already means "because," so "the reason ... was heavy traffic" is correct and concise.
-
-? <u>Me and Kenta</u> joined the debate team.
-a) Me and Kenta
-b) Kenta and I
-c) Kenta and me
-d) I and Kenta's
-!b
-= The subject needs "I," and by convention the other person comes first.
-
-? Hardly <u>had we arrived</u> when it began to rain.
-a) had we arrived
-b) we had arrived
-c) did we arrived
-d) we arrived
-!a
-= The original is correct: after "Hardly" at the start, the helping verb comes before the subject ("had we arrived").
-
-? PEN : POET :: ____
-a) brush : painter
-b) paint : canvas
-c) song : singer
-d) book : reader
-!a
-= A poet uses a pen as a tool; a painter uses a brush.
-
-? INSOMNIA : SLEEP :: AMNESIA : ____
-a) memory
-b) dream
-c) illness
-d) forget
-!a
-= Insomnia is the inability to sleep; amnesia is the loss of memory.
-
-? CHAPTER : NOVEL :: ____
-a) act : play
-b) actor : stage
-c) letter : envelope
-d) song : singer
-!a
-= A chapter is a section of a novel; an act is a section of a play.
-
-? RUST : IRON :: ____
-a) rot : wood
-b) paint : wall
-c) water : glass
-d) heat : fire
-!a
-= Rust is the decay of iron; rot is the decay of wood.
-
-? LAVISH : MEAGER :: ____
-a) generous : stingy
-b) wealthy : rich
-c) small : tiny
-d) hungry : thirsty
-!a
-= Lavish and meager are opposites, like generous and stingy.
-
-? Choose the word closest in meaning to INEVITABLE.
-a) unavoidable
-b) invisible
-c) uncertain
-d) unbearable
-!a
-= Inevitable means certain to happen.
-
-? Choose the word OPPOSITE in meaning to HUMBLE.
-a) modest
-b) arrogant
-c) poor
-d) quiet
-!b
-= Humble means modest; arrogant means proud and superior.
-
-? Choose the word closest in meaning to ALLEVIATE.
-a) relieve
-b) raise
-c) allow
-d) accuse
-!a
-= To alleviate pain or a problem is to make it less severe.
-
-? The plan sounded ____ on paper, but it failed completely in practice.
-a) promising
-b) disastrous
-c) unclear
-d) expensive
-!a
-= "But it failed" signals contrast, so on paper it sounded good.
-
-? Volunteers worked ____ through the night to fill sandbags before the flood arrived.
-a) tirelessly
-b) lazily
-c) reluctantly
-d) briefly
-!a
-= Working through the night to beat a flood suggests tireless effort.
-
-? The two reports were ____: one said sales rose, the other said they fell.
-a) contradictory
-b) identical
-c) brief
-d) accurate
-!a
-= Reports that say opposite things are contradictory.
-
-? Many students find calculus difficult at first. ____, regular practice makes it manageable.
-a) However
-b) Therefore
-c) For example
-d) Similarly
-!a
-= The second sentence contrasts with the first.
-
-? Arrange the sentences in logical order. (P) After both letters arrived, she submitted her application online. (Q) Hana began by researching Ateneo's programs. (R) With her essay finished, she asked two teachers for recommendation letters. (S) Once she had chosen a program, she wrote her personal essay.
-a) Q S R P
-b) Q R S P
-c) S Q R P
-d) Q S P R
-!a
-= Each sentence points back to the one before it: program chosen (Q, S), essay finished (S, R), letters arrived (R, P).
-
-? Which sentence best supports the claim "Learning a second language has practical benefits"?
-a) Bilingual employees are often in demand at international companies.
-b) Japanese uses three writing systems.
-c) Some languages are older than others.
-d) Many people enjoy listening to music.
-!a
-= Only the sentence about bilingual employees gives a practical benefit. The others are true but do not support the claim.
-
-@section reading | Reading comprehension | 600
-@passage P-M3a Families Across Borders
-Millions of Filipinos live and work abroad, as nurses in the United Kingdom, engineers in the Middle East, caregivers in Japan and seafarers on ships around the world. The money they send home, known as remittances, is one of the largest sources of foreign income for the Philippine economy. Remittances pay for school tuition, medical bills and new houses, and they help keep the peso stable.
-
-The benefits are real, but so are the costs. Many overseas workers are parents who leave young children in the care of grandparents or relatives. A child may grow up talking to a mother mainly through a phone screen. Workers themselves may face long hours, loneliness and, in the worst cases, abuse by employers. Filipino writers and filmmakers have returned again and again to these stories of sacrifice and separation.
-
-The government has responded by building a system to protect its workers. In 2021, it created a Department of Migrant Workers to oversee recruitment, handle complaints and help workers in trouble abroad. Some economists argue that the long-term goal should be different: to create enough good jobs at home that working abroad becomes a choice rather than a necessity.
-@endpassage
-
-? Which statement best summarizes the passage?
-a) Remittances have only benefits for the Philippines.
-b) Overseas work brings important economic benefits but also serious personal costs, and the government is responding.
-c) Filipino filmmakers prefer stories about seafarers.
-d) Most overseas Filipinos work in Japan.
-!b
-= B covers the benefits (paragraph 1), costs (paragraph 2) and responses (paragraph 3).
-
-? According to the passage, remittances help to
-a) pay for school, medical bills and houses
-b) lower the number of overseas workers
-c) build ships
-d) replace jobs at home
-!a
-= Paragraph 1 lists tuition, medical bills and houses.
-
-? The detail about a child talking to a mother "mainly through a phone screen" illustrates
-a) the popularity of smartphones
-b) the emotional cost of family separation
-c) the high cost of phone calls
-d) the job of a caregiver
-!b
-= It appears in the paragraph about costs to families.
-
-? The phrase "a choice rather than a necessity" suggests that, according to some economists,
-a) Filipinos should be banned from working abroad
-b) many Filipinos now work abroad because they lack good options at home
-c) working abroad is always a bad choice
-d) remittances should be taxed
-!b
-= Saying the goal is for overseas work to become a choice implies it is now often a necessity.
-
-? The author's tone is best described as
-a) balanced and informative
-b) angry and accusing
-c) humorous
-d) indifferent
-!a
-= The passage presents benefits, costs and responses without strong emotional language.
-@endgroup
-
-@passage P-M3b The Golden Seam
-In Japan, when a treasured tea bowl breaks, it is sometimes repaired in a way that seems strange at first. The pieces are joined with lacquer mixed with powdered gold, so that the cracks become shining golden lines. The craft is called kintsugi, "golden joinery." The repaired bowl does not hide its damage. It displays it.
-
-Behind the craft lies a way of seeing. A bowl's history, including the moment it broke, is treated as part of its beauty rather than something to be erased. The idea connects with wabi-sabi, an attitude that finds beauty in things that are imperfect, impermanent and incomplete: a weathered wooden gate, a moss-covered stone, a cup shaped slightly unevenly by hand.
-
-Many people today have taken kintsugi as a metaphor for human lives. We all carry cracks: failures, losses, moments when we fell apart. Kintsugi suggests that these need not be hidden in shame. Repaired with care, they can become the most interesting part of who we are. Of course, the metaphor has limits. A bowl does not choose to break, and not every pain becomes golden. But the image of a mended bowl, stronger and more beautiful for its scars, has comforted many.
-@endpassage
-
-? What is kintsugi, according to the passage?
-a) A type of tea
-b) A method of repairing pottery with gold-mixed lacquer that shows the cracks
-c) A Japanese garden style
-d) A way of making new bowls without flaws
-!b
-= Paragraph 1 describes joining pieces with lacquer and powdered gold so the cracks shine.
-
-? The word "displays" in the first paragraph contrasts with
-a) "hide"
-b) "joined"
-c) "treasured"
-d) "strange"
-!a
-= "The repaired bowl does not hide its damage. It displays it."
-
-? Which of the following would best fit the idea of wabi-sabi as described in the passage?
-a) A brand-new, perfectly polished car
-b) A hand-thrown cup with an uneven rim
-c) A plastic flower that never fades
-d) A mass-produced phone case
-!b
-= Wabi-sabi finds beauty in the imperfect, like a cup "shaped slightly unevenly by hand."
-
-? Why does the author say "the metaphor has limits"?
-a) To admit that comparing people to bowls does not fit every case
-b) To argue that kintsugi is a bad craft
-c) To explain how to make lacquer
-d) To show that bowls are stronger than people
-!a
-= The author notes that a bowl does not choose to break and that not every pain becomes golden.
-
-? The main purpose of the passage is to
-a) teach readers how to repair pottery step by step
-b) describe a Japanese craft and the outlook on life it has come to represent
-c) compare Japanese and Filipino pottery
-d) sell tea bowls
-!b
-= It describes kintsugi, its link to wabi-sabi and its use as a metaphor.
-@endgroup
-
-@section math | Mathematics | 1200
-? 1 1/3 + 2 3/4 =
-a) 3 4/7
-b) 4 1/12
-c) 3 11/12
-d) 4 1/7
-!b
-= 4/3 + 11/4 = 16/12 + 33/12 = 49/12 = 4 1/12.
-
-? 0.25 x 0.4 =
-a) 0.01
-b) 0.1
-c) 1
-d) 0.65
-!b
-= 1/4 of 0.4 is 0.1.
-
-? 18 is 30% of what number?
-a) 5.4
-b) 54
-c) 60
-d) 600
+? Scarcely had the meeting begun ____ the power went out.
+a) than
+b) then
+c) when
+d) that
 !c
-= 0.3n = 18, so n = 60.
+= "Scarcely ... when" is the correct pairing.
 
-? If 7 - 2(x - 3) = 3, what is x?
-a) 2
-b) 5
-c) 8
-d) -1
+? The new policy, ____ critics call unfair, takes effect next month.
+a) who
+b) whom
+c) what
+d) which
+!d
+= The pronoun refers to a thing (the policy) and is the object of "call": "which."
+
+? It is essential that every applicant ____ the form before Friday.
+a) submits
+b) submitted
+c) submit
+d) will submit
+!c
+= After "it is essential that," use the base form (subjunctive): "submit."
+
+? The two leaders argued ____ for an hour, each refusing to yield.
+a) amicably
+b) briefly
+c) quietly
+d) acrimoniously
+!d
+= "Each refusing to yield" signals a bitter argument: acrimoniously.
+
+? Mayumi, ____ to the crowds of Tokyo, found Manila's traffic surprisingly familiar.
+a) accustomed
+b) accustoming
+c) to accustom
+d) having accustom
+!a
+= "Accustomed to" (used to) describes Mayumi.
+
+? Each of the paintings ____ been insured for more than a million pesos.
+a) have
+b) has
+c) are
+d) were
 !b
-= 7 - 2x + 6 = 3, so 13 - 2x = 3 and x = 5.
+= "Each" is singular: "has been."
 
-? What is the negative solution of x^2 + 2x - 15 = 0?
-a) -3
-b) -5
-c) -15
-d) -2
+? The speaker's argument was ____; it contradicted itself in several places.
+a) cogent
+b) persuasive
+c) incoherent
+d) eloquent
+!c
+= An argument that contradicts itself is incoherent.
+
+? Hardly anyone ____ the answer to the final question.
+a) knew
+b) know
+c) knowing
+d) have known
+!a
+= "Anyone" is singular and the past fits: "knew."
+
+? The treaty was signed by the leaders ____ the two warring nations.
+a) between
+b) of
+c) from among
+d) beside
 !b
-= (x + 5)(x - 3) = 0, so x = -5 or x = 3.
+= They are the leaders "of" the nations.
 
-? If 2^x = 32, what is x?
+# III. Vocabulary: synonyms
+? The minister's <i>obsequious</i> manner toward the president embarrassed his colleagues.
+a) Fawning
+b) Arrogant
+c) Awkward
+d) Cheerful
+!a
+= Obsequious means too eager to please or obey.
+
+? The guard gave the bags only a <i>perfunctory</i> inspection.
+a) Thorough
+b) Careless and routine
+c) Surprise
+d) Official
+!b
+= Perfunctory means done quickly, as a duty, without care.
+
+? The <i>intransigent</i> negotiators refused every offer.
+a) Tired
+b) Clever
+c) Unwilling to compromise
+d) Dishonest
+!c
+= Intransigent means refusing to change one's position.
+
+? The lecture was delivered by an <i>erudite</i> historian.
+a) Young
+b) Foreign
+c) Controversial
+d) Learned
+!d
+= Erudite means having deep knowledge from study.
+
+? Japan's convenience stores are <i>ubiquitous</i>; there seems to be one on every corner.
+a) Found everywhere
+b) Expensive
+c) Modern
+d) Small
+!a
+= Ubiquitous means present everywhere; the context ("on every corner") confirms it.
+
+? Asked about the rumors, the actor gave a <i>laconic</i> reply: "No comment."
+a) Rude
+b) Using very few words
+c) Humorous
+d) Delayed
+!b
+= Laconic means using few words.
+
+? The <i>ostentatious</i> mansion had gold-plated gates and a marble fountain.
+a) Ancient
+b) Haunted
+c) Showy
+d) Empty
+!c
+= Ostentatious means designed to impress; showy.
+
+? After months of study, the engineers declared the bridge project <i>feasible</i>.
+a) Costly
+b) Secret
+c) Unpopular
+d) Possible to do
+!d
+= Feasible means possible and practical.
+
+? The pilot's <i>equanimity</i> during the emergency calmed the passengers.
+a) Composure
+b) Panic
+c) Leadership
+d) Silence
+!a
+= Equanimity is calmness under pressure.
+
+? A <i>cacophony</i> of horns filled the street during rush hour.
+a) Melody
+b) Harsh mixture of sounds
+c) Silence
+d) Echo
+!b
+= Caco- (bad) + phony (sound): harsh, jarring noise.
+
+# III. Vocabulary: antonyms
+? Give the OPPOSITE: Her <i>gregarious</i> sister made friends wherever she went.
+a) Sociable
+b) Talkative
+c) Reclusive
+d) Cheerful
+!c
+= Gregarious means fond of company; the opposite is reclusive.
+
+? Give the OPPOSITE: The new law was meant to <i>ameliorate</i> conditions in the prisons.
+a) Improve
+b) Worsen
+c) Measure
+d) Delay
+!b
+= To ameliorate is to make better; the opposite is to worsen.
+
+? Give the OPPOSITE: Fame on social media is often <i>ephemeral</i>.
+a) Brief
+b) Beautiful
+c) Fragile
+d) Everlasting
+!d
+= Ephemeral means short-lived; the opposite is everlasting.
+
+? Give the OPPOSITE: The heat left everyone feeling <i>lethargic</i>.
+a) Energetic
+b) Sleepy
+c) Sluggish
+d) Weak
+!a
+= Lethargic means sluggish; the opposite is energetic.
+
+? Give the OPPOSITE: The <i>parsimonious</i> landlord refused to repair the roof.
+a) Stingy
+b) Careful
+c) Extravagant
+d) Poor
+!c
+= Parsimonious means extremely unwilling to spend; the opposite is extravagant.
+
+? Give the OPPOSITE: The villagers <i>venerate</i> the old banyan tree.
+a) Honor
+b) Despise
+c) Worship
+d) Remember
+!b
+= To venerate is to deeply respect; the opposite is to despise.
+
+? Give the OPPOSITE: The committee's reasons for the decision remained <i>opaque</i>.
+a) Dark
+b) Solid
+c) Cloudy
+d) Transparent
+!d
+= Opaque means not clear; the opposite is transparent.
+
+? Give the OPPOSITE: The delay will only <i>exacerbate</i> the shortage.
+a) Alleviate
+b) Intensify
+c) Cause
+d) Ignore
+!a
+= To exacerbate is to make worse; to alleviate is to make easier to bear.
+
+? Give the OPPOSITE: The <i>belligerent</i> customer shouted at the cashier.
+a) Hostile
+b) Loud
+c) Peaceable
+d) Armed
+!c
+= Belligerent means aggressive; the opposite is peaceable.
+
+? Give the OPPOSITE: The interview was admired for its <i>candor</i>.
+a) Honesty
+b) Deceit
+c) Courage
+d) Humor
+!b
+= Candor is frankness; the opposite is deceit.
+
+# IV. Improving sentences (A = no change)
+? <u>Having been delayed by the storm, the passengers' patience began to wear thin.</u>
+a) Having been delayed by the storm, the passengers' patience began to wear thin.
+b) Having been delayed by the storm, the passengers began to lose patience.
+c) The passengers' patience, having been delayed by the storm, began to wear thin.
+d) Delayed by the storm, patience among the passengers began to wear thin.
+!b
+= The passengers, not their patience, were delayed, so "the passengers" must follow the opening phrase.
+
+? The report criticized the agency <u>for being slow, careless, and it lacked transparency</u>.
+a) for being slow, careless, and it lacked transparency
+b) for slowness, being careless, and its lack of transparency
+c) because it was slow, careless, and lacking transparency
+d) for being slow, careless, and lacking transparency
+!d
+= "Being slow, careless, and lacking transparency" keeps the list parallel.
+
+? <u>Seldom have so many students applied</u> for so few slots.
+a) Seldom have so many students applied
+b) Seldom so many students have applied
+c) Seldom so many students applied
+d) So many students seldom have applied
+!a
+= After a negative word like "seldom," the helping verb comes before the subject. No change.
+
+? <u>Unlike Tokyo, Manila's trains</u> are often crowded at all hours.
+a) Unlike Tokyo, Manila's trains
+b) Unlike Tokyo, trains in Manila
+c) Unlike Tokyo's trains, Manila's trains
+d) Unlike the trains of Tokyo, Manila
+!c
+= Compare trains with trains, not a city with trains.
+
+? The senator, <u>along with her aides, was</u> questioned by reporters.
+a) along with her aides, was
+b) along with her aides, were
+c) and her aides was
+d) along with her aides, have been
+!a
+= The subject is "the senator"; "along with her aides" is an aside. No change.
+
+? <u>If he would have studied harder, he would have passed</u> the exam.
+a) If he would have studied harder, he would have passed
+b) If he studied harder, he would have passed
+c) Had he studied harder, he would have passed
+d) If he would study harder, he would pass
+!c
+= A past condition takes the past perfect: "Had he studied" (= If he had studied).
+
+? <u>The novel was written by Rizal, and it exposed</u> the abuses of the colonial government.
+a) The novel was written by Rizal, and it exposed
+b) Rizal's novel, which exposed
+c) The novel, written by Rizal, exposed
+d) The novel written by Rizal and exposing
+!c
+= C is the most concise complete sentence. B and D leave the sentence without a main verb.
+
+? <u>Each of the candidates have presented their platforms</u> to the voters.
+a) Each of the candidates have presented their platforms
+b) Each of the candidates has presented his or her platform
+c) Each of the candidates have presented his platform
+d) All of the candidates has presented their platforms
+!b
+= "Each" is singular: "has presented his or her platform."
+
+? The museum displays artifacts <u>that are dating back</u> to the pre-colonial era.
+a) that are dating back
+b) which dating back
+c) dated back
+d) that date back
+!d
+= "Date back" describes a permanent state, so the simple present is used.
+
+? <u>Although she was exhausted, but she</u> finished the marathon.
+a) Although she was exhausted, but she
+b) Although she was exhausted, she
+c) She was exhausted, although she
+d) Although exhausted, but she
+!b
+= Use "although" or "but," not both.
+
+# V. Improving paragraphs
+@passage P-M3-jp Draft essay: An aging country
+> This is the first draft of a student's essay. It has several errors in usage and organization.
+(1) Japan has one of the oldest populations in the world, and this is changing the way the country works.
+(2) More than a quarter of its people is over sixty-five.
+(3) In rural towns, schools have closed because there are not enough children to fill it.
+(4) Some companies have responded by developing robots to help care for the elderly.
+(5) Others have raised their retirement age, allowing older employees to keep working.
+(6) Sushi is a popular Japanese dish.
+(7) The government has also tried to encourage young couples to have children by offering subsidies, but the birth rate remains low.
+(8) Whether these efforts will be enough remains to be seen.
+@endpassage
+
+? Which part of sentence 2 contains an error?
+a) There is no error.
+b) "More than"
+c) "is"
+d) "sixty-five"
+!c
+= "A quarter of its people" refers to people (plural), so the verb should be "are."
+
+? How should sentence 3 be revised?
+a) It is correct as written.
+b) Change "it" to "them"
+c) Change "have closed" to "closed"
+d) Change "because" to "although"
+!b
+= The pronoun refers to "schools" (plural): "to fill them."
+
+? Which sentence should be removed?
 a) 4
 b) 5
 c) 6
-d) 16
-!b
-= 2^5 = 32.
-
-? If a + b = 7 and ab = 10, what is a^2 + b^2?
-a) 29
-b) 39
-c) 49
-d) 69
-!a
-= a^2 + b^2 = (a + b)^2 - 2ab = 49 - 20 = 29.
-
-? For x not equal to 3, (x^2 - 9) / (x - 3) =
-a) x - 3
-b) x + 3
-c) x^2 - 3
-d) x + 9
-!b
-= x^2 - 9 = (x + 3)(x - 3); cancel (x - 3).
-
-? What is the slope of a line parallel to y = -2x + 5?
-a) 2
-b) -2
-c) 1/2
-d) 5
-!b
-= Parallel lines have equal slopes.
-
-? What is the y-intercept of 3x + 2y = 12?
-a) 3
-b) 4
-c) 6
-d) 12
+d) 8
 !c
-= Set x = 0: 2y = 12, so y = 6.
+= Sentence 6 (sushi) is unrelated to the aging population.
 
-? A trapezoid has bases 8 and 12 and height 5. What is its area?
-a) 40
-b) 50
-c) 60
-d) 100
-!b
-= (1/2)(8 + 12)(5) = 50.
+? Which is the best way to combine sentences 4 and 5?
+a) Some companies have responded by developing robots to help care for the elderly; others have raised their retirement age, allowing older employees to keep working.
+b) Some companies have responded by developing robots, others raised retirement age.
+c) Developing robots and raising retirement age, companies have responded to care.
+d) Some companies have responded by developing robots to help care for the elderly, and so others have raised their retirement age.
+!a
+= The semicolon joins two related complete sentences and keeps all the information. B is a comma splice, C loses meaning, and D adds a false cause ("and so").
 
-? An inscribed angle intercepts an arc of 100°. What is the measure of the angle?
-a) 25°
-b) 50°
-c) 100°
-d) 200°
+? Where would a new paragraph best begin?
+a) Before sentence 2
+b) Before sentence 4
+c) Before sentence 7
+d) Before sentence 8
 !b
+= Sentences 1 to 3 describe the problem; sentence 4 begins the responses to it.
+
+? What does sentence 8 do in the essay?
+a) It introduces a new problem.
+b) It gives an example.
+c) It contradicts sentence 1.
+d) It concludes by noting that the outcome is uncertain.
+!d
+= It closes the essay by questioning whether the efforts will work.
+@endgroup
+
+# VI. Paragraph arrangement
+@passage P-M3-res Arrange the sentences
+(a) As a result, the city's population nearly doubled within a decade, straining its water supply.
+(b) To solve the problem, engineers proposed building a reservoir in the hills east of the city.
+(c) In the 1900s, the opening of a new railway line brought thousands of workers to the city.
+(d) The reservoir, completed in 1925, still supplies much of the city's water today.
+@endpassage
+
+? What should be the first sentence?
+a) (a)
+b) (b)
+c) (c)
+d) (d)
+!c
+= Sentence (c) gives the starting event and date. Order: c, a, b, d.
+
+? What should be the second sentence?
+a) (a)
+b) (b)
+c) (c)
+d) (d)
+!a
+= "As a result" follows the arrival of the workers. Order: c, a, b, d.
+
+? What should be the third sentence?
+a) (a)
+b) (b)
+c) (c)
+d) (d)
+!b
+= "The problem" refers to the strained water supply in (a). Order: c, a, b, d.
+
+? What could be the title of this paragraph?
+a) The Railway Workers
+b) How a City Solved Its Water Problem
+c) Engineers of the Hills
+d) The History of Railways
+!b
+= The paragraph moves from a water problem to its solution.
+@endgroup
+
+# ===================== Section 2: General information =====================
+@section gk | General information | 600
+? Who became President of the Commonwealth government-in-exile after Manuel Quezon died in 1944?
+a) Manuel Roxas
+b) José P. Laurel
+c) Sergio Osmeña
+d) Elpidio Quirino
+!c
+= Vice President Sergio Osmeña succeeded Quezon. Laurel led the Japanese-sponsored republic.
+
+? The Cry of Pugad Lawin in 1896 marked the start of which event?
+a) The Philippine-American War
+b) The Philippine Revolution against Spain
+c) The Propaganda Movement
+d) The Japanese Occupation
+!b
+= Bonifacio and the Katipuneros tore their cedulas to begin the revolution.
+
+? Who wrote The Republic?
+a) Aristotle
+b) Socrates
+c) Homer
+d) Plato
+!d
+= Plato wrote The Republic; Socrates is its main speaker but wrote nothing himself.
+
+? Which element has atomic number 1?
+a) Hydrogen
+b) Helium
+c) Oxygen
+d) Carbon
+!a
+= Hydrogen has one proton.
+
+? In what year did the Meiji Restoration begin?
+a) 1853
+b) 1868
+c) 1905
+d) 1889
+!b
+= Imperial rule was restored in 1868. (1853 is when Commodore Perry arrived.)
+
+? Which country gave the Statue of Liberty to the United States?
+a) Britain
+b) Spain
+c) France
+d) Italy
+!c
+= France gave it in 1886.
+
+? Who composed the music of the Philippine national anthem?
+a) Julián Felipe
+b) José Palma
+c) Nicanor Abelardo
+d) Lucio San Pedro
+!a
+= Julián Felipe composed the music in 1898; José Palma wrote the Spanish lyrics.
+
+? The Treaty of Tordesillas (1494) divided newly found lands between which two countries?
+a) England and France
+b) Spain and the Netherlands
+c) Portugal and England
+d) Spain and Portugal
+!d
+= It drew a line dividing new lands between Spain and Portugal.
+
+? About how fast does light travel in a vacuum?
+a) 300,000 meters per second
+b) 300,000 kilometers per second
+c) 3,000 kilometers per second
+d) 30,000 kilometers per second
+!b
+= About 3 × 10⁸ m/s, which is 300,000 km/s.
+
+? Who wrote Florante at Laura?
+a) Francisco Balagtas
+b) José Rizal
+c) Severino Reyes
+d) José Corazon de Jesus
+!a
+= Francisco Balagtas wrote it in the 1830s.
+
+? Which battle in 1815 ended Napoleon's rule for good?
+a) Austerlitz
+b) Trafalgar
+c) Waterloo
+d) Leipzig
+!c
+= He was defeated at Waterloo and exiled to Saint Helena.
+
+? How many senators sit in the Philippine Senate?
+a) 12
+b) 36
+c) 48
+d) 24
+!d
+= 24 senators, elected nationwide; half are elected every three years.
+
+? Which is the hottest planet in the solar system?
+a) Mercury
+b) Mars
+c) Jupiter
+d) Venus
+!d
+= Venus's thick carbon dioxide atmosphere traps heat, so it is hotter than Mercury.
+
+? Who wrote One Hundred Years of Solitude?
+a) Gabriel García Márquez
+b) Jorge Luis Borges
+c) Pablo Neruda
+d) Mario Vargas Llosa
+!a
+= The Colombian author Gabriel García Márquez published it in 1967.
+
+? Where was José Rizal born?
+a) Dapitan
+b) Calamba, Laguna
+c) Biñan, Laguna
+d) Manila
+!b
+= He was born in Calamba on June 19, 1861. Dapitan is where he was exiled.
+
+? The Rosetta Stone helped scholars decipher which writing system?
+a) Cuneiform
+b) Linear B
+c) Egyptian hieroglyphs
+d) Mayan glyphs
+!c
+= It carries the same text in hieroglyphs, Demotic and Greek.
+
+? Who was the first Filipino saint?
+a) Pedro Calungsod
+b) Lorenzo Ruiz
+c) José Burgos
+d) Gregorio Aglipay
+!b
+= San Lorenzo Ruiz was canonized in 1987; Pedro Calungsod followed in 2012.
+
+? What is the largest hot desert in the world?
+a) Gobi
+b) Arabian
+c) Kalahari
+d) Sahara
+!d
+= The Sahara is the largest hot desert. (Antarctica is larger but is a cold desert.)
+
+? Gregor Mendel discovered the basic laws of heredity through experiments on ______.
+a) pea plants
+b) fruit flies
+c) bacteria
+d) mice
+!a
+= Mendel bred pea plants in the 1850s and 1860s.
+
+? Which city was Japan's imperial capital for more than a thousand years before Tokyo?
+a) Nara
+b) Osaka
+c) Kyoto
+d) Kamakura
+!c
+= Kyoto was the capital from 794 to 1868.
+
+? In what year were the three priests Gomez, Burgos and Zamora (GomBurZa) executed?
+a) 1872
+b) 1896
+c) 1898
+d) 1863
+!a
+= They were executed in 1872 after the Cavite Mutiny.
+
+? Who painted The Starry Night?
+a) Claude Monet
+b) Vincent van Gogh
+c) Pablo Picasso
+d) Salvador Dalí
+!b
+= Van Gogh painted it in 1889.
+
+? What is the unit of electrical resistance?
+a) Volt
+b) Ampere
+c) Watt
+d) Ohm
+!d
+= Resistance is measured in ohms.
+
+? In which city was ASEAN founded in 1967?
+a) Manila
+b) Jakarta
+c) Bangkok
+d) Kuala Lumpur
+!c
+= The Bangkok Declaration founded ASEAN.
+
+? Who wrote "I think, therefore I am"?
+a) René Descartes
+b) Immanuel Kant
+c) John Locke
+d) Blaise Pascal
+!a
+= It comes from Descartes (Latin: cogito, ergo sum).
+
+# ===================== Section 3: Mathematics =====================
+@section math | Mathematics | 3000
+? A university received 31,250 applications and admitted 3,750 students. What is its acceptance rate?
+a) 12%
+b) 10.5%
+c) 8.3%
+d) 15%
+!a
+= 3,750 ÷ 31,250 = 0.12.
+
+? Simplify: (x² − 4x − 12) / (x² − 36)
+a) (x − 2)/(x − 6)
+b) (x + 2)/(x + 6)
+c) 1/3
+d) (x + 2)/(x − 6)
+!b
+= (x − 6)(x + 2) / [(x − 6)(x + 6)] = (x + 2)/(x + 6).
+
+? If (x + y)² = 49 and xy = 10, what is x² + y²?
+a) 39
+b) 69
+c) 29
+d) 59
+!c
+= x² + y² = (x + y)² − 2xy = 49 − 20 = 29.
+
+? If f(x) = x² − 1 and g(x) = 2x + 3, what is f(g(−1))?
+a) 3
+b) −1
+c) 1
+d) 0
+!d
+= g(−1) = 1, and f(1) = 0.
+
+? 250,000 pesos is invested at 8% interest compounded yearly. About how much is it worth after 3 years?
+a) 310,000 pesos
+b) 314,928 pesos
+c) 320,000 pesos
+d) 300,000 pesos
+!b
+= 250,000 × 1.08³ = 250,000 × 1.259712 ≈ 314,928. (310,000 is simple interest.)
+
+? Solve: 2<sup>2x</sup> = 8<sup>x − 1</sup>
+a) 1
+b) 2
+c) 3
+d) −3
+!c
+= 8 = 2³, so 2x = 3(x − 1) and x = 3.
+
+? What is the equation of the line through (−1, 4) and (3, −4)?
+a) y = 2x + 6
+b) y = −2x − 2
+c) y = −x/2 + 7/2
+d) y = −2x + 2
+!d
+= Slope = −8/4 = −2; y − 4 = −2(x + 1), so y = −2x + 2.
+
+? An inscribed angle of 35° intercepts an arc of a circle. What is the measure of the arc?
+a) 70°
+b) 35°
+c) 17.5°
+d) 145°
+!a
 = An inscribed angle is half its intercepted arc.
 
-? A cube has volume 27. What is its total surface area?
-a) 9
-b) 27
-c) 36
-d) 54
+? If x<sup>1/2</sup> = 3, what is x<sup>3/2</sup>?
+a) 27
+b) 9
+c) 81
+d) 4.5
+!a
+= x = 9, and x<sup>3/2</sup> = (√9)³ = 27.
+
+? ³√(−125) + √144 = ?
+a) 17
+b) −7
+c) 7
+d) −17
+!c
+= −5 + 12 = 7.
+
+? A mobile plan costs 499 pesos a month, including 100 texts. Each text beyond 100 costs 2 pesos. Which expression gives the monthly cost for t texts, if t > 100?
+a) 499 + 2t
+b) 499 + 2(t − 100)
+c) 2(499 + t)
+d) 501t
+!b
+= Only texts above 100 are charged: 2(t − 100).
+
+? What is the volume of the largest cylinder that fits inside a cube with edges of 4 cm?
+a) 64π cm³
+b) 8π cm³
+c) 32π cm³
+d) 16π cm³
 !d
-= Edge 3; 6 faces x 9 = 54.
+= Radius 2, height 4: π(2²)(4) = 16π.
 
-? A triangle has sides 3, 4 and 5. A similar triangle has shortest side 9. What is its longest side?
-a) 12
-b) 15
-c) 18
-d) 11
+? A right triangle has a hypotenuse of 26 and one leg of 10. What is its area?
+a) 130
+b) 240
+c) 120
+d) 260
+!c
+= The other leg is √(676 − 100) = 24; area = ½(10)(24) = 120.
+
+? Where do the lines y = 3x − 5 and y = −x + 7 intersect?
+a) (3, 4)
+b) (4, 3)
+c) (2, 1)
+d) (3, −4)
+!a
+= 3x − 5 = −x + 7 gives x = 3, then y = 4.
+
+? What is the standard deviation of {5, 5, 5, 5}?
+a) 5
+b) 0
+c) 1
+d) 2.5
 !b
-= The scale factor is 3, so 5 x 3 = 15.
+= Every value equals the mean, so there is no spread.
 
-? What simple interest does ₱12,000 earn at 6% per year for 2.5 years?
-a) ₱720
-b) ₱1,500
-c) ₱1,800
-d) ₱2,000
+? A cube has a space diagonal of 6√3. What is its surface area?
+a) 108
+b) 36
+c) 324
+d) 216
+!d
+= The diagonal is s√3, so s = 6 and the surface area is 6(36) = 216.
+
+? (3 + √5)(3 − √5) = ?
+a) 4
+b) 14
+c) 9 − √5
+d) 6
+!a
+= Difference of squares: 9 − 5 = 4.
+
+? cos 60° × tan 45° = ?
+a) √3/2
+b) 1/2
+c) 1
+d) √2/2
+!b
+= ½ × 1 = ½.
+
+? 1 + cot²θ = ?
+a) sec²θ
+b) tan²θ
+c) csc²θ
+d) sin²θ
 !c
-= 12,000 x 0.06 x 2.5 = 1,800.
+= Divide sin²θ + cos²θ = 1 by sin²θ.
 
-? A runner covers 400 m in 80 seconds. What is her speed in km/h?
-a) 5 km/h
-b) 15 km/h
-c) 18 km/h
-d) 20 km/h
+? Rationalize the denominator: 6 / (√5 − √3)
+a) 3(√5 + √3)
+b) 6(√5 − √3)
+c) 3(√5 − √3)
+d) (√5 + √3)/2
+!a
+= Multiply by (√5 + √3)/(√5 + √3): 6(√5 + √3)/(5 − 3) = 3(√5 + √3).
+
+? A kite has diagonals of 14 cm and 9 cm. What is its area?
+a) 126 cm²
+b) 31.5 cm²
+c) 46 cm²
+d) 63 cm²
+!d
+= ½ × 14 × 9 = 63.
+
+? An equilateral triangle has an altitude of 6√3. What is its perimeter?
+a) 18
+b) 36√3
+c) 36
+d) 24
 !c
-= 5 m/s x 3.6 = 18 km/h.
+= Altitude = (√3/2)s, so s = 12 and the perimeter is 36.
 
-? A and B together finish a job in 6 days. A alone takes 10 days. How long does B take alone?
-a) 4 days
-b) 12 days
-c) 15 days
-d) 16 days
+? Solve: (2x − 1)/3 ≥ x − 2
+a) x ≥ 5
+b) x ≤ −5
+c) x ≥ −5
+d) x ≤ 5
+!d
+= 2x − 1 ≥ 3x − 6, so −x ≥ −5 and x ≤ 5.
+
+? Given 2⁵ = |3y − 4|, which is a possible value of y?
+a) −12
+b) 12
+c) 28/3
+d) 9
+!b
+= 3y − 4 = 32 gives y = 12; 3y − 4 = −32 gives y = −28/3.
+
+? Which equation's graph is a parabola that opens downward with its vertex at (0, 3)?
+a) y = 2x² + 3
+b) y = −2x² + 3
+c) y = −2(x − 3)²
+d) y = −2x² − 3
+!b
+= A negative x² coefficient opens downward, and +3 puts the vertex at (0, 3).
+
+? The legs of a right triangle are x and x + 7, and the hypotenuse is 13. What is x?
+a) 5
+b) 6
+c) 12
+d) 7
+!a
+= x² + (x + 7)² = 169 gives x² + 7x − 60 = 0, so (x + 12)(x − 5) = 0 and x = 5.
+
+? If each side of a square is increased by 50%, by what percent does its area increase?
+a) 50%
+b) 100%
+c) 125%
+d) 225%
 !c
-= B's rate = 1/6 - 1/10 = 2/30 = 1/15, so 15 days.
+= 1.5² = 2.25, an increase of 125%.
 
-? What is the range of 7, 12, 3, 18, 9?
-a) 9
-b) 11
+? If 4a + 3b = 2b + 20, what is b in terms of a?
+a) 20 − 4a
+b) 4a − 20
+c) (20 − 4a)/5
+d) 20/7 − a
+!a
+= Subtract 2b and 4a from both sides: b = 20 − 4a.
+
+? How many solutions does this system have?
+2x + 4y = 8
+x + 2y = 4
+a) None
+b) Exactly one
+c) Exactly two
+d) Infinitely many
+!d
+= The first equation is twice the second, so they are the same line.
+
+? If (9ˣ)² = 3<sup>y + 4</sup>, what is x in terms of y?
+a) y/4 + 1
+b) y/2 + 2
+c) y + 4
+d) (y + 4)/2
+!a
+= (9ˣ)² = 3<sup>4x</sup>, so 4x = y + 4 and x = y/4 + 1.
+
+? What is the length of a 60° arc in a circle with a radius of 9?
+a) 6π
+b) 9π
+c) 3π
+d) 1.5π
+!c
+= 60° is 1/6 of the circle: (1/6)(18π) = 3π.
+
+? A trapezoid has an area of 84, a height of 7 and one base of 10. How long is the other base?
+a) 12
+b) 14
+c) 24
+d) 17
+!b
+= ½(10 + b)(7) = 84, so 10 + b = 24 and b = 14.
+
+? One positive number is 3 more than twice another, and their product is 65. What are the numbers?
+a) 6 and 15
+b) 4 and 11
+c) 7 and 17
+d) 5 and 13
+!d
+= x(2x + 3) = 65 gives 2x² + 3x − 65 = 0, so x = 5 and the other is 13.
+
+? The ratio of red to blue marbles in a jar is 5 : 3. After 12 blue marbles are added, the ratio becomes 5 : 7. How many red marbles are there?
+a) 20
+b) 15
+c) 25
+d) 10
+!b
+= 5k/(3k + 12) = 5/7 gives 35k = 15k + 60, so k = 3 and red = 15.
+
+? What is the next term? 2, 5, 11, 23, 47, …
+a) 94
+b) 93
+c) 95
+d) 71
+!c
+= Each term is twice the previous plus 1: 2(47) + 1 = 95.
+
+? What are the center and radius of the circle x² + y² − 6x + 8y = 0?
+a) (−3, 4), radius 5
+b) (3, −4), radius 5
+c) (3, −4), radius 25
+d) (−3, 4), radius 25
+!b
+= Complete the squares: (x − 3)² + (y + 4)² = 25.
+
+? The point (5, 6) lies on the parabola y = x² − 4x + 1. Which other point on the parabola has a y-value of 6?
+a) (−1, 6)
+b) (1, 6)
+c) (−5, 6)
+d) (3, 6)
+!a
+= The axis is x = 2. The point 3 units to the right, (5, 6), mirrors to 3 units left: (−1, 6).
+
+? If 2x − 5 = m, then 6x − 15 equals ______.
+a) m + 10
+b) 6m
+c) 3m − 15
+d) 3m
+!d
+= 6x − 15 = 3(2x − 5) = 3m.
+
+? What is the area of the circle inscribed in a square with an area of 36?
+a) 36π
+b) 6π
+c) 18π
+d) 9π
+!d
+= The square's side is 6, so the radius is 3 and the area is 9π.
+
+? Chords AB and CD of a circle intersect at E. If AE = 4, EB = 9 and CE = 6, what is ED?
+a) 8
+b) 4.5
+c) 6
+d) 13.5
+!c
+= AE · EB = CE · ED: 36 = 6 · ED, so ED = 6.
+
+? log₃ 81 − log₂ 8 = ?
+a) 7
+b) 0
+c) 1
+d) 12
+!c
+= 4 − 3 = 1.
+
+? A bus travels 120 km at 60 km/h and then another 120 km at 40 km/h. What is its average speed for the whole trip?
+a) 50 km/h
+b) 48 km/h
+c) 45 km/h
+d) 52 km/h
+!b
+= Total time is 2 + 3 = 5 hours for 240 km: 48 km/h. (50 is the trap: averaging the speeds.)
+
+? A rhombus has sides of 10 and one diagonal of 16. What is its area?
+a) 80
+b) 160
+c) 192
+d) 96
+!d
+= Half-diagonals: 8 and √(100 − 64) = 6, so the diagonals are 16 and 12. Area = ½(16)(12) = 96.
+
+? A colony of 200 bacteria doubles every 3 hours. How many bacteria are there after 12 hours?
+a) 3,200
+b) 1,600
+c) 2,400
+d) 6,400
+!a
+= 12 hours is 4 doublings: 200 × 2⁴ = 3,200.
+
+? y varies inversely with x, and y = 12 when x = 3. What is y when x = 9?
+a) 36
+b) 1/4
+c) 27
+d) 4
+!d
+= xy = 36, so y = 36 ÷ 9 = 4.
+
+? What is the length of the longest rod that fits inside a box measuring 3 by 4 by 12?
+a) 13
+b) 19
+c) 12
+d) 15
+!a
+= √(9 + 16 + 144) = √169 = 13.
+
+? Which is a point where y = x² and y = x + 2 intersect?
+a) (1, 1)
+b) (−1, 1)
+c) (2, 2)
+d) (−2, 4)
+!b
+= x² = x + 2 gives x = 2 or x = −1, so the points are (2, 4) and (−1, 1).
+
+? Each exterior angle of a regular polygon measures 24°. How many sides does it have?
+a) 12
+b) 18
 c) 15
-d) 18
+d) 20
 !c
-= Largest minus smallest: 18 - 3 = 15.
+= Exterior angles total 360°: 360 ÷ 24 = 15.
 
-? In how many ways can 2 books be chosen from 6 different books?
-a) 12
-b) 15
-c) 30
-d) 36
+? If f(x) = 5ˣ, what is f(x + 1) ÷ f(x)?
+a) x
+b) 5x
+c) 5
+d) 1
+!c
+= 5<sup>x + 1</sup> ÷ 5ˣ = 5.
+
+? Which is a solution of 3x² − 5x − 2 = 0?
+a) 2
+b) 1/3
+c) −2
+d) −1/2
+!a
+= (3x + 1)(x − 2) = 0, so x = 2 or x = −1/3.
+
+? What is the domain of (x + 1)/(x² − 9)?
+a) All real numbers except 3
+b) x > 3
+c) All real numbers except −1
+d) All real numbers except 3 and −3
+!d
+= x² − 9 = 0 when x = 3 or x = −3.
+
+? The mean of five numbers is 20. Four of them are 15, 18, 22 and 25. What is the fifth?
+a) 18
+b) 20
+c) 22
+d) 25
 !b
-= (6 x 5) / 2 = 15. Order does not matter.
+= The total is 100; 100 − 80 = 20.
 
-? A bag has 5 red and 3 white marbles. What is the probability that a marble drawn at random is not red?
-a) 3/5
+? 1/(x − 1) + 1/(x + 1) = ?
+a) 2/(x² − 1)
+b) 2x/(x² − 1)
+c) 2/(2x)
+d) 1/x
+!b
+= Common denominator (x − 1)(x + 1): [(x + 1) + (x − 1)]/(x² − 1) = 2x/(x² − 1).
+
+? What is the total surface area of a cone with a radius of 3 and a slant height of 5?
+a) 15π
+b) 9π
+c) 45π
+d) 24π
+!d
+= Base πr² = 9π plus lateral πrl = 15π gives 24π.
+
+? In a pictograph, each ◆ stands for 250 tourists. How many tourists do ◆◆◆◆◆◆ and half a ◆ represent?
+a) 1,625
+b) 1,500
+c) 1,750
+d) 1,650
+!a
+= 6.5 × 250 = 1,625.
+
+? A 45-45-90 triangle has a hypotenuse of 10. How long is each leg?
+a) 5
+b) 10√2
+c) 5√2
+d) 5√3
+!c
+= Leg = hypotenuse ÷ √2 = 10/√2 = 5√2.
+
+? 3√48 − 2√75 = ?
+a) 2√3
+b) √3
+c) 22√3
+d) 2√27
+!a
+= 3√48 = 12√3 and 2√75 = 10√3, so the difference is 2√3.
+
+? What is the area of a triangle with sides 7, 24 and 25?
+a) 168
+b) 84
+c) 87.5
+d) 300
+!b
+= 7² + 24² = 25², so it is a right triangle: ½(7)(24) = 84.
+
+? What is the slope of a line perpendicular to 2x − 3y = 6?
+a) 2/3
+b) −2/3
+c) 3/2
+d) −3/2
+!d
+= The line's slope is 2/3, so the perpendicular slope is −3/2.
+
+? If i² = −1, what is i⁶?
+a) 1
+b) i
+c) −1
+d) −i
+!c
+= i⁶ = (i²)³ = (−1)³ = −1.
+
+# ===================== Section 4: Verbal analogy =====================
+@section english | Verbal analogy | 600
+? Ornithologist : Birds :: Entomologist : _____
+a) Insects
+b) Words
+c) Fish
+d) Fossils
+!a
+= An ornithologist studies birds; an entomologist studies insects. (Etymology is words.)
+
+? Loquacious : Taciturn :: Lavish : _____
+a) Generous
+b) Frugal
+c) Wealthy
+d) Ornate
+!b
+= Opposites: talkative and silent; lavish (extravagant) and frugal.
+
+? Prologue : Epilogue :: Overture : _____
+a) Symphony
+b) Aria
+c) Finale
+d) Conductor
+!c
+= Beginning and end: a prologue opens and an epilogue closes; an overture opens and a finale closes.
+
+? Malleable : Gold :: Brittle : _____
+a) Rubber
+b) Glass
+c) Clay
+d) Steel
+!b
+= Gold is malleable (easily shaped); glass is brittle (breaks easily).
+
+? Vaccine : Immunity :: Fertilizer : _____
+a) Soil
+b) Farmer
+c) Growth
+d) Chemical
+!c
+= A vaccine produces immunity; fertilizer produces growth.
+
+? Mendacious : Lie :: Garrulous : _____
+a) Steal
+b) Talk
+c) Fight
+d) Sleep
+!b
+= A mendacious person lies a lot; a garrulous person talks a lot.
+
+? Archipelago : Islands :: Galaxy : _____
+a) Planets
+b) Space
+c) Stars
+d) Universe
+!c
+= An archipelago is a group of islands; a galaxy is a group of stars.
+
+? Abdicate : Throne :: Resign : _____
+a) Office
+b) Letter
+c) Employer
+d) Salary
+!a
+= A king abdicates the throne; an official resigns from office.
+
+? Famine : Hunger :: Epidemic : _____
+a) Disease
+b) Doctor
+c) Vaccine
+d) Hospital
+!a
+= A famine is widespread hunger; an epidemic is widespread disease.
+
+? Sycophant : Flatter :: Philanthropist : _____
+a) Criticize
+b) Govern
+c) Invest
+d) Donate
+!d
+= A sycophant flatters; a philanthropist donates.
+
+? Cartographer : Map :: ___ : ___
+a) Lexicographer : Dictionary
+b) Astronomer : Telescope
+c) Carpenter : Wood
+d) Pilot : Airplane
+!a
+= A cartographer makes maps; a lexicographer makes dictionaries.
+
+? Drizzle : Downpour :: ___ : ___
+a) Snow : Ice
+b) Breeze : Gale
+c) Cloud : Sky
+d) Thunder : Lightning
+!b
+= Mild to intense: a drizzle is light rain and a downpour heavy rain; a breeze is light wind and a gale strong wind.
+
+? Quarantine : Contagion :: ___ : ___
+a) Bridge : River
+b) Medicine : Doctor
+c) Dam : Flood
+d) Fence : Garden
+!c
+= A quarantine holds back the spread of contagion; a dam holds back a flood.
+
+? Ephemeral : Permanent :: ___ : ___
+a) Ancient : Old
+b) Meager : Abundant
+c) Quick : Fast
+d) Brave : Bold
+!b
+= Opposites; the other pairs are synonyms.
+
+? Telescope : Astronomer :: ___ : ___
+a) Stethoscope : Physician
+b) Hospital : Nurse
+c) Star : Sky
+d) Book : Reader
+!a
+= A telescope is an astronomer's instrument; a stethoscope is a physician's.
+
+? Embezzle : Funds :: ___ : ___
+a) Borrow : Money
+b) Write : Essay
+c) Plagiarize : Ideas
+d) Donate : Charity
+!c
+= To embezzle is to steal funds; to plagiarize is to steal ideas.
+
+? Hydrophobia : Water :: ___ : ___
+a) Claustrophobia : Open spaces
+b) Arachnophobia : Insects
+c) Xenophobia : Home
+d) Acrophobia : Heights
+!d
+= Fear of water; fear of heights. Claustrophobia is fear of closed spaces, arachnophobia is fear of spiders, and xenophobia is fear of foreigners.
+
+? Canberra : Australia :: ___ : ___
+a) Toronto : Canada
+b) Rio de Janeiro : Brazil
+c) Wellington : New Zealand
+d) Istanbul : Turkey
+!c
+= Capital : country. Ottawa, Brasília and Ankara are the capitals of the others.
+
+? Chrysalis : Butterfly :: ___ : ___
+a) Nest : Bird
+b) Acorn : Oak
+c) Pod : Pea
+d) Leaf : Tree
+!b
+= A chrysalis develops into a butterfly; an acorn grows into an oak.
+
+? Bonifacio : Katipunan :: ___ : ___
+a) Mabini : Malolos
+b) Luna : Paris
+c) Quezon : Baler
+d) Rizal : La Liga Filipina
+!d
+= Founder : organization. Bonifacio founded the Katipunan; Rizal founded La Liga Filipina in 1892.
+
+# ===================== Section 5: Logical reasoning =====================
+@section logic | Logical reasoning | 600
+? No reptiles have fur. Some pets have fur. Which must be true?
+a) No pets are reptiles.
+b) Some pets are not reptiles.
+c) All pets are reptiles.
+d) Some reptiles are pets.
+!b
+= The pets with fur cannot be reptiles. Other pets might still be reptiles, so "no pets are reptiles" does not follow.
+
+? If the library is open, Ana studies there. If Ana studies there, she takes the jeepney home. Today Ana did not take the jeepney home. Therefore, ______.
+a) The library was open.
+b) Ana studied at home.
+c) Ana took a taxi.
+d) The library was closed.
+!d
+= No jeepney means she did not study there, which means the library was not open.
+
+? In a certain code, MANGO is written as NBOHP. How is APPLE written?
+a) BQQMF
+b) BOOKD
+c) ZOOKD
+d) BQPMF
+!a
+= Each letter moves one place forward: A→B, P→Q, P→Q, L→M, E→F.
+
+? P, Q, R, S and T sit in a row of five chairs. T sits in the middle. Q sits immediately to the right of P. R sits at one end, and S sits next to R. Which must be true?
+a) P sits at an end.
+b) Q sits next to T.
+c) S sits next to T.
+d) R sits at the left end.
+!c
+= Either R, S, T, P, Q or P, Q, T, S, R. In both, S is next to T.
+
+? In an unknown language, "kato miri" means "big house," "kato sena" means "big dog," and "lumi sena" means "small dog." What does "miri" mean?
+a) Big
+b) Small
+c) Dog
+d) House
+!d
+= "Kato" appears with "big" both times, and "sena" with "dog," so "miri" must be "house."
+
+? A survey found that students who eat breakfast score higher on tests. A writer concludes that eating breakfast causes higher scores. Which statement most weakens this conclusion?
+a) Students who eat breakfast also tend to sleep more and study more.
+b) Breakfast is often called the most important meal of the day.
+c) Many students skip breakfast.
+d) Test scores have risen over the years.
+!a
+= Another factor (sleep and study) could explain the higher scores.
+
+? Every member of the choir is a student. Some students are athletes. Lito is a member of the choir. Which must be true?
+a) Lito is an athlete.
+b) Lito is a student.
+c) Lito is not an athlete.
+d) All athletes are in the choir.
+!b
+= Choir members are all students. Nothing tells us whether Lito is an athlete.
+
+? Twelve coins are shared among Abby, Bert and Cora, and each has at least one. Cora has twice as many as Abby, Bert has more than Cora, and Abby has an even number. How many coins does Bert have?
+a) 9
+b) 4
+c) 6
+d) 8
+!c
+= If Abby has a, Cora has 2a and Bert 12 − 3a > 2a, so a ≤ 2. Abby is even, so a = 2, Cora 4, Bert 6.
+
+@passage P-M3-pres Presentation schedule
+Five students, F, G, H, J and K, will give presentations in five consecutive time slots, numbered 1 to 5, one student per slot.
+G presents immediately before H. K presents at some time after J. F presents in slot 3.
+@endpassage
+
+? Which of the following could be the order of presentations, from slot 1 to slot 5?
+a) G, H, F, J, K
+b) J, G, F, H, K
+c) K, J, F, G, H
+d) G, H, J, F, K
+!a
+= It is the only order that keeps G right before H, J before K, and F in slot 3.
+
+? If J presents in slot 1, which must be true?
+a) G presents in slot 2.
+b) K presents last.
+c) H presents last.
+d) K presents in slot 4.
+!c
+= With J in 1 and F in 3, the G-H pair can only take slots 4 and 5, so H is last and K takes slot 2.
+@endgroup
+
+# ===================== Section 6: Reading comprehension =====================
+@section reading | Reading comprehension | 4200
+@passage P-M3-r1 Passage 1: Baybayin
+[1] Long before the Spanish arrived, many peoples of the islands wrote in a script now called baybayin. Unlike the Latin alphabet, baybayin is an abugida: each basic character stands for a consonant followed by the vowel "a." A small mark called a kudlit, placed above or below the character, changes the vowel to "e/i" or "o/u." Writers usually scratched the characters onto bamboo or palm leaves with a knife, which may explain why so few early examples survive.
+[2] Spanish chroniclers in the late 1500s were surprised to find that literacy in baybayin was common, even among women. The friars themselves used the script; one of the first books printed in the islands, the Doctrina Christiana of 1593, set Tagalog text in both baybayin and Latin letters. Over the following two centuries, however, the Latin alphabet steadily replaced the older script in schools, churches and government documents, and by the 1800s baybayin had largely fallen out of everyday use.
+[3] The script never disappeared completely. Some Mangyan communities in Mindoro and Tagbanwa communities in Palawan still use related scripts today. In recent decades, baybayin has also enjoyed a popular revival: it appears on banknotes, logos and tattoos, and lawmakers have proposed declaring it a national writing system. Critics of the proposal argue that resources would be better spent on improving basic literacy, while supporters see the script as a way of reconnecting Filipinos with a past that colonization nearly erased.
+@endpassage
+
+? According to the passage, what is an abugida?
+a) A script in which each character represents a whole word
+b) A script in which each basic character stands for a consonant plus a vowel
+c) A script written only by priests
+d) A script with no vowels at all
+!b
+= Paragraph 1: each character is a consonant followed by the vowel "a."
+
+? Why might so few early examples of baybayin survive?
+a) The Spanish burned all of them.
+b) Very few people could write it.
+c) It was never written down.
+d) It was written on perishable materials like bamboo and leaves.
+!d
+= Bamboo and palm leaves decay easily.
+
+? What does the example of the Doctrina Christiana show?
+a) At first, even the Spanish friars used baybayin.
+b) The Spanish banned baybayin immediately.
+c) Baybayin was used only for religious texts.
+d) The book was written entirely in Spanish.
+!a
+= The 1593 book printed Tagalog in baybayin as well as Latin letters.
+
+? Which statement best describes the history of baybayin given in paragraph 2?
+a) It spread rapidly after 1593.
+b) It was banned by law in 1800.
+c) It was gradually replaced by the Latin alphabet.
+d) It was invented in the 1800s.
+!c
+= Over two centuries it was "steadily replaced," falling out of use by the 1800s.
+
+? How does the author present the proposal to make baybayin a national writing system?
+a) As a terrible mistake
+b) As a certain success
+c) By giving the views of both critics and supporters
+d) By refusing to mention any opinions
+!c
+= The last sentence presents both sides without taking one.
+@endgroup
+
+@passage P-M3-r2 Passage 2: Remember, by Christina Rossetti (1862)
+| [1] Remember me when I am gone away,
+| [2] Gone far away into the silent land;
+| [3] When you can no more hold me by the hand,
+| [4] Nor I half turn to go yet turning stay.
+| [5] Remember me when no more day by day
+| [6] You tell me of our future that you planned:
+| [7] Only remember me; you understand
+| [8] It will be late to counsel then or pray.
+| [9] Yet if you should forget me for a while
+| [10] And afterwards remember, do not grieve:
+| [11] For if the darkness and corruption leave
+| [12] A vestige of the thoughts that once I had,
+| [13] Better by far you should forget and smile
+| [14] Than that you should remember and be sad.
+@endpassage
+
+? What does "the silent land" in line 2 most likely refer to?
+a) A foreign country
+b) Death
+c) A library
+d) A desert
+!b
+= "Gone far away into the silent land" is a gentle way of describing death.
+
+? Line 4, "Nor I half turn to go yet turning stay," describes ______.
+a) the speaker's indecision when parting from the person she loves
+b) a dance step
+c) the speaker getting lost
+d) the speaker's fear of travel
+!a
+= She half turns to leave but stays: the reluctant goodbyes of lovers.
+
+? In lines 5 to 6, what will no longer happen after the speaker is gone?
+a) The beloved will stop working.
+b) The speaker will stop writing poems.
+c) The beloved will move away.
+d) The beloved will no longer tell her about the future they planned.
+!d
+= "No more day by day / You tell me of our future that you planned."
+
+? How does the speaker's request change at line 9 ("Yet if you should forget me for a while")?
+a) She now demands to be remembered forever.
+b) She now allows the beloved to forget her if remembering would bring sadness.
+c) She becomes angry at the beloved.
+d) She asks the beloved to pray for her.
+!b
+= The "Yet" marks a turn: she would rather be forgotten than cause grief.
+
+? The word "vestige" in line 12 most nearly means ______.
+a) a trace
+b) a garment
+c) a promise
+d) a crowd
+!a
+= A vestige is a small remaining trace.
+
+? What do the final two lines reveal about the speaker?
+a) She wants the beloved to be sad forever.
+b) She is afraid of being forgotten.
+c) She values the beloved's happiness more than being remembered.
+d) She regrets ever loving the beloved.
+!c
+= "Better by far you should forget and smile / Than that you should remember and be sad."
+@endgroup
+
+@passage P-M3-r3 Passage 3: Why Prices Rarely Fall
+[1] Economics textbooks describe prices as if they were constantly moving, rising when demand is strong and falling when it is weak. In reality, many prices are remarkably "sticky." A bottle of soft drink or a bowl of ramen may cost the same for years, even as the costs of sugar, wheat and fuel swing up and down beneath it. Why don't sellers adjust their prices more often?
+[2] One reason is what economists call "menu costs." Changing a price is not free. A restaurant must print new menus; a supermarket must relabel thousands of shelves; a company must update its catalogs, websites and contracts. When a change in costs is small or seems temporary, it is often cheaper to absorb it than to go through the trouble of repricing.
+[3] A second, more subtle reason is psychological. Customers notice price increases far more than they notice price cuts, and they often treat a familiar price as "fair." A shop that raises the price of its signature dish, even slightly, risks angering loyal customers, who may conclude that the owner is greedy. Many businesses therefore prefer other strategies. Some quietly reduce the size of a product while keeping its price the same, a practice that critics have nicknamed "shrinkflation." Others add fees or reduce service rather than touch the number on the price tag.
+[4] Stickiness works in both directions. When costs fall, businesses that held their prices steady during hard times may be reluctant to lower them, partly to recover earlier losses and partly because they fear they will not be able to raise them again later. This is one reason why prices often seem to "go up like a rocket and come down like a feather."
+[5] Sticky prices matter far beyond the corner store. Because prices do not adjust quickly, a sudden drop in demand during a recession often shows up first as falling sales and lost jobs rather than as falling prices. Understanding why prices stick, then, is not merely an academic puzzle; it helps explain why economic downturns can be so painful for ordinary workers.
+@endpassage
+
+? What does the author mean by saying that many prices are "sticky"?
+a) They are printed on sticky labels.
+b) They rise every month.
+c) They are set by the government.
+d) They change much less often than textbook theory suggests.
+!d
+= Prices stay the same for years even when costs change.
+
+? According to paragraph 2, what are "menu costs"?
+a) The price of food in restaurants
+b) The expenses and effort of changing prices
+c) The cost of advertising
+d) Taxes on restaurants
+!b
+= Printing menus, relabeling shelves and updating catalogs all cost money.
+
+? According to paragraph 2, when are businesses most likely to absorb a cost increase instead of raising prices?
+a) When the increase is small or seems temporary
+b) When customers are wealthy
+c) When competitors raise their prices
+d) When the government requires it
+!a
+= "When a change in costs is small or seems temporary."
+
+? Which statement best describes the psychological reason given in paragraph 3?
+a) Customers ignore prices completely.
+b) Customers prefer higher prices because they suggest quality.
+c) Customers react strongly to price increases and may see them as unfair.
+d) Customers notice price cuts more than increases.
+!c
+= People notice increases far more than cuts and treat familiar prices as "fair."
+
+? What is "shrinkflation," as described in the passage?
+a) Lowering prices during a recession
+b) Raising prices quickly
+c) Closing small shops
+d) Reducing a product's size while keeping its price the same
+!d
+= Paragraph 3 defines it.
+
+? Why does the author put the word "fair" in quotation marks in paragraph 3?
+a) To show that it is a technical term
+b) To suggest that customers' sense of a fair price is a feeling, not a fixed fact
+c) To quote a specific economist
+d) To show that the word is misspelled
+!b
+= It marks the word as the customers' own perception.
+
+? The saying "go up like a rocket and come down like a feather" means that prices ______.
+a) rise quickly but fall slowly
+b) rise and fall at the same speed
+c) never fall at all
+d) fall faster than they rise
+!a
+= Rockets go up fast; feathers drift down slowly.
+
+? According to paragraph 4, why might businesses be slow to lower prices when costs fall?
+a) The law forbids lowering prices.
+b) Customers prefer higher prices.
+c) Their costs are still rising.
+d) They want to recover earlier losses and fear they cannot raise prices again later.
+!d
+= Both reasons are given in paragraph 4.
+
+? According to paragraph 5, why are sticky prices important during a recession?
+a) They make goods cheaper for everyone.
+b) They prevent recessions from happening.
+c) Because prices do not fall quickly, falling demand shows up as lost sales and jobs.
+d) They help businesses hire more workers.
+!c
+= The adjustment falls on sales and jobs instead of prices.
+
+? What is the main purpose of the passage?
+a) To argue that businesses should never change prices
+b) To explain why prices often fail to change and why this matters
+c) To teach readers how to open a restaurant
+d) To criticize economics textbooks as useless
+!b
+= It explains the causes of sticky prices and their effect on the economy.
+@endgroup
+
+@passage P-M3-r4 Passages 4A and 4B: Bringing back extinct species
+## Passage 4A
+[1] For most of human history, extinction has been forever. When the last passenger pigeon died in a zoo in 1914, the species was gone, and nothing could be done. Advances in genetics may soon change that. By editing the DNA of living relatives, scientists hope to create animals that closely resemble species we have lost: a woolly mammoth built from the genes of an Asian elephant, or a pigeon that carries the traits of its vanished cousin.
+[2] Critics call this "playing God," but humans have been reshaping nature for thousands of years, usually for the worse. We drove the mammoth's last populations toward extinction with our hunting, and we wiped out the passenger pigeon within a single century. If we have the power to undo some of that damage, it is hard to see why using it would be less responsible than refusing to.
+[3] De-extinction could also benefit living ecosystems. Some scientists argue that large grazing animals like mammoths once kept the Arctic grasslands healthy by trampling snow and knocking down trees, which helped keep the frozen ground cold. Restoring such animals, they suggest, might even slow the thawing of permafrost, which releases greenhouse gases as it melts.
+[4] Finally, the research itself is valuable. The genetic tools developed to revive lost species can be used to protect endangered ones, for example by restoring genetic diversity to small, inbred populations. Even if no mammoth ever walks the tundra again, the effort will have taught us how to save animals that are still with us.
+## Passage 4B
+[1] The idea of seeing a living mammoth is undeniably thrilling. But thrills are not a conservation strategy, and the enthusiasm surrounding de-extinction risks distracting us from a far more urgent task: keeping the species we still have.
+[2] Consider the numbers. Scientists estimate that around a million species are at risk of extinction, many within decades. Every peso or yen spent on recreating a lost animal is money not spent on protecting the habitats that living animals need. A resurrected species, moreover, would need a home. The forests and grasslands that once sustained it may no longer exist, or may now be occupied by farms and cities. An animal brought back into a world that has no place for it would be less a triumph than a curiosity in a zoo.
+[3] There is also a deeper danger. If people come to believe that extinction can be reversed, they may care less about preventing it. Why worry about a disappearing frog or bird if scientists can simply bring it back later? This "moral hazard" could weaken public support for the difficult, unglamorous work of conservation: protecting land, enforcing hunting laws and reducing pollution.
+[4] Finally, we should be honest about what de-extinction would actually produce. An elephant edited to grow thick hair and store fat is not a mammoth; it is a new kind of animal, raised without the herd that would have taught it how to live. We would not be undoing a loss so much as creating something new and calling it by an old name.
+@endpassage
+
+? According to Passage 4A, how do scientists hope to recreate extinct species?
+a) By finding frozen animals and bringing them back to life
+b) By cloning animals from fossils
+c) By breeding animals in zoos
+d) By editing the DNA of the extinct species' living relatives
+!d
+= Paragraph 1 of 4A: editing the DNA of living relatives, such as the Asian elephant.
+
+? How does the author of Passage 4A respond to the charge of "playing God"?
+a) By arguing that humans have long reshaped nature and could now repair some of the damage
+b) By admitting that de-extinction is wrong
+c) By saying that religion has no place in science
+d) By ignoring it entirely
+!a
+= Paragraph 2 of 4A: we caused these extinctions, so undoing the damage is responsible.
+
+? According to Passage 4A, how might mammoths help the environment?
+a) By eating invasive plants in cities
+b) By providing food for endangered predators
+c) By helping to keep Arctic ground frozen, which could slow the release of greenhouse gases
+d) By attracting tourists who fund conservation
+!c
+= Paragraph 3 of 4A: trampling snow and knocking down trees kept the permafrost cold.
+
+? In Passage 4A, paragraph 4, what point does the author make about the research?
+a) It will certainly produce a living mammoth.
+b) Its tools could help protect species that are still alive.
+c) It is too expensive to continue.
+d) It should be kept secret.
+!b
+= The genetic tools can restore diversity to endangered populations.
+
+? What is the main concern of the author of Passage 4B?
+a) De-extinction is scientifically impossible.
+b) Mammoths would be dangerous to humans.
+c) Zoos would become too crowded.
+d) De-extinction may distract from protecting species that still exist.
+!d
+= Paragraph 1 of 4B: it risks "distracting us from a far more urgent task."
+
+? Why does Passage 4B mention that a resurrected species "would need a home"?
+a) To argue that its original habitat may no longer exist
+b) To suggest building more zoos
+c) To praise modern farms
+d) To show that animals can live anywhere
+!a
+= The forests and grasslands it needed may be gone or occupied.
+
+? What does the "moral hazard" described in Passage 4B, paragraph 3, refer to?
+a) The danger that scientists will act dishonestly
+b) The danger of animals escaping from labs
+c) The risk that people will care less about preventing extinction if they believe it can be reversed
+d) The cost of conservation work
+!c
+= "Why worry about a disappearing frog ... if scientists can simply bring it back later?"
+
+? The word "unglamorous" in Passage 4B, paragraph 3, suggests that ordinary conservation work is ______.
+a) exciting and well publicized
+b) important but not exciting or attention-getting
+c) illegal
+d) easy
+!b
+= Protecting land and enforcing laws lack the excitement of a mammoth.
+
+? In Passage 4B, paragraph 4, what is the author's point about an edited elephant?
+a) It would be a new animal given an old name, not a real return of the lost species.
+b) It would be a true mammoth.
+c) It would be healthier than a mammoth.
+d) It would quickly learn mammoth behavior.
+!a
+= "Creating something new and calling it by an old name."
+
+? Which statement would the authors of both passages most likely accept?
+a) De-extinction should be banned immediately.
+b) Mammoths will soon live in the Arctic again.
+c) Human activity has contributed to the loss of species.
+d) Conservation funding is unlimited.
+!c
+= 4A says humans drove mammoths and pigeons to extinction; 4B is concerned with species being lost now.
+
+? How do the two passages differ in their view of the genetic tools?
+a) 4A sees them as useful even for living species; 4B worries the effort draws attention and money away from conservation.
+b) Both reject the tools completely.
+c) 4A thinks the tools are dangerous; 4B thinks they are harmless.
+d) Neither passage mentions any benefit of the research.
+!a
+= 4A, paragraph 4 praises the tools; 4B focuses on the costs and the distraction.
+
+? How would the author of Passage 4B most likely respond to Passage 4A's argument about permafrost?
+a) By agreeing that mammoths are the best solution to climate change
+b) By saying that the Arctic is not important
+c) By claiming that permafrost does not exist
+d) By arguing that the money would do more good protecting existing habitats
+!d
+= 4B's central concern is spending money on lost species instead of living ones.
+
+? The tone of Passage 4B can best be described as ______.
+a) excited and optimistic
+b) cautious and skeptical
+c) angry and insulting
+d) humorous and playful
+!b
+= It admits the idea is "thrilling" but raises careful objections.
+
+? Which best describes the relationship between the two passages?
+a) 4B provides additional examples to support 4A.
+b) 4A argues for de-extinction, while 4B raises objections to it.
+c) Both passages argue against de-extinction.
+d) 4A is a scientific report, while 4B is a short story.
+!b
+= They take opposite positions on the same question.
+@endgroup
+
+@passage P-M3-r5 Passage 5: Japan's Empty Houses
+[1] In the hills outside many Japanese towns, the houses are still standing, but no one lives in them. Their gardens are overgrown, their paper screens torn, their mailboxes stuffed with years of advertisements. Japan has a word for such places: akiya, or "empty houses." According to a national survey in 2023, there were about nine million of them, roughly one in every seven homes in the country.
+[2] The causes are easy to name and hard to solve. Japan's population has been shrinking for more than a decade, and young people have steadily moved from the countryside to large cities such as Tokyo and Osaka. When elderly owners die, their children, who often live hundreds of kilometers away, may have little use for a rural house. Selling it can be difficult, since buyers are few, and tearing it down costs money. In some cases, tax rules have even made it cheaper to keep an empty house standing than to replace it with an empty lot.
+[3] Abandoned houses are more than an eyesore. Neglected buildings can collapse in earthquakes, attract pests and lower the value of neighboring properties. Some towns have begun to fine owners who leave dangerous houses unrepaired, while national rules introduced in recent years allow local governments to demolish the worst cases.
+[4] At the same time, a growing number of people see the akiya not as a problem but as an opportunity. Many towns run "akiya banks," online listings that match empty houses with new owners, sometimes for only a token price. Young families priced out of Tokyo have bought old farmhouses and turned them into homes, cafés and guesthouses. A few foreign buyers, drawn by stories of houses selling for the price of a used car, have joined them.
+[5] Not every story has a happy ending. Cheap houses often come with expensive repairs, and some newcomers have discovered that rural life, with its few jobs and long winters, is harder than they imagined. Still, in towns where young residents have arrived, the change can be striking: a school that was about to close stays open, a shuttered shop reopens, and a street that had gone quiet comes back to life.
+@endpassage
+
+? What are akiya, according to the passage?
+a) Traditional Japanese gardens
+b) Paper screens
+c) Empty houses
+d) Rural schools
+!c
+= Paragraph 1: akiya means "empty houses."
+
+? According to the 2023 survey mentioned in paragraph 1, about what share of Japan's homes were empty?
+a) One in every two
+b) One in every twenty
+c) One in every hundred
+d) One in every seven
+!d
+= "Roughly one in every seven homes."
+
+? Which is NOT given in paragraph 2 as a cause of the akiya problem?
+a) A shrinking population
+b) Young people moving to big cities
+c) Earthquakes destroying rural towns
+d) Heirs who live far away and have little use for the houses
+!c
+= Earthquakes appear in paragraph 3 as a danger of empty houses, not as a cause.
+
+? Why might it be "cheaper to keep an empty house standing than to replace it with an empty lot"?
+a) Because of certain tax rules
+b) Because empty lots are illegal
+c) Because houses earn rent
+d) Because demolition is free
+!a
+= Paragraph 2 says tax rules have sometimes made this true.
+
+? What does the word "eyesore" in paragraph 3 mean?
+a) A medical condition
+b) A tourist attraction
+c) A type of house
+d) Something ugly to look at
+!d
+= An eyesore is something unpleasant to see.
+
+? According to paragraph 3, how have authorities responded to dangerous empty houses?
+a) By ignoring them
+b) By fining owners and allowing local governments to demolish the worst cases
+c) By turning them all into museums
+d) By banning all sales of rural houses
+!b
+= Both responses are described in paragraph 3.
+
+? What is an "akiya bank"?
+a) A bank that lends money to farmers
+b) A government office that collects taxes
+c) An online listing that matches empty houses with new owners
+d) A shop that sells used furniture
+!c
+= Paragraph 4 defines it.
+
+? Why does the author mention houses "selling for the price of a used car"?
+a) To explain why some foreign buyers became interested
+b) To show that cars are expensive in Japan
+c) To argue that the houses are worthless
+d) To describe the Japanese car industry
+!a
+= Such stories have drawn some foreign buyers.
+
+? The first sentence of paragraph 5 ("Not every story has a happy ending") serves mainly to ______.
+a) conclude that the akiya program has failed
+b) describe the history of rural Japan
+c) criticize foreign buyers
+d) introduce the drawbacks and difficulties of buying an akiya
+!d
+= It turns to the costly repairs and hard rural life.
+
+? Which statement best summarizes the passage?
+a) Japan's empty houses are a serious problem, but some see them as a chance to revive rural towns.
+b) Japan should demolish all of its empty houses.
+c) Foreign buyers are solving Japan's housing problem.
+d) Rural Japan is the best place for young families to live.
+!a
+= The passage covers the causes and dangers of akiya and the opportunities they offer.
+@endgroup
+
+@passage P-M3-r6 Passage 6: Translating My Mother's Letters
+[1] My mother wrote to her sister in Cebu every month for twenty-two years. She wrote in Cebuano, on thin blue airmail paper, and she never let me read the letters. I grew up in Yokohama speaking Japanese at school and English at home, and the Cebuano I knew was the Cebuano of scolding and endearments: a handful of words for "eat," "hurry," "sleep" and "my darling." The letters belonged to a language, and a self, that my mother kept just out of my reach.
+[2] When my aunt died last year, her children sent me a box. Inside were the letters, every one of them, tied in bundles with rubber bands that crumbled when I touched them. I decided, somewhat recklessly, that I would translate them.
+[3] I quickly learned that a dictionary is a poor guide to a person. The words themselves were not difficult; my mother wrote simply, about prices, weather, my school marks and the health of relatives I had never met. What was difficult was everything around the words. Why did she write "it is cold here" in nearly every winter letter, long after the cold could have been news? Why did a sentence about my piano recital end with a word I could only translate as "anyway," followed by a long blank space?
+[4] My aunt's replies, which my cousins had kept, helped me read between the lines. "It is cold here," I came to understand, was not a weather report. It was the closest my mother would come to saying that she was lonely, and my aunt always answered it the same way: with news of a family gathering, as if to fill a seat at the table. The "anyway" after my recital, I eventually realized, followed my mother's mention that my father had not attended.
+[5] I have finished the translation now, but I am not sure it is finished. Every translation, I have come to believe, is an argument about what the original meant, and I am arguing with someone who can no longer answer. Still, I would rather have the argument than the silence. For twenty-two years my mother wrote in a language I could not read. Now, slowly and imperfectly, I am learning to answer her.
+@endpassage
+
+? Why couldn't the author read the letters as a child?
+a) They were lost in the mail.
+b) Her aunt kept them hidden.
+c) They were written in a language she did not know well, and her mother kept them private.
+d) They were written in code.
+!c
+= She knew only a little Cebuano, and her mother "never let me read the letters."
+
+? In paragraph 1, what does the author mean by saying the letters "belonged to a language, and a self" that her mother kept out of reach?
+a) Her mother was writing a novel.
+b) Her mother used a false name.
+c) The letters were addressed to the author.
+d) The letters showed a side of her mother that the author did not know.
+!d
+= The letters held a part of her mother's identity hidden from her daughter.
+
+? The word "recklessly" in paragraph 2 suggests that the author ______.
+a) knew the task would be easy
+b) began the translation without fully realizing how hard it would be
+c) wanted to destroy the letters
+d) was ordered to translate them
+!b
+= She decided "somewhat recklessly," before understanding the difficulty.
+
+? What does the author mean by "a dictionary is a poor guide to a person"?
+a) Dictionaries are full of errors.
+b) Knowing the words is not enough to understand what someone really meant.
+c) Her mother used slang that dictionaries do not include.
+d) Dictionaries are too expensive.
+!b
+= The hard part was "everything around the words."
+
+? According to paragraph 4, what did "it is cold here" really express?
+a) A complaint about the weather in Yokohama
+b) A request for warm clothes
+c) The mother's plan to return to Cebu
+d) The mother's loneliness
+!d
+= It was "the closest my mother would come to saying that she was lonely."
+
+? How did the aunt usually respond to "it is cold here"?
+a) By sending money
+b) By asking about the weather
+c) With news of a family gathering, as if to include the mother
+d) By not responding at all
+!c
+= She shared news of a family gathering, "as if to fill a seat at the table."
+
+? What can be inferred from the "anyway" that followed the mention of the piano recital?
+a) The mother was disappointed or hurt that the father had not attended.
+b) The mother did not care about the recital.
+c) The recital was cancelled.
+d) The author performed poorly.
+!a
+= The word and the blank space followed the note that the father was absent.
+
+? What does the author mean by calling every translation "an argument about what the original meant"?
+a) Translators often disagree loudly.
+b) Translating requires interpreting meaning, which can always be questioned.
+c) Translations are usually wrong.
+d) Her cousins disagreed with her translation.
+!b
+= A translation is one reading of the original that others could dispute.
+
+? What does the last sentence, "Now, slowly and imperfectly, I am learning to answer her," suggest?
+a) The author is writing letters to her aunt.
+b) The author is studying Japanese.
+c) Through translating, the author is finally connecting with her mother's hidden feelings.
+d) The author's mother is still alive and writing.
+!c
+= Translating lets her respond, in a sense, to the letters she could never read.
+
+? Which word best describes the tone of the passage?
+a) Reflective
+b) Angry
+c) Comic
+d) Indifferent
+!a
+= The author thoughtfully considers language, memory and her mother.
+@endgroup
+
+@passage P-M3-r7 Passage 7: from A Scandal in Bohemia, by Arthur Conan Doyle (1891)
+> In this opening, Dr. Watson describes his friend, the detective Sherlock Holmes.
+[1] To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler. All emotions, and that one particularly, were abhorrent to his cold, precise but admirably balanced mind. He was, I take it, the most perfect reasoning and observing machine that the world has seen, but as a lover he would have placed himself in a false position. He never spoke of the softer passions, save with a gibe and a sneer. They were admirable things for the observer—excellent for drawing the veil from men's motives and actions. But for the trained reasoner to admit such intrusions into his own delicate and finely adjusted temperament was to introduce a distracting factor which might throw a doubt upon all his mental results. Grit in a sensitive instrument, or a crack in one of his own high-power lenses, would not be more disturbing than a strong emotion in a nature such as his. And yet there was but one woman to him, and that woman was the late Irene Adler, of dubious and questionable memory.
+@endpassage
+
+? What does Holmes call Irene Adler?
+a) "The lady"
+b) "My dear"
+c) "The detective"
+d) "The woman"
+!d
+= "To Sherlock Holmes she is always the woman."
+
+? What does the word "eclipses" most nearly mean in the sentence "she eclipses and predominates the whole of her sex"?
+a) Hides from
+b) Surpasses and outshines
+c) Darkens the sky
+d) Imitates
+!b
+= She stands above all other women in his eyes.
+
+? According to Watson, why did Holmes avoid emotions such as love?
+a) Emotions would disturb his precise reasoning.
+b) He had been hurt in the past.
+c) He was too busy with cases.
+d) He did not know any women.
+!a
+= Emotion would be "a distracting factor which might throw a doubt upon all his mental results."
+
+? Watson calls Holmes "the most perfect reasoning and observing machine." This description emphasizes Holmes's ______.
+a) physical strength
+b) wealth
+c) logical, unemotional mind
+d) kindness to friends
+!c
+= A machine reasons without feeling.
+
+? What does Watson mean by saying that as a lover Holmes "would have placed himself in a false position"?
+a) Holmes would have been dishonest.
+b) Holmes would have lost his job.
+c) Holmes was secretly married.
+d) Love would not have suited Holmes's nature.
+!d
+= A romantic role would be wrong for someone like him.
+
+? According to the passage, how were emotions useful to Holmes?
+a) They helped him relax.
+b) Observing them in others helped him uncover people's motives.
+c) They made him a better musician.
+d) They were never useful to him.
+!b
+= They were "excellent for drawing the veil from men's motives and actions."
+
+? Watson compares a strong emotion in Holmes to "grit in a sensitive instrument." What does this comparison suggest?
+a) Emotion would interfere with Holmes's mind the way grit damages a delicate tool.
+b) Holmes was physically fragile.
+c) Holmes collected scientific instruments.
+d) Holmes was often ill.
+!a
+= Grit or a cracked lens spoils a precise instrument, as emotion would spoil his reasoning.
+
+? The word "gibe" most nearly means ______.
+a) a compliment
+b) a question
+c) a sigh
+d) a mocking remark
+!d
+= He spoke of the softer passions only "with a gibe and a sneer."
+
+? What is surprising about the final sentence of the passage?
+a) Holmes finally falls in love and marries.
+b) Watson admits he dislikes Holmes.
+c) Despite avoiding emotion, Holmes still regarded one woman as unique.
+d) Irene Adler is revealed to be a detective.
+!c
+= After stressing Holmes's coldness, Watson says "there was but one woman to him."
+
+? What is the main purpose of this opening paragraph?
+a) To describe Holmes's character and introduce the importance of Irene Adler
+b) To explain how to solve crimes
+c) To describe Watson's medical career
+d) To criticize Holmes for being unkind
+!a
+= It sets out Holmes's cold, logical nature and singles out Irene Adler.
+@endgroup
+
+@passage P-M3-r8 Passage 8: Sonnet 116, by William Shakespeare (1609)
+| [1] Let me not to the marriage of true minds
+| [2] Admit impediments. Love is not love
+| [3] Which alters when it alteration finds,
+| [4] Or bends with the remover to remove:
+| [5] O no! it is an ever-fixed mark
+| [6] That looks on tempests and is never shaken;
+| [7] It is the star to every wandering bark,
+| [8] Whose worth's unknown, although his height be taken.
+| [9] Love's not Time's fool, though rosy lips and cheeks
+| [10] Within his bending sickle's compass come;
+| [11] Love alters not with his brief hours and weeks,
+| [12] But bears it out even to the edge of doom.
+| [13] If this be error and upon me proved,
+| [14] I never writ, nor no man ever loved.
+@endpassage
+
+? What does "impediments" in line 2 most nearly mean?
+a) Promises
+b) Guests
+c) Obstacles
+d) Gifts
+!c
+= An impediment is something that blocks or prevents; the line echoes the marriage service.
+
+? According to lines 2 to 4, what is NOT true love?
+a) Love that stays the same through every change
+b) Love that changes when circumstances change
+c) Love between friends
+d) Love that is expressed in poems
+!b
+= "Love is not love / Which alters when it alteration finds."
+
+? In lines 5 to 6, love is compared to ______.
+a) a storm at sea
+b) a ship lost at sea
+c) a clock
+d) a fixed landmark that is never shaken by storms
+!d
+= "An ever-fixed mark / That looks on tempests and is never shaken."
+
+? In line 7, the "wandering bark" is ______.
+a) a dog
+b) a ship that has lost its way
+c) a tree
+d) a traveler on land
+!b
+= A bark is a ship; sailors steered by the stars.
+
+? What does line 8 suggest about love, the guiding "star"?
+a) Its value cannot be fully measured, even if its position can be.
+b) It is easy to find.
+c) It is worth very little.
+d) It disappears at night.
+!a
+= Sailors could measure a star's height, but its true worth remains unknown.
+
+? In lines 9 to 10, Time is pictured as a figure with a "bending sickle." What does this image suggest?
+a) Time is a gentle farmer.
+b) Time stops for lovers.
+c) Time protects rosy cheeks.
+d) Time cuts down youth and beauty.
+!d
+= Rosy lips and cheeks come within the sickle's reach: time destroys youthful beauty.
+
+? What does "Love's not Time's fool" (line 9) mean?
+a) Love is foolish.
+b) Time makes fun of lovers.
+c) Love is not controlled or destroyed by time.
+d) Love lasts only a short time.
+!c
+= Beauty fades, but love does not change with time.
+
+? The phrase "even to the edge of doom" in line 12 means ______.
+a) until the end of time or death
+b) until the next morning
+c) until the lovers quarrel
+d) until the poem ends
+!a
+= Love endures to the very end, Doomsday.
+
+? What is the speaker's purpose in the final couplet (lines 13 to 14)?
+a) To admit that he may be wrong about love
+b) To express total confidence in his definition of love
+c) To say that he has never loved anyone
+d) To apologize for writing the poem
+!b
+= If he were wrong, he never wrote and no one ever loved, which is obviously false, so he must be right.
+
+? Which statement best expresses the theme of the sonnet?
+a) Love fades as people grow old.
+b) Sailors should rely on the stars.
+c) True love is constant and does not change with time or circumstance.
+d) Marriage is always difficult.
+!c
+= Every image (fixed mark, guiding star, defying Time) shows love as unchanging.
+@endgroup
+
+# ===================== Section 7: Abstract reasoning =====================
+@section abstract | Abstract reasoning | 600
+@gen A 15 4203
+
+# ===================== Section 8: Numerical ability =====================
+@section numerical | Numerical ability | 900
+? The mean of 8 numbers is 15. When one number, 29, is removed, what is the mean of the remaining numbers?
+a) 13
+b) 14
+c) 12
+d) 15
+!a
+= The total is 120; 120 − 29 = 91; 91 ÷ 7 = 13.
+
+? Your average on five tests is 83. What must you score on the sixth test to raise your average to 85?
+a) 90
+b) 92
+c) 87
+d) 95
+!d
+= You need 6 × 85 = 510 and have 5 × 83 = 415, so 95.
+
+? Three coins are tossed. What is the probability of getting at least one head?
+a) 1/8
 b) 3/8
-c) 5/8
-d) 1/3
-!b
-= 3 white out of 8 marbles.
-
-@section numerical | Numerical ability | 350
-@gen N 8 4101
-@gen S 6 4102
-
-@section logic | Logical reasoning | 480
-? All engineers are good at math. Some artists are engineers. Which must be true?
-a) All artists are good at math.
-b) Some artists are good at math.
-c) All people good at math are engineers.
-d) No artist is good at math.
-!b
-= The artists who are engineers must be good at math.
-
-? No birds are mammals. Some pets are birds. Which must be true?
-a) No pets are mammals.
-b) Some pets are not mammals.
-c) All pets are birds.
-d) Some birds are mammals.
-!b
-= The pets that are birds cannot be mammals.
-
-? Which statement is logically equivalent to "If you study, you will pass"?
-a) If you pass, you studied.
-b) If you do not study, you will not pass.
-c) If you do not pass, you did not study.
-d) You will pass only if you study.
+c) 7/8
+d) 1/2
 !c
-= The contrapositive is always equivalent. "If you pass, you studied" and "You will pass only if you study" are the converse; "If you do not study, you will not pass" is the inverse.
+= The only outcome with no heads is TTT (1/8), so 1 − 1/8 = 7/8.
 
-? Either the lamp is broken or the outlet has no power. The lamp is not broken. Which must be true?
-a) The lamp is broken.
-b) The outlet has no power.
-c) Both are working.
-d) Nothing can be concluded.
+? A train leaves at 8:40 AM and travels 210 km at 70 km/h. When does it arrive?
+a) 11:10 AM
+b) 11:40 AM
+c) 12:00 noon
+d) 10:40 AM
 !b
-= One of the two must be true, and it is not the lamp.
+= 210 ÷ 70 = 3 hours after 8:40 AM.
 
-? Four books stand on a shelf. Science is to the left of Math. English is to the right of Math. History is immediately between Science and Math. Which book is third from the left?
-a) Science
-b) History
-c) Math
-d) English
+? A father is three times as old as his son. In 12 years, he will be twice as old as his son. How old is the son now?
+a) 12
+b) 10
+c) 14
+d) 16
+!a
+= 3s + 12 = 2(s + 12), so s = 12.
+
+? A can finish a job in 6 days, B in 9 days and C in 18 days. How long will it take all three working together?
+a) 4 days
+b) 3 days
+c) 2 days
+d) 5 days
+!b
+= 1/6 + 1/9 + 1/18 = 6/18 = 1/3 of the job per day.
+
+? A price is increased by 25%, and then the new price is decreased by 20%. What is the overall change?
+a) A 5% increase
+b) A 5% decrease
+c) A 1% decrease
+d) No change
+!d
+= 1.25 × 0.80 = 1.00, so the price is back where it started.
+
+? 12 liters of a 25% alcohol solution are mixed with 8 liters of a 40% solution. What is the concentration of the mixture?
+a) 32.5%
+b) 30%
+c) 31%
+d) 34%
 !c
-= Science, History, Math, English.
+= Alcohol: 3 + 3.2 = 6.2 liters in 20 liters, which is 31%. (32.5% just averages the two percentages.)
 
-? Introducing a woman, Ken says, "She is the wife of my father's only son." How is the woman related to Ken?
-a) His mother
-b) His sister
-c) His wife
-d) His aunt
+? 80,000 pesos is invested at 5% interest compounded yearly. How much is it worth after 2 years?
+a) 88,000 pesos
+b) 88,200 pesos
+c) 88,400 pesos
+d) 84,000 pesos
+!b
+= 80,000 × 1.05² = 88,200. (88,000 is simple interest.)
+
+? Of 50 students, 28 take Japanese, 20 take Spanish and 9 take both. How many take only Japanese?
+a) 19
+b) 28
+c) 11
+d) 9
+!a
+= 28 − 9 = 19.
+
+? Quizzes count 40% of a grade and the final exam counts 60%. A student averages 90 on quizzes and scores 80 on the exam. What is her grade?
+a) 85
+b) 86
+c) 82
+d) 84
+!d
+= 0.4(90) + 0.6(80) = 36 + 48 = 84.
+
+? After a 25% discount, a jacket costs 1,500 pesos. What was its original price?
+a) 1,875 pesos
+b) 1,800 pesos
+c) 2,000 pesos
+d) 2,250 pesos
 !c
-= Ken's father's only son is Ken himself, so she is Ken's wife.
+= 1,500 is 75% of the original: 1,500 ÷ 0.75 = 2,000. (1,875 adds 25% to 1,500.)
 
-? In a code, ROSE is written SPTF. How is LILY written?
-a) MJMZ
-b) KHKX
-c) MJMY
-d) MKMZ
+? Two dice are rolled. What is the probability that the sum is 7?
+a) 1/6
+b) 1/12
+c) 7/36
+d) 1/9
 !a
-= Each letter moves forward one place: L to M, I to J, L to M, Y to Z.
+= Six of the 36 outcomes give 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1).
 
-? What is the smaller angle between the hour and minute hands of a clock at 3:30?
-a) 60°
-b) 75°
-c) 90°
-d) 105°
+? Car A leaves a town at 60 km/h. One hour later, Car B leaves the same town on the same road at 90 km/h. How long after Car B leaves does it catch up with Car A?
+a) 1.5 hours
+b) 2 hours
+c) 3 hours
+d) 1 hour
 !b
-= The minute hand is at 180°; the hour hand is halfway from 3 to 4, at 105°. 180 - 105 = 75°.
+= Car A is 60 km ahead; B gains 30 km/h, so it takes 2 hours.
 
-@section abstract | Abstract reasoning | 480
-@gen A 12 4103
-
-@section gk | General knowledge | 480
-? In pre-colonial society, the lowest social class, made up of dependents and servants, was the
-a) maharlika
-b) timawa
-c) alipin
-d) datu
+? A tap fills a tank in 3 hours, and a drain empties it in 5 hours. If both are open, how long does it take to fill the empty tank?
+a) 8 hours
+b) 2 hours
+c) 7.5 hours
+d) 1.875 hours
 !c
-= The alipin served the datu and the higher classes.
+= Net rate: 1/3 − 1/5 = 2/15 tank per hour, so 7.5 hours.
 
-? Islam reached the southern Philippines mainly through
-a) Spanish friars
-b) Arab and Malay traders and missionaries
-c) Chinese emperors
-d) Portuguese sailors
-!b
-= It arrived in the 14th century through traders and missionaries from the Malay world and beyond.
+? A town of 50,000 people grows by 4% each year. What is its population after 2 years?
+a) 54,000
+b) 52,000
+c) 54,160
+d) 54,080
+!d
+= 50,000 × 1.04² = 54,080.
 
-? Diego Silang led a revolt against Spain in which region?
-a) Bohol
-b) Ilocos
-c) Cavite
-d) Pampanga
-!b
-= Ilocos, in 1762 to 1763; his wife Gabriela continued the fight after his death.
+? How much pure water must be added to 30 liters of a 60% syrup solution to make it 45%?
+a) 10 liters
+b) 15 liters
+c) 5 liters
+d) 20 liters
+!a
+= The syrup stays 18 liters: 18 = 0.45(30 + w), so w = 10.
 
-? Who founded La Liga Filipina in 1892?
-a) Andres Bonifacio
-b) Jose Rizal
-c) Marcelo H. del Pilar
-d) Apolinario Mabini
-!b
-= Rizal founded it on July 3, 1892, shortly before his exile to Dapitan.
-
-? The Cry of Pugad Lawin in August 1896 marked
-a) the end of Spanish rule
-b) the start of the Philippine Revolution
-c) the founding of the Katipunan
-d) the signing of the Treaty of Paris
-!b
-= Katipuneros tore up their cedulas (tax certificates) to signal the start of the revolt.
-
-? Under the Pact of Biak-na-Bato (1897), Aguinaldo agreed to
-a) surrender to the Americans
-b) go into exile in Hong Kong in exchange for payment and promised reforms
-c) declare independence
-d) join the Spanish army
-!b
-= It was a truce; Aguinaldo and other leaders went to Hong Kong.
-
-? In what year did the Philippine-American War begin?
-a) 1896
-b) 1898
-c) 1899
-d) 1902
+? 1,200 pesos is divided in the ratio 2 : 3 : 5. What is the largest share?
+a) 500 pesos
+b) 360 pesos
+c) 600 pesos
+d) 240 pesos
 !c
-= Fighting broke out on February 4, 1899.
+= 10 parts = 1,200, so the largest (5 parts) is 600.
 
-? The Jones Law of 1916 is known for
-a) granting immediate independence
-b) promising independence once a stable government was established and creating an elected Senate
-c) creating the Commonwealth
-d) declaring martial law
+? A merchant buys a bag for 800 pesos and sells it for 1,000 pesos. What is the profit as a percent of the cost?
+a) 20%
+b) 200%
+c) 80%
+d) 25%
+!d
+= Profit 200 ÷ cost 800 = 25%. (20% divides by the selling price.)
+
+? The sum of three consecutive odd integers is 57. What is the largest?
+a) 19
+b) 21
+c) 23
+d) 17
 !b
-= It replaced the appointed Philippine Commission with an elected Senate.
+= n + (n + 2) + (n + 4) = 57, so n = 17 and the largest is 21.
 
-? Who was vice president of the Commonwealth under Manuel L. Quezon?
-a) Manuel Roxas
-b) Sergio Osmena
-c) Jose P. Laurel
-d) Elpidio Quirino
-!b
-= Sergio Osmena became president when Quezon died in 1944.
-
-? The Battle of Manila in February and March 1945 was fought between
-a) Spanish and Filipino forces
-b) American and Filipino forces and Japanese forces
-c) British and Spanish forces
-d) Filipino and Chinese forces
-!b
-= The month-long battle destroyed much of the city and killed about 100,000 civilians.
-
-? Japan and the Philippines restored diplomatic relations in 1956 after signing
-a) a reparations agreement
-b) a free trade agreement
-c) a military alliance
-d) the Treaty of Paris
+? With a tailwind, a plane flies 1,200 km in 2 hours. Against the same wind, it takes 3 hours. What is the speed of the wind?
+a) 100 km/h
+b) 200 km/h
+c) 500 km/h
+d) 50 km/h
 !a
-= The 1956 reparations agreement opened the way to normal relations.
+= With the wind: 600 km/h; against: 400 km/h. The wind is half the difference: 100 km/h.
 
-? President Ramon Magsaysay died in 1957 in
-a) a plane crash in Cebu
-b) a typhoon in Leyte
-c) an assassination in Manila
-d) a car accident in Baguio
-!a
-= His plane crashed on Mount Manunggal, Cebu, in March 1957.
+? How many different committees of 3 can be chosen from 7 people?
+a) 210
+b) 21
+c) 343
+d) 35
+!d
+= Order does not matter: 7 × 6 × 5 ÷ 6 = 35. (210 counts orders.)
 
-? Which office investigates and prosecutes government officials accused of wrongdoing?
-a) Office of the Ombudsman
-b) Commission on Elections
-c) Department of Tourism
-d) Senate President
-!a
-= The Ombudsman, created by the 1987 Constitution.
+? Fifteen workers can finish a project in 12 days. After 4 days, 5 workers leave. How many days does the whole project take?
+a) 18
+b) 14
+c) 16
+d) 20
+!c
+= The job is 180 worker-days. In 4 days, 60 are done; 10 workers finish the remaining 120 in 12 days. Total: 16.
 
-? The Chocolate Hills are in which province?
-a) Bohol
-b) Cebu
-c) Leyte
-d) Negros Oriental
-!a
-= Bohol. The hills turn brown in the dry season.
-
-? Vigan, a UNESCO World Heritage city, is in which province?
-a) Ilocos Norte
-b) Ilocos Sur
-c) La Union
-d) Pangasinan
+? How many different arrangements can be made from the letters of the word LEVEL?
+a) 120
+b) 30
+c) 60
+d) 20
 !b
-= Vigan is the capital of Ilocos Sur.
+= 5! ÷ (2! × 2!) = 120 ÷ 4 = 30, since L and E each appear twice.
 
-? Which is the second-largest island in the Philippines?
-a) Samar
-b) Mindanao
-c) Negros
-d) Palawan
-!b
-= Mindanao, after Luzon.
-
-? The Treaty of Versailles (1919) formally ended which war?
-a) World War I
-b) World War II
-c) The Seven Years' War
-d) The Korean War
+? Two cards are drawn from a standard deck without replacement. What is the probability that both are aces?
+a) 1/221
+b) 1/169
+c) 1/26
+d) 2/13
 !a
-= It ended World War I between the Allies and Germany.
-
-? Newton's first law of motion describes
-a) inertia
-b) gravity between planets
-c) action and reaction
-d) the speed of light
-!a
-= An object stays at rest or in uniform motion unless acted on by a force. Action and reaction is the third law.
-
-? Which country chairs ASEAN in 2027, after the Philippines?
-a) Malaysia
-b) Singapore
-c) Thailand
-d) Indonesia
-!b
-= The Philippines handed the chairship to Singapore at the 49th ASEAN Summit in November 2026.
-
-? What is the motto of Ateneo de Manila University?
-a) Veritas
-b) Lux in Domino
-c) Fides et Ratio
-d) Virtus in Scientia
-!b
-= "Lux in Domino" means "Light in the Lord."
+= 4/52 × 3/51 = 12/2652 = 1/221.
