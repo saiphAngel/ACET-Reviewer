@@ -52,7 +52,7 @@ def parse(paths):
                 code = line.split()[1]
                 curtest = {'code': code, 'sections': []}
                 tests[code] = curtest
-                while i < len(lines) and re.match(r'^(title|essay|intro):', lines[i]):
+                while i < len(lines) and re.match(r'^(title|essay|intro|order):', lines[i]):
                     k, v = lines[i].split(':', 1)
                     curtest[k] = v.strip()
                     i += 1
@@ -87,7 +87,8 @@ def parse(paths):
             if line.startswith('?e '):
                 flush()
                 stem = line[3:].strip()
-                item = {'type': 'err', 'stem': stem, 'opts': ['A', 'B', 'C', 'D', 'No error'], 'passage': passage}
+                parts = 'ABCD' if '{D|' in stem else 'ABC'
+                item = {'type': 'err', 'stem': stem, 'opts': list(parts) + ['No error'], 'passage': passage}
                 continue
             if line.startswith('? '):
                 flush()
@@ -107,7 +108,7 @@ def parse(paths):
             if line.startswith('= ') and item is not None:
                 item['exp'] = line[2:].strip()
                 continue
-            if line.startswith('  ') and item is not None and 'exp' not in item and not item['opts']:
+            if item is not None and 'exp' not in item and not item['opts'] and 'ans' not in item and line.strip() and not line.startswith('#'):
                 item['stem'] += '\n' + line.strip()
                 continue
             if line.strip() == '':
@@ -126,7 +127,7 @@ def check(sets, tests):
         if it['type'] == 'mc' and len(it['opts']) < 2: errs.append('%s#%d few options' % (code, n))
         if it['type'] == 'mc' and it.get('ans', 0) >= len(it['opts']): errs.append('%s#%d answer out of range' % (code, n))
         if it['type'] == 'err':
-            for L in 'ABCD':
+            for L in 'ABCD'[:len(it['opts']) - 1]:
                 if '{%s|' % L not in it['stem']: errs.append('%s#%d missing {%s|' % (code, n, L))
         if it['type'] == 'mc' and len(set(it['opts'])) != len(it['opts']): errs.append('%s#%d duplicate options' % (code, n))
     for code, s in sets.items():
@@ -145,6 +146,12 @@ def check(sets, tests):
 if __name__ == '__main__':
     files = sorted(glob.glob('content/*.txt'))
     sets, tests, passages = parse(files)
+    for t in tests.values():
+        if t.get('order') == 'fixed':
+            for sec in t['sections']:
+                for it in sec['items']: it['fixed'] = True
+    import base64, os
+    figs = {os.path.basename(f)[:-4]: 'data:image/png;base64,' + base64.b64encode(open(f, 'rb').read()).decode() for f in sorted(glob.glob('content/figs/*.png'))}
     errs = check(sets, tests)
     for e in errs: print('ERR', e)
     total = sum(len(s['items']) for s in sets.values()) + sum(len(sec['items']) for t in tests.values() for sec in t['sections'])
@@ -160,5 +167,5 @@ if __name__ == '__main__':
         for it in s['items']:
             if it['type'] == 'mc': cnt[it['ans']] += 1
     print('mc answer positions', dict(cnt))
-    json.dump({'sets': sets, 'tests': tests, 'passages': passages}, open('build/bank.json', 'w'), ensure_ascii=False)
+    json.dump({'sets': sets, 'tests': tests, 'passages': passages, 'figs': figs}, open('build/bank.json', 'w'), ensure_ascii=False)
     if errs: sys.exit(1)

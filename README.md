@@ -8,6 +8,8 @@ A one-page practice app for the Ateneo College Entrance Test (ACET), January 16,
 
 - `index.html`: the finished app, a single file, served by GitHub Pages. `build/ACET_Practice_Center.html` is the same file.
 - `out/`: printable PDF test booklets with answer sheets, plus a separate answer key.
+- `materials/`: the slides and papers used in each tutoring session, listed by date under **Session materials** on the site. To add one, put the PDF here and add a line to `MATERIALS` in `app.html`.
+- Mock exam 1 is the collegeRev ACET Practice Test 1 booklet (275 items, booklet order and answer letters; error identification has three parts with D = No error). A few clear errors in the booklet are corrected and each correction is noted in that item's explanation. Its figures are in `content/figs/`.
 - `content/`: every question, in a compact text format (see the docstring at the top of `parse.py`).
 - `gen.js`: seeded generators for speed math (N), series (S) and abstract figures (A).
 - `app.html`: the app template.

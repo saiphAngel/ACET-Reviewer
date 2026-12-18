@@ -104,6 +104,10 @@ th{font-weight:700;color:var(--mute);font-size:14px}
 .passage{background:var(--card);border-radius:14px;padding:18px 20px;max-height:70vh;overflow:auto}
 .passage h3{font-size:19px;margin-bottom:8px}
 .passage p{margin:0 0 12px;max-width:68ch}
+.passage h4{font-size:17px;margin:16px 0 8px}.passage .verse{line-height:1.7}.passage .pnote,.pp .pnote{font-style:italic;color:var(--mut,#667)}
+.ln{display:inline-block;min-width:2.2em;font-size:12px;color:#8a93a6;font-variant-numeric:tabular-nums;user-select:none}
+.qfig{display:block;max-width:min(100%,380px);max-height:320px;margin:10px 0;border-radius:6px;background:#fff}
+.mat{display:grid;gap:12px}.mat .day{background:var(--card);border-radius:14px;padding:14px 18px}.mat .day h3{font-size:17px;margin:0 0 6px}.mat ul{margin:0;padding-left:20px}.mat li{margin:4px 0}.mat a{color:var(--blue2,#2563eb)}
 .qnum{font:700 14px "Public Sans",sans-serif;color:var(--mute)}
 .stem{font-size:19px;line-height:1.55;margin:6px 0 16px;white-space:pre-line}
 .stem u,.u{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
@@ -191,6 +195,7 @@ svg.fig .fq{font:800 34px Archivo,sans-serif;fill:var(--mute)}
 .po.figs{grid-template-columns:repeat(5,auto);justify-content:start}
 .pp{break-inside:avoid;border:1px solid var(--line);padding:10px 14px;border-radius:8px;margin:8px 0}
 .pp p{margin:0 0 8px}
+.pq .qfig,.pb .qfig{max-width:240px;max-height:200px;margin:6px 0}
 .sheet{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 18px;font-size:13px}
 .sheet div{white-space:nowrap}
 .sheet i{display:inline-block;width:16px;height:16px;border:1.5px solid currentColor;border-radius:50%;margin-left:5px;font-style:normal;font-size:9px;text-align:center;line-height:13px}
@@ -207,7 +212,12 @@ const BANK = /*BANK*/null;
 const $ = s => document.querySelector(s);
 const app = $('#app');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const richStem = s => esc(s).replace(/&lt;u&gt;/g, '<u>').replace(/&lt;\/u&gt;/g, '</u>');
+const FIGS = BANK.figs || {};
+const richStem = s => esc(s).replace(/&lt;(\/?)(u|sup|sub|i|b)&gt;/g, '<$1$2>').replace(/&lt;br&gt;/g, '<br>').replace(/\[\[fig:([\w-]+)\]\]/g, (_, k) => FIGS[k] ? `<img class="qfig" src="${FIGS[k]}" alt="Figure for this item">` : '');
+const passHTML = t => { const out = []; let verse = []; const ln = x => richStem(x).replace(/\[(\d+)\]/g, '<span class="ln">$1</span>');
+  const flush = () => { if (verse.length) { out.push(`<p class="verse">${verse.join('<br>')}</p>`); verse = []; } };
+  t.split(/\n+/).forEach(l => { if (l.startsWith('| ')) { verse.push(ln(l.slice(2))); return; } flush(); if (l.startsWith('## ')) out.push(`<h4>${richStem(l.slice(3))}</h4>`); else if (l.startsWith('> ')) out.push(`<p class="pnote">${richStem(l.slice(2))}</p>`); else out.push(`<p>${ln(l)}</p>`); });
+  flush(); return out.join(''); };
 const errStem = s => esc(s).replace(/\{([A-D])\|([^}]*)\}/g, (_, L, t) => `<span class="u">${t}<sub>${L}</sub></span>`);
 const LET = 'ABCDE';
 const KEY = 'acet.v1.';
@@ -270,6 +280,20 @@ const PLAN = [
   P('2027-01-15', 1, ['30 min of flashcards at most, nothing new; rest, travel, early night', ''])
 ];
 
+// ---------- session materials (PDFs in /materials of the repo) ----------
+const MATBASE = 'https://saiphangel.github.io/ACET-Reviewer/materials/';
+const MATERIALS = [
+  { date: 'December 18', title: 'English Test 2 and General Knowledge', files: [
+    ['English Test 2 (30 items, SAT-style passages)', '2026-12-18_English_Test_2.pdf', 'PDF, 8 pages'],
+    ['English Test 2: answer discussion slides', '2026-12-18_English_Test_2_discussion_slides.pdf', 'Slides, 31'],
+    ['General Knowledge lecture', '2026-12-18_General_Knowledge_lecture.pdf', 'Slides, 27']] },
+  { date: 'December 17', title: 'English Quiz 1 (UPCAT level, 20 minutes)', files: [
+    ['English Quiz 1: quiz slides', '2026-12-17_English_Quiz_1_slides.pdf', 'Slides, 29'],
+    ['English Quiz 1: printable paper', '2026-12-17_English_Quiz_1.pdf', 'PDF, 4 pages']] },
+  { date: 'December 15 and 16', title: 'Session 2: diagnostic review, English and Math', files: [
+    ['Session 2 slides (Dec 15: up to Sentence Completion; Dec 16: the rest)', '2026-12-15_Session_2_Diagnostic_English_Math_slides.pdf', 'Slides, 137']] }
+];
+
 // ---------- helpers ----------
 const todayStr = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
 const parseD = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
@@ -278,7 +302,7 @@ const hash = s => { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0
 const KEEPLAST = /^(None of these|Nothing can be concluded|It cannot be determined|Neither B nor C|Both)/;
 function view(it) { // display order of options
   const n = it.opts.length; const idx = [...Array(n).keys()];
-  if (it.type === 'err' || it.gen || it.type === 'fig' || it.opts.every(o => /^Sentence \d/.test(o))) return idx;
+  if (it.fixed || it.type === 'err' || it.gen || it.type === 'fig' || it.opts.every(o => /^Sentence \d/.test(o))) return idx;
   const fixedFirst = /<u>/.test(it.stem) ? [0] : [];
   const last = idx.filter(i => KEEPLAST.test(it.opts[i]));
   const mid = idx.filter(i => !fixedFirst.includes(i) && !last.includes(i));
@@ -379,6 +403,9 @@ function home(practice) {
     </div>
   </section>
 
+  <section class="sec"><h2>Session materials</h2><p class="lead">The slides and papers we used in each tutoring session. Open them to review a lesson or redo the items.</p>
+  <div class="mat">${MATERIALS.map(d => `<div class="day"><h3>${esc(d.date)} · ${esc(d.title)}</h3><ul>${d.files.map(f => `<li><a href="${MATBASE + f[1]}" target="_blank" rel="noopener">${esc(f[0])}</a> <span class="note">${esc(f[2])}</span></li>`).join('')}</ul></div>`).join('')}</div></section>
+
   <section class="sec"><h2>Full tests</h2><p class="lead">Timed like the real ACET: each section locks when its time is up, then the essay. Take them in the morning, in one sitting.</p>
   <div class="grid">${['DX', 'M1', 'M2', 'M3'].map(c => { const t = BANK.tests[c]; const n = t.sections.reduce((a, s) => a + s.items.length + s.gen.reduce((b, g) => b + g.count, 0), 0); const m = Math.round((t.sections.reduce((a, s) => a + s.time, 0) + 1500) / 60); return tile('test:' + c, [c, t.title], (lastScore(c) || `${n} items · about ${m} min with essay`), 'big'); }).join('')}</div></section>
 
@@ -404,7 +431,7 @@ function home(practice) {
   <div class="grid">${Object.entries(ESSAYS).map(([c, p]) => `<button class="tile" data-a="essay:${c}"><span class="code">${c}</span><span class="t">${esc(p.length > 110 ? p.slice(0, 107) + '...' : p)}</span><span class="s">${(load('essay.' + c, {}).text || '').trim() ? 'Draft saved' : '25 min'}</span></button>`).join('')}</div></section>
 
   <section class="sec"><h2>Score history</h2>${historyHTML()}</section>
-  <p class="note" style="margin-top:30px">Scores, misses and essay drafts are saved in this browser only. Questions are original practice items modeled on reported ACET formats; Ateneo does not publish official sample tests.</p>`;
+  <p class="note" style="margin-top:30px">Scores, misses and essay drafts are saved in this browser only. Mock exam 1 is the collegeRev ACET Practice Test 1 booklet; the other questions are original practice items modeled on reported ACET formats. Ateneo does not publish official sample tests.</p>`;
   app.querySelectorAll('[data-a]').forEach(b => b.onclick = () => startAction(b.dataset.a));
   { const b1 = $('#bin'); if (b1) b1.onclick = loginView; const b2 = $('#bdash'); if (b2) b2.onclick = dashboard; }
   app.querySelectorAll('.tasks input').forEach(c => c.onchange = () => { const d = load('done', {}); if (c.checked) d[c.dataset.k] = 1; else delete d[c.dataset.k]; save('done', d); c.closest('li').classList.toggle('done', c.checked); queue('saveProgress', { task: c.dataset.k, done: c.checked }); });
@@ -461,18 +488,19 @@ function drawQ() {
   const chosen = S.ans[id]; const checked = S.mode === 'practice' && S.checked[id];
   const pas = it.passage ? BANK.passages[it.passage] : null;
   const isErr = it.type === 'err'; const isFig = it.type === 'fig';
-  const stem = isErr ? `<p class="qnum">Choose the underlined part that contains an error, or E if there is none.</p><div class="stem">${errStem(it.stem)}</div>` : `<div class="stem">${richStem(it.stem)}</div>`;
+  const noE = it.opts.length - 1;
+  const stem = isErr ? `<p class="qnum">Choose the underlined part that contains an error, or ${LET[noE]} if there is none.</p><div class="stem">${errStem(it.stem)}</div>` : `<div class="stem">${richStem(it.stem)}</div>`;
   const opts = order.map((oi, pos) => {
     let cls = 'opt'; if (chosen === oi) cls += ' sel';
     if (checked) { if (oi === it.ans) cls += ' right'; else if (chosen === oi) cls += ' wrong'; }
-    const body = isFig ? GEN.svgPanel(it.optFigs[oi], 84) : isErr ? (oi === 4 ? 'No error' : '') : esc(it.opts[oi]);
-    return `<button class="${cls}" data-o="${oi}" aria-label="Choice ${LET[pos]}"><span class="L">${LET[pos]}</span>${isErr ? (oi === 4 ? '<span>No error</span>' : '') : `<span>${body}</span>`}</button>`;
+    const body = isFig ? GEN.svgPanel(it.optFigs[oi], 84) : isErr ? (oi === noE ? 'No error' : '') : richStem(it.opts[oi]);
+    return `<button class="${cls}" data-o="${oi}" aria-label="Choice ${LET[pos]}"><span class="L">${LET[pos]}</span>${isErr ? (oi === noE ? '<span>No error</span>' : '') : `<span>${body}</span>`}</button>`;
   }).join('');
   const pal = sec.items.map((x, i) => { let c = ''; if (S.ans[x] !== undefined) c += ' a'; if (S.flag[x]) c += ' f'; if (i === S.qi) c += ' c'; if (S.mode === 'practice' && S.checked[x]) c += getItem(x).ans === S.ans[x] ? ' ok' : ' no'; return `<button class="${c}" data-q="${i}" aria-label="Question ${i + 1}">${i + 1}</button>`; }).join('');
   app.innerHTML = `<div class="run"><div class="rbar"><div><div class="ti">${esc(S.title)}</div><div class="st">${S.sections.length > 1 ? esc(sec.title) + ' · ' : ''}Question ${S.qi + 1} of ${sec.items.length}</div></div><span class="sp"></span>${S.mode === 'timed' ? `<span class="clock ${S.left <= 60 ? 'low' : ''}" id="clock">${mmss(S.left)}</span><button id="pause">Pause</button>` : ''}<button id="end">${S.sections.length > 1 && S.si < S.sections.length - 1 ? 'End section' : 'Finish'}</button></div>
-  <div class="qwrap ${pas ? 'wp' : ''}">${pas ? `<div class="passage"><h3>${esc(pas.title)}</h3>${pas.text.split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('')}</div>` : ''}
+  <div class="qwrap ${pas ? 'wp' : ''}">${pas ? `<div class="passage"><h3>${esc(pas.title)}</h3>${passHTML(pas.text)}</div>` : ''}
   <div><div class="qnum">${esc(SECNAME[it.section] || '')}</div>${stem}${isFig ? GEN.figHTML(it.fig) : ''}<div class="opts ${isErr ? 'err' : ''} ${isFig ? 'figs' : ''}">${opts}</div>
-  ${checked ? `<div class="exp"><b class="${chosen === it.ans ? 'ok' : 'no'}">${chosen === it.ans ? 'Correct.' : 'Not quite. The answer is ' + LET[order.indexOf(it.ans)] + '.'}</b>${esc(it.exp || '')}</div>` : ''}
+  ${checked ? `<div class="exp"><b class="${chosen === it.ans ? 'ok' : 'no'}">${chosen === it.ans ? 'Correct.' : 'Not quite. The answer is ' + LET[order.indexOf(it.ans)] + '.'}</b>${richStem(it.exp || '')}</div>` : ''}
   <div class="qnav"><button class="btn ghost" id="prev" ${S.qi === 0 ? 'disabled' : ''}>Previous</button>${S.mode === 'practice' && !checked ? `<button class="btn" id="check" ${chosen === undefined ? 'disabled' : ''}>Check</button>` : `<button class="btn" id="next">${S.qi < sec.items.length - 1 ? 'Next' : (S.si < S.sections.length - 1 ? 'End section' : 'Finish')}</button>`}<button class="btn ghost" id="flag">${S.flag[id] ? 'Unflag' : 'Flag for second pass'}</button></div>
   <div class="pal">${pal}</div></div></div></div>`;
   app.querySelectorAll('.opt').forEach(b => b.onclick = () => { if (checked) return; S.ans[id] = +b.dataset.o; drawQ(); });
@@ -524,9 +552,9 @@ function results() {
   <div class="rev"><h3 style="font-size:22px">Review every item</h3>${sess.sections.map(sec => `${sess.sections.length > 1 ? `<h3 style="margin-top:18px">${esc(sec.title)}</h3>` : ''}${sec.items.map((id, i) => { const it = getItem(id); const order = view(it); const yours = sess.ans[id]; const ok = yours === it.ans; const L = x => x === undefined ? 'blank' : LET[order.indexOf(x)];
     const pas = it.passage ? BANK.passages[it.passage] : null;
     const st = it.type === 'err' ? errStem(it.stem) : richStem(it.stem);
-    const ops = it.type === 'fig' ? `<div class="opts figs" style="max-width:600px">${order.map((oi, p) => `<div class="opt ${oi === it.ans ? 'right' : (oi === yours ? 'wrong' : '')}"><span class="L">${LET[p]}</span>${GEN.svgPanel(it.optFigs[oi], 70)}</div>`).join('')}</div>` : it.type === 'err' ? '' : `<ol type="A" style="margin:6px 0">${order.map(oi => `<li class="${oi === it.ans ? 'ok' : (oi === yours ? 'no' : '')}">${esc(it.opts[oi])}</li>`).join('')}</ol>`;
-    return `<details ${ok ? '' : ''}><summary><span class="m ${ok ? 'ok' : 'no'}">${ok ? '✓' : '✗'}</span><span>${i + 1}. ${esc((it.type === 'err' ? it.stem.replace(/\{[A-D]\|([^}]*)\}/g, '$1') : it.stem.replace(/<\/?u>/g, '')).slice(0, 110))}</span></summary>
-    <div style="padding:8px 0 4px 30px">${pas ? `<p class="note">Passage: ${esc(pas.title)}</p>` : ''}<div class="stem" style="font-size:16px">${st}</div>${it.type === 'fig' ? GEN.figHTML(it.fig) : ''}${ops}<p><b>Your answer:</b> ${L(yours)} · <b>Correct:</b> ${L(it.ans)}</p><div class="exp">${esc(it.exp || '')}</div></div></details>`; }).join('')}`).join('')}</div></div>`;
+    const ops = it.type === 'fig' ? `<div class="opts figs" style="max-width:600px">${order.map((oi, p) => `<div class="opt ${oi === it.ans ? 'right' : (oi === yours ? 'wrong' : '')}"><span class="L">${LET[p]}</span>${GEN.svgPanel(it.optFigs[oi], 70)}</div>`).join('')}</div>` : it.type === 'err' ? '' : `<ol type="A" style="margin:6px 0">${order.map(oi => `<li class="${oi === it.ans ? 'ok' : (oi === yours ? 'no' : '')}">${richStem(it.opts[oi])}</li>`).join('')}</ol>`;
+    return `<details ${ok ? '' : ''}><summary><span class="m ${ok ? 'ok' : 'no'}">${ok ? '✓' : '✗'}</span><span>${i + 1}. ${esc((it.type === 'err' ? it.stem.replace(/\{[A-D]\|([^}]*)\}/g, '$1') : it.stem.replace(/<\/?(u|sup|sub|i|b)>|\[\[fig:[^\]]*\]\]/g, '')).slice(0, 110))}</span></summary>
+    <div style="padding:8px 0 4px 30px">${pas ? `<p class="note">Passage: ${esc(pas.title)}</p>` : ''}<div class="stem" style="font-size:16px">${st}</div>${it.type === 'fig' ? GEN.figHTML(it.fig) : ''}${ops}<p><b>Your answer:</b> ${L(yours)} · <b>Correct:</b> ${L(it.ans)}</p><div class="exp">${richStem(it.exp || '')}</div></div></details>`; }).join('')}`).join('')}</div></div>`;
   $('#home').onclick = home; const e = $('#ess'); if (e) e.onclick = () => openEssay(essay);
   window.scrollTo(0, 0);
 }
@@ -568,9 +596,9 @@ function printView(kind, code) {
   }
   let lastP = null;
   app.innerHTML = `<div class="pb"><h1>${esc(t.title)}</h1><p>${esc(t.intro)} No calculators. Shade answers on the answer sheet.</p>${secs.map(sec => `<h2>${esc(sec.title)} · ${sec.ids.length} items · ${Math.round(sec.time / 60)} minutes</h2>${sec.ids.map(id => { n++; const it = getItem(id); const order = view(it); let pre = '';
-    if (it.passage && it.passage !== lastP) { const p = BANK.passages[it.passage]; pre = `<div class="pp"><b>${esc(p.title)}</b>${p.text.split(/\n+/).map(x => `<p>${esc(x)}</p>`).join('')}</div>`; } lastP = it.passage;
-    const st = it.type === 'err' ? errStem(it.stem) + '<br><span class="note">(A) (B) (C) (D) (E) No error</span>' : richStem(it.stem);
-    const ops = it.type === 'err' ? '' : it.type === 'fig' ? `<div class="po figs">${order.map((oi, p) => `<div><b>${LET[p]}</b> ${GEN.svgPanel(it.optFigs[oi], 64)}</div>`).join('')}</div>` : `<div class="po">${order.map((oi, p) => `<div>(${LET[p]}) ${esc(it.opts[oi])}</div>`).join('')}</div>`;
+    if (it.passage && it.passage !== lastP) { const p = BANK.passages[it.passage]; pre = `<div class="pp"><b>${esc(p.title)}</b>${passHTML(p.text)}</div>`; } lastP = it.passage;
+    const st = it.type === 'err' ? errStem(it.stem) + `<br><span class="note">${it.opts.map((_, j) => `(${LET[j]})`).join(' ')} No error</span>` : richStem(it.stem);
+    const ops = it.type === 'err' ? '' : it.type === 'fig' ? `<div class="po figs">${order.map((oi, p) => `<div><b>${LET[p]}</b> ${GEN.svgPanel(it.optFigs[oi], 64)}</div>`).join('')}</div>` : `<div class="po">${order.map((oi, p) => `<div>(${LET[p]}) ${richStem(it.opts[oi])}</div>`).join('')}</div>`;
     return `${pre}<div class="pq"><div class="stem"><b>${n}.</b> ${st}</div>${it.type === 'fig' ? GEN.figHTML(it.fig) : ''}${ops}</div>`; }).join('')}`).join('')}<h2>Essay · 25 minutes</h2><p class="stem">${esc(t.essay)}</p></div>`;
 }
 

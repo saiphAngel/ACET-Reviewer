@@ -1,666 +1,2375 @@
 @test M1
-title: Mock exam 1
-intro: Full timed mock. Take it in one sitting in the morning, with only pencil and scratch paper. Each section locks when its time runs out, as on the real ACET.
-essay: Write about a tradition from either of your cultures that you would like to keep alive. Why does it matter to you? (25 minutes)
+title: Mock exam 1 (ACET Practice Test 1)
+intro: The collegeRev ACET Practice Test 1 booklet, in its own order and with its own answer letters. Seven timed sections; each locks when its time runs out. Abstract reasoning is skipped, as in the booklet. The essay comes last.
+order: fixed
+essay: "Pain and suffering are always inevitable for a large intelligence and a deep heart. The really great men must, I think, have great sadness on earth." (Fyodor Dostoyevsky) If higher levels of knowledge and thought lead to inevitable suffering, why do men continue to strive for more knowledge and depth in life? Does ignorance not lead to a more blissful, happier state of being? (25 minutes)
 
-@section english | English proficiency | 720
-?e The quality of the mangoes {A|have} {B|improved} {C|since} the farmers {D|began} using organic methods.
+# ===================== Section 1: Language proficiency (items 1-60) =====================
+@section english | Language proficiency | 3600
+
+# I. Error identification (D = No error)
+?e {A|In the 1990's}, the People's Republic of China grew economically, {B|territorially, and} {C|culturally}.
+!D
+= The three adverbs are parallel and the time phrase is correct, so there is no error.
+
+?e Latin is {A|practically} a dead language, {B|spoken only by students}, academics, {C|and the Catholic clergy}.
+!D
+= Every underlined part is correct: "practically" modifies "dead," and the list after "spoken only by" is parallel. (The booklet's key says C, but nothing in C is wrong.)
+
+?e {A|In November 29, 1890}, the Imperial Japanese {B|Diet} convened {C|for the first time}.
 !A
-= The subject is "quality" (singular): "has improved."
+= A specific date takes "on": "On November 29, 1890."
 
-?e Hiroshi {A|speaks} Tagalog {B|more fluent} than {C|any} other student {D|in} our class.
+?e The {A|financial expert} {B|which} flew in to advice the president, {C|came from London}.
 !B
-= "Speaks" is an action verb, so it needs the adverb: "more fluently."
+= A person takes "who," not "which." ("Advice" should also be "advise," but that word is not underlined.)
 
-?e {A|Whom} do you think {B|will win} the {C|regional} quiz bee {D|this year}?
+?e In 2010, Harvard University {A|had an acceptance} rate of 6.9%, and {B|will have rejected} students with {C|perfect SAT scores}.
+!B
+= The sentence is about 2010, so the verb must be past: "rejected."
+
+?e Akihiro tried to acquire {A|as many of the} {B|valuable and groundbreaking} knowledge {C|as he can} from the lecture.
 !A
-= The pronoun is the subject of "will win" ("do you think" is an aside), so it must be "Who."
+= "Knowledge" cannot be counted, so it takes "as much of the," not "as many."
 
-?e The museum {A|has} {B|displayed} {C|their} newest collection {D|since} March.
+?e Ateneo's rank of 307 {A|in the 2010} QS University rankings is far {B|ahead of La Salle}, {C|ranked 451}.
+!B
+= Compare rank with rank: "ahead of La Salle's," not ahead of La Salle itself.
+
+?e {A|The Continental Congress} is drafting {B|a constitution for} the delegates {C|they} will address in June.
 !C
-= "Museum" is singular, so the possessive is "its."
+= "Congress" is singular, so the pronoun should be "it," not "they."
 
-?e Sinigang {A|is} a sour soup {B|that} is {C|usually} made {D|with} tamarind.
-!E
-= Every part is correct. No error.
+?e Xabi Alonso's shot was wide {A|off} the mark {B|and the goalkeeper} Casillias did not have {C|to make a save}.
+!A
+= The idiom is "wide of the mark."
 
-?e By the time we {A|reached} the stadium, the concert {B|already started} {C|and} the gates {D|were} closed.
+?e The proposal made {A|by the British Labour Party} was in {B|opposition of} privatization {C|of state holdings}.
 !B
-= The concert started before we arrived, so it needs the past perfect: "had already started."
+= The idiom is "in opposition to."
 
-? The report was <u>written by Lea and I</u>.
-a) written by Lea and I
-b) written by Lea and me
-c) written by me and Lea's
-d) wrote by Lea and me
+# II. Sentence completion
+? Just like National Bookstore, Barnes & Noble sells _____ and writing tools.
+a) Stationary
+b) Stationery
+c) Stationarry
+d) Stationairy
 !b
-= After the preposition "by," use the object pronoun "me."
+= "Stationery" (with e, as in envelope) is paper and writing supplies; "stationary" means not moving.
 
-? <u>Each of the dancers have</u> a costume made by hand.
-a) Each of the dancers have
-b) Each of the dancers has
-c) Each dancers has
-d) All of the dancer has
+? The Royal Albert Hall ____ South Kensington, London, was opened by Queen Victoria in 1871.
+a) On
+b) In
+c) Over
+d) Along
 !b
-= "Each" is singular: "Each ... has."
+= A building is "in" a district or city.
 
-? We visited Kyoto, Nara, <u>and also went to Osaka</u>.
-a) and also went to Osaka
-b) and Osaka
-c) and going to Osaka
-d) also Osaka was visited
-!b
-= The list is three places after "visited": Kyoto, Nara, and Osaka.
-
-? The typhoon was strong, <u>therefore classes were suspended</u>.
-a) therefore classes were suspended
-b) so classes were suspended
-c) therefore, classes suspended
-d) classes therefore suspending
-!b
-= "Therefore" cannot join two sentences after a comma. "So" can.
-
-? LIBRARY : BOOKS :: ARMORY : ____
-a) soldiers
-b) weapons
-c) castles
-d) battles
-!b
-= A library stores books; an armory stores weapons.
-
-? ACORN : OAK :: ____
-a) egg : bird
-b) leaf : tree
-c) apple : orchard
-d) seed : soil
-!a
-= An acorn grows into an oak; an egg develops into a bird. A leaf is part of a tree, a different relationship.
-
-? GLOVE : HAND :: ____
-a) hat : head
-b) shoe : lace
-c) ring : finger
-d) sock : shoe
-!a
-= A glove covers the hand; a hat covers the head. A ring is worn on a finger but does not cover it.
-
-? TIMID : BOLD :: ____
-a) generous : kind
-b) humble : arrogant
-c) quick : fast
-d) quiet : silent
-!b
-= Timid and bold are opposites; humble and arrogant are opposites. The other pairs are synonyms.
-
-? ODOMETER : DISTANCE :: SEISMOGRAPH : ____
-a) earthquakes
-b) weight
-c) speed
-d) rainfall
-!a
-= An odometer measures distance traveled; a seismograph records earthquakes.
-
-? Choose the word closest in meaning to ARDUOUS.
-a) difficult and tiring
-b) loving
-c) quick
-d) dry
-!a
-= An arduous climb or task needs great effort.
-
-? Choose the word OPPOSITE in meaning to VERBOSE.
-a) wordy
-b) concise
-c) loud
-d) false
-!b
-= Verbose means using too many words; concise means brief and clear.
-
-? Choose the word closest in meaning to PRAGMATIC.
-a) practical
-b) dramatic
-c) magical
-d) proud
-!a
-= Pragmatic means dealing with things in a practical way.
-
-? The mayor's speech was so ____ that many listeners fell asleep.
-a) riveting
-b) tedious
-c) brief
-d) inspiring
-!b
-= Listeners falling asleep means the speech was boring, or tedious.
-
-? Unlike her ____ brother, who spends every peso he earns, Aiko saves carefully.
-a) thrifty
-b) extravagant
-c) wealthy
-d) honest
-!b
-= "Unlike" signals contrast with saving; someone who spends everything is extravagant.
-
-? The witness's account was ____; every detail matched the security video.
-a) accurate
-b) vague
-c) false
-d) emotional
-!a
-= Details that match the video show the account was accurate.
-
-? Kenji practiced the piano for hours every day. ____, he won first prize at the competition.
-a) However
-b) As a result
-c) For instance
-d) On the other hand
-!b
-= The prize is a result of the practice.
-
-? Arrange the sentences in logical order. (P) She soon realized the menu was in Japanese only. (Q) Lina entered a small restaurant in Osaka. (R) Luckily, the owner drew pictures to help her order. (S) Hungry, she sat down by the window.
-a) Q S P R
-b) S Q P R
-c) Q P S R
-d) Q S R P
-!a
-= She enters (Q), sits (S), sees the problem (P), gets help (R).
-
-? (1) Mangroves grow along tropical coasts. (2) Their roots trap mud and protect shores from waves. (3) They also shelter young fish and crabs. (4) Many people enjoy eating ripe mangoes in summer. (5) Losing mangroves leaves coastal towns exposed to storms. Which sentence does not belong?
-a) Sentence 2
-b) Sentence 3
-c) Sentence 4
-d) Sentence 5
+? Alexei had ______ over the vast Siberian expanse more than once.
+a) Drove
+b) Drived
+c) Driven
+d) Been Driving
 !c
-= Sentence 4 is about mangoes, a fruit, not mangrove trees.
+= "Had" needs the past participle: "had driven."
 
-@section reading | Reading comprehension | 600
-@passage P-M1a Why Coral Turns White
-A coral reef looks like a garden of rocks and plants, but corals are animals. Each coral is a colony of tiny creatures called polyps. Inside their tissues live microscopic algae, which use sunlight to make food through photosynthesis. The algae share much of that food with the coral, and in return they get shelter. The algae also give corals most of their color.
-
-This partnership is sensitive to heat. When seawater stays even one or two degrees above its usual summer maximum for several weeks, the stressed corals expel their algae. Without them, the coral's tissue becomes nearly transparent, and the white skeleton underneath shows through. Scientists call this bleaching.
-
-A bleached coral is not yet dead. If the water cools soon enough, the algae can return and the coral can recover. But if the heat lasts, the coral starves. Repeated bleaching gives reefs too little time to recover between events. This is a serious concern for the Philippines, which lies within the Coral Triangle, the region with the greatest variety of marine life on Earth. Millions of Filipinos depend on reef fish for food and income.
-@endpassage
-
-? What is the main purpose of the passage?
-a) To explain what coral bleaching is, why it happens and why it matters
-b) To describe how to snorkel safely
-c) To argue that corals are plants
-d) To list the fish found in the Coral Triangle
-!a
-= The passage defines bleaching, explains its cause and recovery, and ends with why it matters to the Philippines.
-
-? According to the passage, corals turn white because
-a) their skeletons change color in sunlight
-b) they expel the algae that give them color
-c) fish eat their outer layer
-d) the water becomes polluted with paint
-!b
-= Without the algae, the tissue is nearly transparent and the white skeleton shows.
-
-? The word "partnership" in the second paragraph refers to the relationship between
-a) scientists and fishermen
-b) corals and algae
-c) fish and reefs
-d) the Philippines and its neighbors
-!b
-= It points back to the coral and algae sharing food and shelter, described in paragraph 1.
-
-? Which statement is supported by the passage?
-a) A bleached coral is always dead.
-b) A bleached coral can recover if the water cools soon enough.
-c) Bleaching is caused by cold water.
-d) Corals make their own food without help.
-!b
-= Paragraph 3: "If the water cools soon enough, the algae can return and the coral can recover."
-
-? Why does the author mention that millions of Filipinos depend on reef fish?
-a) To show that bleaching is a human problem as well as an environmental one
-b) To recommend eating less fish
-c) To prove that the Coral Triangle is shrinking
-d) To explain photosynthesis
-!a
-= It connects reef damage to people's food and income.
-@endgroup
-
-@passage P-M1b A Language for a Nation
-When the Commonwealth of the Philippines was created in 1935, its leaders faced a question that many new nations face: which language should unite a country where people speak dozens of languages? English was the language of government and schools, introduced by the Americans. Spanish was still used by the older elite. Yet most Filipinos spoke neither as their first language.
-
-In 1937, President Manuel L. Quezon proclaimed that the national language would be based on Tagalog, the language of Manila and the surrounding provinces. The choice was not universally popular. Speakers of Cebuano, Ilocano, Hiligaynon and other languages felt that their own tongues had been passed over. To soften this feeling, the national language was later renamed "Pilipino," and the 1987 Constitution calls it "Filipino," describing a language that should continue to develop by drawing on other Philippine and foreign languages.
-
-Today, Filipino and English are both official languages. Most Filipinos are at least bilingual, and many switch freely between languages in a single sentence, a habit sometimes called Taglish. Critics worry that this mixing weakens both languages; others see it as proof of a flexible, living national language.
-@endpassage
-
-? The passage is mainly about
-a) how English came to the Philippines
-b) the choice and development of the Philippine national language
-c) the life of Manuel L. Quezon
-d) how to learn Tagalog quickly
-!b
-= It covers the problem, Quezon's choice, the renaming and the language today.
-
-? Why was the choice of Tagalog "not universally popular"?
-a) It was a foreign language.
-b) Speakers of other Philippine languages felt passed over.
-c) No one in Manila spoke it.
-d) It had no written form.
-!b
-= The passage names Cebuano, Ilocano and Hiligaynon speakers who felt their languages were passed over.
-
-? According to the passage, the national language was renamed "Pilipino" in order to
-a) make it easier to spell
-b) reduce resentment among speakers of other languages
-c) follow an American law
-d) replace English in schools
-!b
-= "To soften this feeling" refers to the resentment just described.
-
-? How does the 1987 Constitution describe Filipino, according to the passage?
-a) As identical to Tagalog
-b) As a language that should keep developing by drawing on other languages
-c) As a language for government use only
-d) As a dialect of English
-!b
-= It describes a language that "should continue to develop by drawing on other Philippine and foreign languages."
-
-? The author presents the debate about Taglish by
-a) supporting only the critics
-b) supporting only the defenders
-c) giving both views without deciding
-d) refusing to mention it
-!c
-= The last sentence states the critics' worry and the opposing view, and stops there.
-@endgroup
-
-@section math | Mathematics | 1200
-? 2 1/2 x 1 3/5 =
-a) 2 3/10
-b) 3 1/2
-c) 4
-d) 4 1/2
-!c
-= 5/2 x 8/5 = 40/10 = 4.
-
-? 0.6 / 0.02 =
-a) 0.3
-b) 3
-c) 30
-d) 300
-!c
-= Multiply both by 100: 60 / 2 = 30.
-
-? 35 is what percent of 140?
-a) 20%
-b) 25%
-c) 30%
-d) 35%
-!b
-= 35 / 140 = 1/4 = 25%.
-
-? If 3(x - 2) = 2x + 4, what is x?
-a) 2
-b) 6
-c) 8
-d) 10
+? As one continues to play basketball, ____ will realize that handling the ball becomes second nature.
+a) He
+b) They
+c) I
+d) One
 !d
-= 3x - 6 = 2x + 4, so x = 10.
+= Keep the same pronoun: the sentence starts with "one," so it continues with "one."
 
-? What is the positive solution of x^2 - x - 12 = 0?
-a) 3
+? My dad gave Erik and ____ some UAAP season tickets.
+a) Me
+b) I
+c) Them
+d) Us
+!a
+= The pronoun is an object of "gave": "gave me" so "gave Erik and me."
+
+? Economics students in Cambridge University's Trinity College are tipped to become ______ in the future.
+a) A technocrat
+b) Technocrats
+c) Technocrat inclined
+d) Technocrats themselves
+!b
+= "Students" is plural, so the complement is plural: "technocrats."
+
+? Johnny _____ ate the cookies by the time we got home.
+a) All ready
+b) Al ready
+c) Already
+d) Readily
+!c
+= "Already" means by this time; "all ready" means fully prepared.
+
+? Students prefer the Ateneo ____ other private colleges and universities because of the unique Jesuit education it provides.
+a) Than
+b) More than
+c) To
+d) Compared to
+!c
+= The idiom is "prefer A to B."
+
+? The amalgamation of the various unions across the country _____ given workers more leverage.
+a) Has
+b) Have
+c) Had
+d) Will have
+!a
+= The subject is "amalgamation" (singular), not "unions": "has given."
+
+? Neither Mikhail Gorbachev ____ Boris Yeltsin emerged from the collapse of the Soviet Union with his reputation intact.
+a) Or
+b) Nor
+c) And
+d) But
+!b
+= "Neither" pairs with "nor."
+
+# III. Vocabulary: synonyms
+? As a result of inbreeding, some members of the Russian Imperial household suffered from <i>hemophilia</i>.
+a) Bloodthirstiness
+b) Infertility
+c) Uncontrollable Bleeding
+d) Mental Disorders
+!c
+= Hemophilia is a disorder in which blood does not clot, so bleeding is hard to stop.
+
+? The rapid <i>staccato</i> of raindrops on the roof kept everyone from sleeping early.
+a) Sharp, rapid sounds
+b) Heavy banging
+c) Incessant tapping
+d) Flowing
+!a
+= Staccato means short, sharp, separate sounds.
+
+? The candidate committed a serious <i>faux pas</i> when he described the laborers as "ignorant."
+a) Sin
+b) Misstep
+c) Offense
+d) Insult
+!b
+= A faux pas (French, "false step") is an embarrassing social blunder.
+
+? George Orwell brilliantly portrayed a socialist <i>dystopia</i> in his book 1984.
+a) Fable
+b) Anti-utopia
+c) Myth
+d) Utopia
+!b
+= A dystopia is the opposite of a utopia: an imagined society where life is miserable.
+
+? Fabio never liked the ancient <i>necropolis</i> at the outskirts of town.
+a) A large and old cemetery
+b) A city on a hill
+c) An elevated villa
+d) A dark city
+!a
+= Necro- (dead) + polis (city): a large ancient burial ground.
+
+? The Pope appointed a new apostolic <i>nuncio</i> to France.
+a) Bishop
+b) Cardinal
+c) Envoy
+d) Prelate
+!c
+= A nuncio is the Pope's ambassador, or envoy, to a country.
+
+? In medieval England, papists, or Catholics, could be <i>obtruncated</i> if caught.
+a) Deported
+b) Beheaded
+c) Tortured
+d) Imprisoned
+!b
+= To obtruncate is to cut off the head or top.
+
+? In the U.K. the name of the Scottish city Edinburgh, in the <i>vernacular</i>, is actually pronounced "E-dinburrah."
+a) Native Language or Dialect
+b) Local Slang
+c) Peculiar manner
+d) Surrounding area
+!a
+= The vernacular is the everyday language or dialect of a place.
+
+? The nomadic Mongols lived in <i>yurts</i> since the days of Genghis Khan.
+a) Tents
+b) Houses
+c) Caravans
+d) Wagons
+!a
+= A yurt is the round felt tent of Central Asian nomads.
+
+? The <i>Apotheosis</i> of Washington is a unique work of art that can be found in the U.S. Capitol.
+a) Glorification
+b) Deification
+c) Inauguration
+d) Archetype
+!b
+= Apotheosis means raising a person to the rank of a god; the fresco shows Washington rising to the heavens.
+
+# III. Vocabulary: antonyms
+? Give the OPPOSITE: The defendant was <i>acquitted</i> by the court in yesterday's hearing.
+a) Arrested
+b) Absolved
+c) Convicted
+d) Released
+!c
+= Acquitted means found not guilty; the opposite is convicted.
+
+? Give the OPPOSITE: Van Gogh certainly wasn't a proponent of <i>achromatic</i> painting.
+a) Colorful
+b) Abstract
+c) Matte
+d) Multifaceted
+!a
+= Achromatic means without color; the opposite is colorful.
+
+? Give the OPPOSITE: After his <i>coronation</i>, Louis XIV was warmly applauded by the Parisians on the streets.
+a) Acidulation
+b) Decimation
+c) Abdication
+d) Denunciation
+!c
+= A coronation begins a monarch's reign; an abdication gives it up.
+
+? Give the OPPOSITE: Coach Mike, ever the <i>optimist</i>, went into the game with such confidence.
+a) Underdog
+b) Pessimist
+c) Antagonist
+d) Naysayer
+!b
+= An optimist expects the best; a pessimist expects the worst.
+
+? Give the OPPOSITE: It was thought as late as the 1960's that a <i>proletarian</i> takeover was inevitable.
+a) Bourgeoisie
+b) Anarchist
+c) Elitist
+d) Government
+!a
+= In Marxist terms the proletariat (workers) is opposed to the bourgeoisie (owners).
+
+? Give the OPPOSITE: The shaft that kept the roof up stayed <i>rigid</i>, even as the wind and rain gained strength.
+a) Flaccid
+b) Pliable
+c) Broken
+d) Bent
+!a
+= Rigid means stiff; flaccid means limp and soft. (Pliable is close; the booklet's answer is flaccid.)
+
+? Give the OPPOSITE: Back in her time, Margaret Thatcher was an <i>eminent</i> world leader, although she was very unpopular with the U.K.'s leftist north.
+a) Infamous
+b) Obscure
+c) Unimportant
+d) Articulate
+!b
+= Eminent means famous and respected; the opposite is obscure (unknown). Infamous still means famous, only for bad reasons. (The booklet's key says infamous.)
+
+? Give the OPPOSITE: The <i>redoubtable</i> Netherlands football squad, stacked with world-class players, was humbled in the recent European Championships.
+a) Feeble
+b) Doubtable
+c) Formidable
+d) Perturbing
+!a
+= Redoubtable means formidable, worthy of fear; the opposite is feeble.
+
+? Give the OPPOSITE: The government proved to be <i>profligate</i> in its spending, constructing unnecessary theatres and convention centers.
+a) Wise
+b) Careful
+c) Frugal
+d) Creative
+!c
+= Profligate means recklessly wasteful; frugal means sparing with money.
+
+? Give the OPPOSITE: Germany <i>abrogated</i> its agreements with the Allied powers, continuing with the Anschluß and the annexation of Czechoslovakia.
+a) Ratified
+b) Liquidated
+c) Permitted
+d) Countermanded
+!a
+= To abrogate an agreement is to cancel it; to ratify it is to confirm it.
+
+# IV. Improving sentences (A = no change)
+? <u>Having moderated inflation, economic growth and the rapid creation of jobs is</u> the objective of the incoming administration.
+a) Having moderated inflation, economic growth and the rapid creation of jobs is
+b) Having moderated inflation, economic growth and jobs created is already
+c) Having moderated inflation, economic growth and rapid creation of jobs are
+d) Having moderated inflation, economic growth and rapid job creation is
+!d
+= The booklet's answer: "rapid job creation" makes the last item parallel with the other short noun phrases, and the three together are treated as one objective.
+
+? <u>Right of the bat, the critics</u> told the painter that his work was horrendous.
+a) Right of the bat, the critics
+b) Right off the bat, the critics
+c) Right with the bat, the critics had
+d) Right on the bat, critics have
+!b
+= The idiom is "right off the bat," meaning immediately.
+
+? <u>Dan Brown is the author which had been the major cause</u> of numerous conspiracy theories regarding the Church, the Masons and the Illuminati.
+a) Dan Brown is the author which had been the major cause
+b) Dan Brown has been causing
+c) Dan Brown is the author who caused
+d) Dan Brown has been the author who had caused
+!c
+= A person takes "who," and the simple past "caused" is clearer than "had been the major cause."
+
+? Erick was made to choose between <u>staying at home for the game or his girlfriend's debut</u> in the theatre.
+a) Staying at home for the game or his girlfriend's debut
+b) Staying at home for the game and attending his girlfriend's debut
+c) Staying at home for the game or attending his girlfriend's debut
+d) Staying for the game and attending to his girlfriend
+!b
+= "Between" pairs with "and," and the two choices must be parallel: "staying ... and attending."
+
+? Frederick the Great of Prussia <u>exhibited wisdom and being idealistic, traits appropriate</u> for the ideal monarch that the Enlightenment thinkers portrayed him as.
+a) Exhibited wisdom and being idealistic, traits appropriate
+b) Exhibited wisdom and idealism
+c) Exhibited wisdom and idealistic traits that are especially proper
+d) Exhibited wisdom and idealism, traits appropriate
+!d
+= "Wisdom and idealism" are parallel nouns, and "traits appropriate" keeps the link to the rest of the sentence.
+
+? The unification of the English and Scottish <u>monarchies was the cause</u> of much friction in the new British state.
+a) Monarchies was the cause
+b) Monarchies were the cause
+c) Monarchies caused
+d) Monarchy were a divisive cause
+!a
+= The subject is "unification" (singular), so "was" is correct. No change.
+
+? The tensions between Japan and <u>China were so high as to both countries</u> have prepared their militaries for a potential attack.
+a) China were so high as to both countries
+b) China was so high that both countries
+c) China were so high that both countries
+d) China were so high that both, beginning today with missile barriers
+!c
+= "Tensions" is plural ("were"), and the result clause needs "so high that."
+
+? By the age of 21, <u>most children in the world of today</u> would have gone on to live by themselves.
+a) Most children in the world of today
+b) Most children in the modern world
+c) Most children now
+d) Most children, as of the present,
+!b
+= "In the modern world" says the same thing more concisely and naturally.
+
+? The Philippine economy grew by 7.8%, <u>which is higher than China, which grew by 7.5%</u>.
+a) Which is higher than China, which grew by 7.5%
+b) Which is higher than 7.5%.
+c) Which is higher than China's growth of 7.5%.
+d) Which is higher than the Chinese rate of growth.
+!c
+= Compare growth with growth: "higher than China's growth of 7.5%."
+
+? The Ateneo is one of the oldest institutions in Asia, dating back <u>to the 1800's, when the Jesuits returned from its exile.</u>
+a) To the 1800's, when the Jesuits returned from its exile.
+b) In the 1800's, when the Jesuits returned it from exile.
+c) In the 1800's, when the Jesuits have returned from their extensive exile.
+d) To the 1800's, when the Jesuits returned from their exile.
+!d
+= "Jesuits" is plural, so "their exile"; "dating back to" is the correct idiom.
+
+# V. Improving paragraphs
+@passage P-M1-jp Draft essay: Japanese eccentricity
+> This is the first draft of an essay written by a journalist. It has multiple errors in usage and grammar.
+(1) The Japanese have built a reputation for the most eccentric things.
+(2) Its difficult to find a place to begin with, as this eccentricity is present in most facets of Japanese life.
+(3) For example, to show how this eccentricity affects everything, we can start with the humble toilet.
+(4) Japanese toilets are naturally weird.
+(5) First off, is the famous Washlet, which is one of the most advanced toilets in the world.
+(6) These toilets have heated seats, warm water massages, warm air dryers, automatic deodorizers and a digital thermostat.
+(7) Also, one more Japanese oddity in the toilet world is the Otohime or "Sound Princess."
+(8) These devices are available in women's cubicles, mainly because Japanese women feel ashamed when other people hear the sounds they make when they are in the toilet.
+(9) The Otohime, when activated, creates the sound of flushing water, therefore drowning out the sounds the users make.
+@endpassage
+
+? How can the first sentence be improved?
+a) It cannot be improved
+b) Replace the word "eccentric" with the word "weird"
+c) Insert the word "creating" after "for"
+d) Replace the phrase "The Japanese" with the phrase "The Japanese people"
+!c
+= A reputation "for creating the most eccentric things" says what the Japanese are known for doing.
+
+? Which part of sentence 2 is erroneous?
+a) No part is erroneous
+b) "Its"
+c) "a place to begin with"
+d) "this eccentricity is present"
+!b
+= It should be "It's" (it is); "its" is the possessive.
+
+? After which sentence is it most appropriate to begin a new paragraph?
+a) 1
+b) 6
+c) 9
+d) 2
+!b
+= Sentences 5 and 6 describe the Washlet; sentence 7 moves to a new device, the Otohime. (The booklet's key says 9, the last sentence, which cannot start a new paragraph.)
+
+? Which sentence should be removed?
+a) 2
 b) 4
-c) 6
+c) 9
+d) 6
+!b
+= Sentence 4 only repeats the point and adds nothing ("naturally weird" is also vague).
+
+? How can sentence 7 be improved?
+a) It cannot be improved
+b) Replace the phrase "Also, one more" with "Another"
+c) Remove the word "Otohime"
+d) Attach sentence 8 to sentence 7.
+!b
+= "Also, one more" is wordy and redundant; "Another" does the same job.
+
+? What is wrong with sentence 9?
+a) It refers to the gadget as "Otohime."
+b) The use of the verb "drowning" is inappropriate.
+c) The word "creates" does not follow Subject-Verb Agreement rules.
+d) There is no error.
+!d
+= "The Otohime ... creates" agrees, and "drowning out" is the right idiom. No error.
+@endgroup
+
+# VI. Paragraph arrangement
+@passage P-M1-dar Arrange the sentences
+(a) Before him, people thought of themselves as beings that were special, set apart from all creation.
+(b) With this in mind, the notion of being no different from the heathen chimpanzees in the rainforests of Africa caused quite a stir back in his day.
+(c) In time, Darwin has proved that he was correct, and his theory is now generally accepted by students, teachers and academics everywhere.
+(d) Charles Darwin was the man who formulated the theory of evolution.
+@endpassage
+
+? What should be the first sentence?
+a) (a)
+b) (b)
+c) (c)
+d) (d)
+!d
+= Sentence (d) introduces Darwin; "Before him" in (a) needs him named first. Order: d, a, b, c.
+
+? What should be the last sentence?
+a) (a)
+b) (b)
+c) (c)
+d) (d)
+!c
+= "In time ... now generally accepted" concludes the story. Order: d, a, b, c.
+
+? What should be the third sentence?
+a) (a)
+b) (b)
+c) (c)
+d) (d)
+!b
+= "With this in mind" refers back to the belief in (a). Order: d, a, b, c.
+
+? What could be the title of this short essay?
+a) The Life and Works of Charles Darwin
+b) Survival of the Fittest
+c) Evolution's Eventual Acceptance
+d) The Socio-Political Ramifications of Darwinism
+!c
+= The paragraph moves from the stir the theory caused to its acceptance.
+@endgroup
+
+# ===================== Section 2: General information (items 61-85) =====================
+@section gk | General information | 600
+? The first nation to launch a satellite and a man to space was ______.
+a) The United States of America
+b) The United Kingdom
+c) Japan
+d) The Union of Soviet Socialist Republics
+!d
+= The USSR launched Sputnik 1 (1957) and sent Yuri Gagarin into space (1961).
+
+? Taiwan's official name is ______.
+a) Republic of China
+b) Chinese Taipei
+c) Republic of Taiwan
+d) Kuomintang
+!a
+= Taiwan's official name is the Republic of China; "Chinese Taipei" is its name in some international events.
+
+? Who was the author of Catcher in the Rye?
+a) Henry Thoreau
+b) Matthew Emerson
+c) J.D. Salinger
+d) William Faulkner
+!c
+= J.D. Salinger wrote The Catcher in the Rye (1951).
+
+? What was the most downloaded song on iTunes in the year 2012?
+a) "Starships" – Nicki Minaj
+b) "Call me Maybe" – Carly Rae Jepsen
+c) "Payphone" – Maroon 5
+d) "What Makes You Beautiful" – One Direction
+!b
+= The booklet's answer is "Call Me Maybe," one of the biggest hits of 2012.
+
+? Senator Miriam Defensor-Santiago narrowly lost a presidential election against which candidate?
+a) Joseph Estrada
+b) Gloria Arroyo
+c) Corazon Aquino
+d) Fidel Ramos
+!d
+= She lost the 1992 presidential election narrowly to Fidel V. Ramos.
+
+? Who was the Japanese emperor that presided over Japan's transition towards modernization?
+a) Hirohito
+b) Mutsuhito
+c) Jimmu
+d) Amaterasu
+!b
+= Mutsuhito, the Meiji Emperor, reigned during the Meiji Restoration (1868 onward).
+
+? When was the Ateneo founded?
+a) 1901
+b) 1764
+c) 1829
+d) 1859
+!d
+= The Ateneo began in 1859 as the Escuela Municipal de Manila, run by the Jesuits.
+
+? When a human is infected with the Human Papillomavirus (HPV), _____ may occur.
+a) HIV/AIDS
+b) Sore Eyes
+c) Warts
+d) Smallpox
+!c
+= HPV causes warts (and some types can lead to certain cancers).
+
+? Which celebrity is the father of Kim Kardashian's first child?
+a) Jay-Z
+b) Kanye West
+c) Kris Humphries
+d) Kris Jenner
+!b
+= Kanye West is the father of her first child, North (born 2013).
+
+? The South and North Korea are separated at which parallel?
+a) 39th parallel
+b) 43rd parallel
+c) 38th parallel
+d) 29th parallel
+!c
+= The division of Korea is around the 38th parallel.
+
+? Which writer wrote Histoire de ma vie and became famous in history for his womanizing?
+a) Henry XIII
+b) Giacomo Casanova
+c) Maximilien de Robespierre
+d) Amerigo Vespucci
+!b
+= Giacomo Casanova wrote the memoir Histoire de ma vie.
+
+? The Ottoman Empire had its beginnings where?
+a) Anatolia
+b) Syria
+c) Persia
+d) Constantinople
+!a
+= The Ottoman state began in northwestern Anatolia around 1299; Constantinople was taken later, in 1453.
+
+? Which is the 12th longest river in the world?
+a) Yangtze
+b) Amazon
+c) Mississippi
+d) Mekong
+!d
+= The Mekong is about the 12th longest; the Amazon and Yangtze are in the top three.
+
+? During the Seven Years' War, which country occupied Manila and most of Luzon?
+a) The Netherlands
+b) Spain
+c) France
+d) Great Britain
+!d
+= The British occupied Manila from 1762 to 1764.
+
+? Which is not part of the United Kingdom?
+a) Scotland
+b) Wales
+c) Ireland
+d) England
+!c
+= Only Northern Ireland is in the UK; the Republic of Ireland is independent.
+
+? What is inscribed on the gates of hell in Dante's Inferno?
+a) "Through me you go into a city of weeping; through me you go into eternal pain; through me you go amongst the lost people"
+b) "Abandon all hope, ye who enter here."
+c) "Thence we came forth to rebehold the stars."
+d) "Hope not ever to see heaven again."
+!b
+= The inscription is famous for its last line, "Abandon all hope, ye who enter here."
+
+? In 2013, who became the manager of Reading Football Club?
+a) Arsene Wenger
+b) Brian McDermott
+c) Sir Alex Ferguson
+d) Nigel Adkins
+!d
+= Nigel Adkins was appointed Reading's manager in March 2013, replacing Brian McDermott. (The booklet asked for the "current" manager in 2013.)
+
+? Who was the communist revolutionary who led a revolution in Cuba, died in Bolivia, and then was immortalized in countless T-shirts and merchandise?
+a) Vladimir Lenin
+b) Ernesto "Che" Guevara
+c) Mao Zedong
+d) Leon Trotsky
+!b
+= Che Guevara fought in the Cuban Revolution and was killed in Bolivia in 1967.
+
+? Which was the last dynasty to rule over China?
+a) Zhou
+b) Tang
+c) Han
+d) Qing
+!d
+= The Qing dynasty ended in 1912.
+
+? Where are white blood cells in the human body made?
+a) Bone Marrow
+b) Thymus Gland
+c) Spine
+d) Spleen
+!a
+= Blood cells, including white blood cells, are made in the bone marrow.
+
+? In 2013, which celebrity/personality had the most Twitter followers?
+a) Lionel Messi
+b) Justin Bieber
+c) Lady Gaga
+d) Barack Obama
+!b
+= Of these four, Justin Bieber had the most followers when the booklet was written (2013).
+
+? North Korean leader Kim Jong-Un was educated where?
+a) Switzerland
+b) North Korea
+c) U.K.
+d) China
+!a
+= He studied at a school in Bern, Switzerland.
+
+? Who made St. Peter's Baldachin or Ciborium in St. Peter's Basilica?
+a) Michelangelo
+b) Gian Lorenzo Bernini
+c) Raphael
+d) Sandro Botticelli
+!b
+= Bernini designed the bronze baldachin over the papal altar.
+
+? On the feast day of whom did the Imperial Japanese Army invade the Philippines?
+a) San Isidro Labrador
+b) The Black Nazarene
+c) Francis Xavier
+d) The Immaculate Conception
+!d
+= Japan attacked on December 8, 1941, the feast of the Immaculate Conception.
+
+? In the War of the Austrian Succession, Frederick the Great of Prussia took what part of Habsburg Austria and made it part of Prussia?
+a) Silesia
+b) Venice
+c) Vienna
+d) Salzburg
+!a
+= Frederick seized Silesia in 1740.
+
+# ===================== Section 3: Mathematics (items 86-145) =====================
+@section math | Mathematics | 3000
+? 27,813 students took the ACET this year. If only 2,836 students were admitted into the Ateneo among those students, what is the Ateneo's acceptance rate?
+a) 7.5%
+b) 10.2%
+c) 13.4%
+d) 9.0%
+!b
+= 2,836 ÷ 27,813 ≈ 0.102 = 10.2%.
+
+? Simplify the expression: (x² − 25) / (x − 5)
+a) (x − 5)
+b) (x + 5)
+c) −10x
+d) 25x²
+!b
+= x² − 25 = (x + 5)(x − 5); cancel (x − 5) to get x + 5. (The booklet printed a numerator and denominator that do not simplify; this is the intended item.)
+
+? Given the equation (x − y) × (y − x) = −4, where x and y are whole numbers and y = 1, which of the following can be the value of x?
+a) 3
+b) 5
+c) 10
+d) −3
+!a
+= (x − y)(y − x) = −(x − y)², so (x − y)² = 4 and x − y = ±2. With y = 1, x = 3 (or −1, which is not whole). ("y = 1" is added; without it 3, 5 and 10 all work.)
+
+? Given the functions f(g) = g/4 + g², x(y) = y − 1 and g(x) = x + 6, what is the value of f(g(x(y))) if y = 5?
+a) 100
+b) 56.7
+c) 102.5
+d) 64.5
+!c
+= x(5) = 4; g(4) = 10; f(10) = 10/4 + 100 = 102.5.
+
+? The tuition fee of two semesters in the Loyola Schools costs 150,000. If the fee increases at the rate of 5% per year, around how much will the tuition be in 5 years for one semester?
+a) 182,326
+b) 81,274
+c) 95,721
+d) 191,443
+!c
+= One semester is 75,000. 75,000 × 1.05⁵ ≈ 75,000 × 1.2763 ≈ 95,721.
+
+? What is the x-intercept of y = 17x + 51?
+a) 5
+b) 3
+c) 14
+d) −3
+!d
+= Set y = 0: 17x = −51, so x = −3.
+
+? Given inscribed angle θ, what is the angle of central angle δ, which subtends the same arc?
+a) δ²
+b) θ/δ
+c) 90
+d) 2θ
+!d
+= A central angle is twice an inscribed angle on the same arc: δ = 2θ. (The booklet printed θ/2, which is the reverse.)
+
+? Given that x³x⁵ = y⁸, what is y³ equal to if x = 4?
+a) 64
+b) 24
+c) 16
+d) 42
+!a
+= x⁸ = y⁸, so y = 4 (taking the positive value) and y³ = 64.
+
+? What is the expression ⁴√(x³) equivalent to?
+a) x⁷
+b) x<sup>3/4</sup>
+c) x¹⁶
+d) x²
+!b
+= The fourth root of x³ is x to the power 3/4.
+
+? The flat rate of taxis is 45 pesos. For every half-kilometer, 2 pesos and 50 centavos are added to the fare. What is the equation for the total fare if k is the distance traveled in kilometers and x is the cost?
+a) 1.25(36 + k) = x
+b) 45 + 2.5k = x
+c) 45 + 5k = x
+d) k² + 48 = x
+!c
+= 2.50 per half-kilometer is 5 pesos per kilometer, so x = 45 + 5k. (The booklet's key says the first choice, but that adds only 1.25 per kilometer.)
+
+? What is the volume of the biggest sphere that can fit in a cube with a volume of 216 cm³?
+a) 9π²
+b) 20
+c) 36π
+d) 40π
+!c
+= The cube's side is 6, so the sphere's radius is 3: V = (4/3)π(27) = 36π.
+
+? Given the figure, what is the x-intercept of the ray with endpoint (0, 3)? The two rays are parallel; the other runs from (2, 3) to (4, 0).
+[[fig:q97]]
+a) (3, 0)
+b) (2, 0)
+c) (1, 0)
+d) (2.1, 0)
+!b
+= The rays are parallel, so the slope is −3/2. From (0, 3), y = 0 when x = 2: the point (2, 0). (The booklet writes the points as (0, 4) and (0, 2) with the coordinates swapped.)
+
+? Given the figure, where AC = 5, and BC = 12, what is the area of the shaded portions of the circle?
+[[fig:q98]]
+a) 21.125π − 30
+b) 20π + 30
+c) 14π − 30
+d) 13π − 30
+!a
+= Angle C is 90°, so AB is a diameter: AB = 13, r = 6.5. The shaded parts are half the circle minus the triangle: ½π(6.5²) − ½(5)(12) = 21.125π − 30.
+
+? What is the point of intersection of the following lines?
+Line A: y = 4x + 8
+Line B: y = 7x + 5
+a) (4, 16)
+b) (5, 10)
+c) (1, 12)
+d) (1, 24)
+!c
+= 4x + 8 = 7x + 5 gives x = 1, then y = 12.
+
+? Given the figure with cubic and linear functions f(x) and t(x), where f(y) = t(y), which could be a value of y?
+[[fig:q100]]
+a) −1
+b) 567
+c) 2
+d) −6
+!c
+= f(y) = t(y) where the graphs cross. They meet near x = 1.5 to 2, so 2 is the only reasonable choice.
+
+? What is the standard deviation of the set of values {2, 4, 4, 4, 5, 7, 9}?
+a) 4
+b) 2
+c) 7
+d) 9
+!b
+= The mean is 5; squared deviations total 32; 32 ÷ 7 ≈ 4.6, and its square root is about 2.1, so about 2.
+
+? What is the surface area of a rectangular prism that has a length of 7, a width of 5 and a height of 6?
+a) 221
+b) 198
+c) 214
+d) 266
+!c
+= 2(7·5 + 7·6 + 5·6) = 2(35 + 42 + 30) = 214.
+
+? Simplify the expression √256 / x² if x = 4.
+a) 1
+b) 16
+c) 4
+d) 21
+!a
+= √256 = 16 and x² = 16, so the value is 1. (The booklet's denominator, x² − 4, gives 4/3, which is not a choice.)
+
+? 1 + tan²θ = ?
+a) sin²θ
+b) 2
+c) cos²θ
+d) sec²θ
+!d
+= Divide sin²θ + cos²θ = 1 by cos²θ: tan²θ + 1 = sec²θ.
+
+? (√4 + √3)² = ?
+a) 7 + 2√12
+b) 7 + 2√7
+c) 25 + 2√7
+d) 5 + √49
+!a
+= (√4)² + 2√4√3 + (√3)² = 4 + 2√12 + 3 = 7 + 2√12.
+
+? Simplify the expression (z¹x⁶)²√15 / (z⁴x²√3).
+a) x⁴√15 / (z²√3)
+b) z²x⁴√45
+c) x¹⁰√5 / z²
+d) z²x² / √45
+!c
+= (z¹x⁶)² = z²x¹². Divide: z²/z⁴ = 1/z², x¹²/x² = x¹⁰, √15/√3 = √5.
+
+? Gian wants to build a kite, shown in the figure below, with an area of 30 cm². What could be the lengths of the diagonals that support the kite?
+[[fig:q107]]
+a) 15 and 10
+b) 15 and 15
+c) 6 and 10
+d) 6 and 5
+!c
+= A kite's area is half the product of its diagonals: 6 × 10 ÷ 2 = 30.
+
+? What is the perimeter of the triangle ABC, which is within an equilateral triangle with line AB as its altitude, if AC = 6?
+[[fig:q108]]
+a) 9 + 3√2
+b) 9 + 3√3
+c) 12 + 6√3
+d) 14
+!b
+= AC is a side of the equilateral triangle (6), CB is half of a side (3), and the altitude AB is 3√3. Perimeter = 9 + 3√3.
+
+? Given the inequality −6x − 4 < (5x + 4)/(−1), what are the possible values of x?
+a) {x | x > 0}
+b) {x | x < 0}
+c) {x | x = 1}
+d) {x | x ∈ W}
+!a
+= The right side is −5x − 4. Then −6x < −5x, so −x < 0 and x > 0.
+
+? Given the equation 4³ = |2y + 6|, what is a possible real value of y?
+a) −35
+b) There are no real values for y
+c) ³√(2x + 6)
+d) −32
+!a
+= |2y + 6| = 64, so 2y + 6 = 64 (y = 29) or 2y + 6 = −64 (y = −35).
+
+? Given this graph of a function, its equation probably has ________.
+[[fig:q111]]
+a) A squared value
+b) An absolute value
+c) An exponent
+d) A regression
+!b
+= A V-shaped graph with a sharp corner comes from an absolute value.
+
+? Given triangle ABC, where angle ABC is a right angle, AB = x, BC = y, and AC = x + 4, what is y in terms of x?
+[[fig:q112]]
+a) (x + 4)
+b) √x + 4
+c) x√3
+d) 2√(2x + 4)
+!d
+= y² = (x + 4)² − x² = 8x + 16, so y = √(8x + 16) = 2√(2x + 4). (The booklet labels AC as (x + 4)², which matches none of the choices.)
+
+? When the perimeter of square ABCD is doubled, then its area, x, will be ____.
+a) Quadrupled
+b) Doubled
+c) Squared
+d) Cubed
+!a
+= Doubling the perimeter doubles each side, and the area grows by 2² = 4.
+
+? If 5x + n = 45 + 2n, what is n in terms of x?
+a) 9 + n/5
+b) 5x + 45
+c) −45 + 5x
+d) x − 9
+!c
+= Subtract n and 45 from both sides: n = 5x − 45.
+
+? How many values of x can satisfy the following equation?
+x/y = 3/5
+a) One
+b) Two
+c) Three
+d) More than three
+!d
+= Any x works with y = 5x/3, so there are infinitely many.
+
+? Given the equation (4ˣ)⁴ = 4ʸ · 4⁶, what is x in terms of y?
+a) (3/2)y
+b) y/4 + 3/2
+c) 4<sup>6 + y</sup>
+d) ⁴√(4<sup>y + 6</sup>)
+!b
+= 4⁴ˣ = 4<sup>y + 6</sup>, so 4x = y + 6 and x = y/4 + 3/2.
+
+? The radius of a circle is 4. What is the length of 1/10 of its perimeter?
+a) 1.6π
+b) (4/10)π
+c) 0.8π
+d) 1.2566
+!c
+= The circumference is 8π; one tenth is 0.8π.
+
+? What is the height of a trapezoid with an area of 30 cm² and bases with lengths of 10 cm and 5 cm?
+a) 1.2 cm
+b) 8 cm
+c) 4 cm
+d) 0.25 cm
+!c
+= 30 = ½(10 + 5)h = 7.5h, so h = 4.
+
+? The sum of two integral numbers is 20. The larger number is the square of the smaller number, and the larger number when squared, has a value greater than 600. What are the two numbers?
+a) 16 and 4
+b) 25 and −5
+c) 36 and 6
+d) 23 and −3
+!b
+= s + s² = 20 gives s = 4 or s = −5. 16² = 256 is too small; 25² = 625 > 600. So 25 and −5.
+
+? The ratio of females to males in the Loyola Schools is 4:6. If you add the 6000 male students of the Grade School and High School to the 8000 students of the Loyola Schools, what will be the approximate ratio of females to males?
+a) 3:10
+b) 2:5
+c) 3:20
+d) 4:11
+!a
+= Loyola has 3,200 females and 4,800 males. Adding 6,000 males: 3,200 : 10,800 ≈ 3 : 10.
+
+? What is the 6th term of this series?
+1, 5, 11, 17, 33…
+a) 61
+b) 50
+c) 59
+d) 47
+!a
+= The differences are 4, 6, 6, 16, and each new difference is the sum of the three before it (4 + 6 + 6 = 16). Next: 6 + 6 + 16 = 28, so 33 + 28 = 61.
+
+? Given a circle with the equation (x − 4)² + (y − 6)² = 49, what is the equation of the line that intersects the origin and the center?
+a) y = (3/2)x
+b) y = 7x + 6
+c) y = 3x
+d) y = (2/3)x
+!a
+= The center is (4, 6); the slope from the origin is 6/4 = 3/2.
+
+? In the parabola with the equation y = x² + 2x − 3, with an axis of symmetry at x = −1, what is the ordered pair that has the same y-value as the ordered pair (−3, 0)?
+a) (3, 0)
+b) (2, 0)
+c) (1, 0)
+d) (4, 0)
+!c
+= (−3, 0) is 2 units left of the axis, so its mirror point is 2 units right: (1, 0). Check: 1 + 2 − 3 = 0. (The booklet printed the axis as x = 1.)
+
+? If 3x + 4 = n, 6x + 8 is equal to what?
+a) n²
+b) 4n
+c) 2n
+d) 2n + 3
+!c
+= 6x + 8 = 2(3x + 4) = 2n.
+
+? What is the area of a circle inscribed in a square with diagonals that are 4√2 units long?
+a) 32π
+b) 4π
+c) 16π
+d) 8π
+!b
+= The square's side is 4√2 ÷ √2 = 4, so the circle's radius is 2 and its area is 4π.
+
+? Given this figure, what is the length of x? (Reminder: figures are not drawn to scale.)
+[[fig:q126]]
+a) 9
+b) 6
+c) 1.5
+d) 3
+!b
+= Intersecting chords: AE · EB = CE · ED, so 6x = 3 · 12 and x = 6.
+
+? log₅ z = 2. What is the value of z?
+a) 10
+b) 5/2
+c) 7
+d) 25
+!d
+= z = 5² = 25.
+
+? The Trans-Siberian Railway travels 9000 km from Vladivostok to Moscow in 4 days. It then travels another 3000 km from Moscow to Novosibirsk in 1 day. What is the average speed of the train in kilometers per hour throughout its journey?
+a) 100 km/hr
+b) 90 km/hr
+c) 110 km/hr
+d) 120 km/hr
+!a
+= 12,000 km in 5 days = 120 hours: 12,000 ÷ 120 = 100 km/h.
+
+? A rhombus with a perimeter of 20 cm has a diagonal that has a length of 8 cm. What is the length of the other diagonal?
+a) 4√2
+b) 4√3
+c) 3√3
+d) 6
+!d
+= Each side is 5. Half-diagonals form a right triangle with the side: 4² + h² = 5², so h = 3 and the diagonal is 6. (The booklet's choice was 3, which is only half the diagonal.)
+
+? Every year, the price of a Big Mac increases by 15%. If a Big Mac currently costs 145 pesos, around how much will it cost in 4 years?
+a) 254 pesos
+b) 270 pesos
+c) 284 pesos
+d) 195 pesos
+!a
+= 145 × 1.15⁴ ≈ 145 × 1.749 ≈ 254.
+
+? The amount of sodas sold, x, is inversely proportional to its price, y. Which of the following could be the equation that represents the relationship between the sodas sold and its price?
+a) xy = 40
+b) x/y = 40
+c) x²y² = 40
+d) x²y = 40
+!a
+= Inverse proportion means the product is constant: xy = k.
+
+? What is the length of the longest segment that can fit into a cube with sides 4 cm long?
+a) 8√3
+b) 4√3
+c) √51
+d) 4√2 + 5
+!b
+= The space diagonal of a cube with side s is s√3 = 4√3.
+
+? What is the point of intersection of the following lines?
+y = 2x + 1
+y = −2x − 3
+a) (0, 1)
+b) (1, −2)
+c) (−1, −1)
+d) (−1, −2)
+!c
+= 2x + 1 = −2x − 3 gives x = −1, then y = −1. (The booklet's second line ended in −2, which does not meet the first line at any choice.)
+
+? What is the value of one internal angle of a regular decagon?
+a) 1440
+b) 140
+c) 144
+d) 120
+!c
+= The angles total (10 − 2) × 180 = 1440; each is 1440 ÷ 10 = 144°.
+
+? For general exponential functions, where f(x) = bˣ, what should be the value of base b?
+a) A positive integer
+b) A negative integer
+c) A whole number
+d) A positive constant
+!d
+= The base must be a positive constant (and not 1); it need not be an integer.
+
+? Which is a possible value of x in the equation 2x² + 7x + 6 = 0?
+a) −2/3
+b) −2
+c) 2
+d) 3/2
+!b
+= 2x² + 7x + 6 = (2x + 3)(x + 2), so x = −3/2 or x = −2.
+
+? What is the domain of the given expression?
+22y / |x − 4|
+a) {x | x ∈ R, x ≠ 4}
+b) {x | x ∈ R, x ≠ ±4}
+c) {x | x ∉ W}
+d) {x | x = 4}
+!a
+= Only a zero denominator is excluded: |x − 4| = 0 when x = 4.
+
+? What is the mode of the following set of numbers?
+{1, 1, 2, 2, 4, 5, 5, 5, 7}
+a) 5
+b) 7
+c) 4
+d) 1
+!a
+= 5 appears three times, more than any other number.
+
+? If 1/x + 1/y = z, then z is equal to what?
+a) Insufficient information given.
+b) 2/(xy)
+c) (x + y)/(xy)
+d) 2/(x + y)
+!c
+= Use the common denominator xy: y/(xy) + x/(xy) = (x + y)/(xy).
+
+? What is the surface area of a cylinder with a height of 5 and a radius of 4?
+a) 72π
+b) 40π
+c) 32π²
+d) 69π + 32
+!a
+= 2πr² + 2πrh = 32π + 40π = 72π.
+
+? If every ⊗ represents 500,000 casualties, how many casualties are represented by this set of symbols?
+⊗ ⊗ ⊗ ⊗ ⊗
+a) 250,000
+b) 2,500,000
+c) 3,125,000
+d) 1,000,000
+!b
+= 5 × 500,000 = 2,500,000.
+
+? Given the figure below, what is the value of y?
+[[fig:q142]]
+a) √3
+b) 6
+c) 2√3
 d) 12
 !b
-= (x - 4)(x + 3) = 0, so x = 4 or x = -3.
+= In a 30-60-90 triangle the side opposite 30° (here 3) is half the hypotenuse, so y = 6.
 
-? If x + 1/x = 5, what is x^2 + 1/x^2?
-a) 23
-b) 25
-c) 27
-d) 10
-!a
-= Square both sides: x^2 + 2 + 1/x^2 = 25, so x^2 + 1/x^2 = 23.
-
-? (3a^2 b)^3 =
-a) 9a^6 b^3
-b) 27a^5 b^3
-c) 27a^6 b^3
-d) 3a^6 b^3
+? 5√75 + 2√3 = ?
+a) 7√78
+b) 7√225
+c) 27√3
+d) 4√3
 !c
-= Cube each factor: 3^3 = 27, (a^2)^3 = a^6, b^3.
+= 5√75 = 5 · 5√3 = 25√3; 25√3 + 2√3 = 27√3.
 
-? A line has slope 3 and y-intercept -2. What is y when x = 4?
-a) 10
-b) 12
-c) 14
-d) 6
+? What is the area of a triangle with a base of 5 and a height of 6?
+a) 4
+b) 30
+c) 60
+d) 15
+!d
+= ½ × 5 × 6 = 15.
+
+? Line ℓ is perpendicular to line λ, which has an equation of x = −2(y + 4). What is the slope of line ℓ?
+a) 2
+b) 1/2
+c) −1/2
+d) 4
 !a
-= y = 3x - 2 = 12 - 2 = 10.
+= Solve for y: y = −x/2 − 4, so λ has slope −1/2. The perpendicular slope is the negative reciprocal, 2.
 
-? |-7| - |3 - 5| =
+# ===================== Section 4: Verbal analogy (items 146-165) =====================
+@section english | Verbal analogy | 600
+? Cow : Plants :: Termite : _____
+a) Furniture
+b) Insect
+c) Wood
+d) Mound
+!c
+= A cow eats plants; a termite eats wood.
+
+? Thin : Portly :: Irate : _____
+a) Furious
+b) Calm
+c) Confused
+d) Organized
+!b
+= Thin and portly are opposites; the opposite of irate (angry) is calm.
+
+? Flowing : River :: Stagnant : _____
+a) Pond
+b) Ocean
+c) Lake
+d) Glacier
+!a
+= A river's water flows; a pond's water is still, or stagnant.
+
+? Eyes : Ophthalmologist :: Feet : _____
+a) Paleopathologist
+b) Podiatrist
+c) Orthopedist
+d) Gerontologist
+!b
+= An ophthalmologist treats eyes; a podiatrist treats feet.
+
+? Life : Death :: Coagulate : _____
+a) Celebrate
+b) Dissolve
+c) Destroy
+d) Oppose
+!b
+= Opposites: to coagulate is to thicken into a mass; the opposite is to dissolve.
+
+? Fire : Water :: Wood : _____
+a) Tree
+b) Axe
+c) Fire
+d) Water
+!c
+= Water destroys fire; fire destroys wood.
+
+? Human : Food :: Turbine : _____
+a) Water
+b) Spin
+c) Engineer
+d) Rotate
+!a
+= Food powers a human; water (or steam) powers a turbine.
+
+? Oppression : Revolution :: Eradication : _____
+a) Extinction
+b) Dissipation
+c) Emancipation
+d) Infection
+!a
+= Cause and effect: oppression leads to revolution; eradication leads to extinction.
+
+? Music : Emotions :: Pictures : _____
+a) Sadness
+b) Mysteries
+c) Memories
+d) Creativity
+!c
+= Music evokes emotions; pictures evoke memories.
+
+? Articulate : Words :: Emancipate : _____
+a) Workers
+b) Voters
+c) Unions
+d) Colleges
+!b
+= The booklet's answer: you articulate words and emancipate (set free, or give rights to) voters. "Workers" is also defensible.
+
+? Rice : Paddy :: ___ : ___
+a) Oil : Caves
+b) Staples : Stapler
+c) Car : Factory
+d) Teacher : Prep-School
+!c
+= Rice is produced in a paddy; a car is produced in a factory.
+
+? Policeman : Crime :: ___ : ___
+a) Broom : Dust
+b) Fireman : Rescue
+c) Soap : Skin
+d) Eraser : Write
+!a
+= A policeman gets rid of crime; a broom gets rid of dust.
+
+? Journalism : News :: ___ : ___
+a) Engineering : Structures
+b) Mathematics : Equations
+c) Pencils : Books
+d) Poets : Laureates
+!a
+= Journalism produces news; engineering produces structures.
+
+? Memories : Experiences :: ___ : ___
+a) Learning : People
+b) Money : Power
+c) Creativity : Pedigree
+d) Knowledge : Studies
+!d
+= Memories come from experiences; knowledge comes from studies.
+
+? Scalpel : Surgery :: ___ : ___
+a) Visualization : Photography
+b) Anesthesia : Numbness
+c) Mnemonic : Memorization
+d) Magnets : Poles
+!c
+= A scalpel is a tool used in surgery; a mnemonic is a tool used in memorization.
+
+? Tenable : Defensible :: ___ : ___
+a) Impossible : Viable
+b) Arduous : Difficult
+c) Credible : Justifiable
+d) Sweltering : Sun
+!b
+= Tenable and defensible are synonyms; so are arduous and difficult.
+
+? Xylophilia : Wood :: ___ : ___
+a) Petrophilia : Rock art or structures
+b) Anglophilia : Britain
+c) Logophilia : Pictures
+d) Retrophilia : Disco Music
+!b
+= Xylophilia is love of wood; Anglophilia is love of Britain. (Logophilia is love of words, not pictures.)
+
+? Madrid : Spain :: ___ : ___
+a) New York : U.S.A.
+b) Phnom Penh : Cambodia
+c) Almaty : Kazakhstan
+d) Sydney : Australia
+!b
+= Madrid is Spain's capital; Phnom Penh is Cambodia's capital. Almaty is not Kazakhstan's capital (Astana is). (The booklet's key says Almaty.)
+
+? Arbitration : To Settle :: ___ : ___
+a) Mastication : To Chew
+b) Application : To Reject
+c) Destruction : Edification
+d) Elimination : Obstruction
+!a
+= Arbitration is the act of settling; mastication is the act of chewing.
+
+? Washington : U.S.A. :: ___ : ___
+a) L'Ouverture : Haiti
+b) Napoleon : France
+c) Raffles : Hong Kong
+d) Togo : Japan
+!a
+= George Washington led the fight for U.S. independence; Toussaint L'Ouverture led Haiti's.
+
+# ===================== Section 5: Logical reasoning (items 166-175) =====================
+@section logic | Logical reasoning | 600
+? All red items are fruits. A banana is red. All rocks are red, therefore ______.
+a) The rock is a fruit.
+b) The rock is a hard.
+c) The rock could be a fruit.
+d) The rock is not a fruit.
+!a
+= Follow the stated logic, even if it is untrue in real life: rocks are red, and all red items are fruits, so a rock is a fruit.
+
+? When a fire burns, smoke is formed. When smoke is formed, sometimes there is a fire. If there is smoke ______.
+a) There is fire.
+b) There is no fire.
+c) There could be a fire.
+d) There will be fire.
+!c
+= Smoke only sometimes comes with fire, so all we can say is that there could be a fire.
+
+? If Steven has money, he eats ice cream. If Daniel has money, he buys ice cream and shares it with Steven. If only Steven is eating ice cream____________.
+a) Steven and Daniel had no money.
+b) Steven has no money.
+c) Daniel has no money.
+d) Steven and Daniel both have money.
+!c
+= If Daniel had money, he would be eating ice cream too. So Daniel has no money.
+
+? All parents are workers. Not all workers are married, and only some parents are married. Some childless people are workers. Therefore, _____________.
+a) Some workers have neither a spouse nor a child.
+b) All workers have children.
+c) All parents are married.
+d) No single workers are parents.
+!a
+= The booklet's answer: some workers are unmarried and some workers are childless, so some workers may have neither. The other choices contradict the premises.
+
+? In an unknown language "Ya smertel medveda, vsegda." means That over there is the bear's prey. In the same language, the sentence "Ya Otchizne krasniy medved," means That big bear is red. What word most probably means bear?
+a) "Ya"
+b) "Vsegda"
+c) "Medved"
+d) "Krasniy"
+!c
+= "Ya" appears in both but both sentences start with "That," so "Ya" is "that." The other shared word, medved/medveda, means bear.
+
+? When the university's basketball team does well, alumni contributions increase. When it doesn't it decreases. This year, the team did not do well, therefore____________.
+a) The team will do well next year.
+b) Alumni contributions will increase.
+c) Alumni contributions will remain the same.
+d) Alumni contributions will decrease.
+!d
+= The second rule applies directly: a poor season means contributions decrease.
+
+? Payment of salaries takes up most of the budget of high schools. The total paid by North High School for salaries is higher than that paid by East High School, but the total budget of East High School is lower than that of North High School, therefore________.
+a) North High School actually has an even greater portion of its budget allotted for salaries.
+b) The other expenses of East High School are higher than that of North High School's
+c) The total budget of North High School is higher.
+d) The portion of North High School's budget that goes to salaries is around 75%.
+!c
+= Only this one must be true: East's budget is lower, so North's is higher. Nothing given tells us the shares or the other expenses. (The booklet's key says B, which does not follow.)
+
+? There are 10 pencils that are divided among Johnny, Nicky and Art. If Johnny gives all his pencils to Art, Art will have more than half of all the pencils. If Art and Nicky combine their pencils, they will have exactly half of the pencils available. If Art has an even number of pencils, and if Nicky has more pencils than Art, how many pencils does Art have?
 a) 5
-b) -9
-c) 9
-d) -5
+b) 4
+c) 0
+d) 2
+!d
+= Art + Nicky = 5, so Johnny has 5; Johnny + Art > 5 means Art ≥ 1. Art is even and less than Nicky: Art = 2, Nicky = 3.
+
+@passage P-M1-bb Starting lineup
+The coach of the college basketball team needs to pick 5 players for the starting lineup from James, Franco, Miguel, Ricky, Dan, Martin, Josh and Chris. The starting lineup must include only one big man and one guard.
+Martin, Franco and Ricky are guards. Dan and Josh are big men.
+@endpassage
+
+? Which of the following are possible starting lineups?
+a) James, Franco, Chris, Josh, Miguel.
+b) Martin, Franco, Sam, Chris and Josh.
+c) Dan, James, Ricky, Martin, Josh.
+d) Dan, James, Miguel, Chris, Josh.
 !a
-= 7 - 2 = 5.
+= Only this lineup has exactly one guard (Franco) and one big man (Josh). The second has two guards and a player not on the list.
 
-? What is the sum of the interior angles of a pentagon?
-a) 360°
-b) 540°
-c) 720°
-d) 900°
-!b
-= (5 - 2) x 180° = 540°.
+? If Dan and Martin must start together, what is the only possible starting lineup?
+a) James, Martin, Dan, Chris, Josh
+b) Martin, Dan, Chris, Ricky, Franco
+c) Martin, Franco, Chris, Miguel, James
+d) Martin, Dan, Chris, Miguel, James
+!d
+= Dan is the one big man and Martin the one guard; the rest must be James, Miguel and Chris.
+@endgroup
 
-? What is the area of a triangle with base 12 and height 7?
-a) 42
-b) 84
-c) 19
-d) 38
+# ===================== Section 6: Reading comprehension (items 176-250) =====================
+@section reading | Reading comprehension | 4200
+@passage P-M1-r1 Passage 1: Culion Island (adapted from Ivan Henares)
+[1] Culion was called the "Island of the Living Dead" or the "Island of No Return." Once the largest leper colony in the world, it stands today as a stark reminder of life in the Philippines when leprosy was still an incurable disease, and a testament to how leprosy was eradicated not just in the Philippines but in the entire world. It shows how technology and advances in medicine have improved and changed the way we live today.
+[4] Culion was selected as the containment area of all those with leprosy in the Philippines during the American period. At that time, leprosy was incurable and the only way to stop its spread was to isolate all those afflicted with the disease. People with leprosy were rounded up like criminals to be sent to the island, most certainly to die given that there was no cure.
+[7] The government apprehended lepers, detained them and sent them for isolation on the island on ships every three months. 25 years after its founding, 16,138 lepers were patients on Culion's [8] roster, making it the largest leper colony in the world in its time. The large number of patients also made Culion a natural choice for scientists who sought the cure that will eradicate leprosy from the world.
+@endpassage
+
+? When was Culion founded as a leper colony?
+a) In the Spanish colonial era
+b) In the pre-Hispanic era
+c) In the post-World War 2 era
+d) The American period
+!d
+= Line 4: Culion was selected "during the American period."
+
+? Why was Culion needed?
+a) Leprosy was unsightly and people preferred to have lepers hidden away.
+b) Researchers needed subjects for the new cures they were creating.
+c) To stop the spread of leprosy, which was incurable.
+d) Lepers were not contributing to society, so they were sent to work in the island.
+!c
+= Leprosy was incurable, so isolation was the only way to stop its spread.
+
+? What does the word "roster" in line 8 most nearly mean?
+a) List
+b) Hospital
+c) Prison
+d) Wage Bill
 !a
-= (1/2)(12)(7) = 42.
+= 16,138 patients were "on Culion's roster," its list of patients.
 
-? A square has a diagonal of 8. What is its area?
-a) 16
-b) 32
-c) 64
-d) 16 sqrt(2)
+? Why was Culion referred to as the "Island of No Return?"
+a) All people who visit the island never come back.
+b) When lepers got treated in Culion, their diseases never returned.
+c) The government executed lepers in the island for the good of the general public.
+d) Lepers who were contained in the island were expected to die there of their disease or of natural causes.
+!d
+= Patients were sent there "most certainly to die given that there was no cure."
+
+? From the passage, it can be inferred that ________.
+a) Culion is no longer a leper colony.
+b) Lepers still form the majority of the population in Culion.
+c) Culion is now a major research center for the treatment of leprosy.
+d) The government created new leper colonies in response to increasing leper populations.
+!a
+= The passage says it was "once" the largest colony and now stands as a reminder of how leprosy was eradicated.
+@endgroup
+
+@passage P-M1-r2 Passage 2: Valentine, by Carol Ann Duffy
+| [1] Not a red rose or a satin heart.
+| [2] I give you an onion.
+| [3] It is a moon wrapped in brown paper.
+| [4] It promises light
+| [5] like the careful undressing of love.
+| [6] Here.
+| [7] It will blind you with tears
+| [8] like a lover.
+| [9] It will make your reflection
+| [10] a wobbling photo of grief.
+| [11] I am trying to be truthful.
+| [12] Not a cute card or a kissogram.*
+| [13] I give you an onion.
+| [14] Its fierce kiss will stay on your lips,
+| [15] possessive and faithful
+| [16] as we are,
+| [17] for as long as we are.
+| [18] Take it.
+| [19] Its platinum loops shrink to a wedding ring,
+| [20] if you like.
+| [21] Lethal.
+| [22] Its scent will cling to your fingers,
+| [23] cling to your knife.
+> *A kissogram is a person sent to kiss someone on behalf of a lover on special occasions like Valentine's.
+@endpassage
+
+? Why did the author place the line "Not a red rose or a satin heart" before line 2?
+a) To show her dislike for all forms of love
+b) To contrast with the unusual symbol of love that is the onion
+c) To convey her preference for a less romantic sort of love
+d) To preclude the references to it in the lines 21-23
 !b
-= Area of a square = (diagonal^2) / 2 = 64 / 2 = 32.
+= The usual symbols of love (rose, satin heart) set up a contrast with the onion she gives instead.
 
-? Kenji is 4 years older than Rin. The sum of their ages is 30. How old is Rin?
-a) 11
+? What do lines 7-8 refer to?
+a) The tears that their relationship will cause.
+b) The tears that onions induce in people
+c) Tears caused by infidelity
+d) Jealousy and fighting between the in-laws
+!a
+= "It will blind you with tears like a lover": the onion's tears stand for the tears love itself will cause.
+
+? Lines 13-15 and line 22 show that one reason the author used the onion for her metaphor is _________.
+a) Because it turns foul quickly, as love eventually does.
+b) Because it induces tears, like a quarrel between lovers.
+c) Because the onion provides shock value.
+d) Because the smell of an onion clings, just as lovers cling to each other and their memories.
+!d
+= Its kiss "will stay on your lips, possessive and faithful" and its scent "will cling": the onion lingers as lovers cling.
+
+? How does the poem flow from beginning to end?
+a) It starts with a broken relationship that eventually descends into murder.
+b) It starts with an insulting symbol and ends with a threatening symbol.
+c) It begins with the enchanting first encounters with love and descends into possessiveness, and finally, conflict.
+d) It starts and ends with condescending references to naïve love.
+!c
+= The poem moves from "the careful undressing of love" to "possessive and faithful" to the grim "Lethal ... knife."
+
+? What do lines 4-5, shown below, symbolize?
+"It promises light, like the careful undressing of love."
+a) It symbolizes the pleasant first adventures and experiences of love.
+b) It symbolizes unbridled lust.
+c) It is meant to be a literal representation of an onion
+d) It symbolizes the naïve lovers
+!a
+= Peeling the onion layer by layer is like discovering each other carefully at the start of love.
+
+? Why does the author mention the word knife in line 23?
+a) To show the relationship between the knife and the onion
+b) To end on a grim tone
+c) To represent the escalating of conflict between the lovers
+d) To hint that the lovers killed each other and their children
+!c
+= After "Lethal," the knife suggests that love's conflicts can grow dangerous.
+@endgroup
+
+@passage P-M1-r3 Passage 3: Sweden (adapted from Richard Heller, Forbes)
+[1] Swedish snapshot A: Shows a taxed-to-the-eyeballs welfare state where the government grabs more than 52% of the country's GDP—the highest percentage of any industrial country. A Swedish businessman who earns Euro 200,000 a year gets to keep just 49% of his paycheck. Of OECD countries, only France comes close to Sweden in taxing its most successful businesspeople.
+[4] Swedish snapshot B: Shows a booming economy bubbling with entrepreneurial activity. Growth is predicted to be 3.5% for 2001; inflation, 1.7%; unemployment, 4% (less than half the European average). In 1999, according to the European Information Technology Observatory, Sweden ranked first in the world in investment in information technology and telecommunications. Venture capital is pouring into Sweden, and labor productivity is rocketing: From 1990 to 1999 productivity climbed 47% in Sweden, against 39% in the U.S. and 31% (on average) in the EU. Last year, Sweden topped the global standings in R&D spending as a percentage of GDP with 3.7% (in the U.S. it was 3.1%), according to the OECD.
+[9] How to reconcile snapshots A and B? Is Sweden a bloated welfare state? Or a People's Republic of Entrepreneurs?
+[10] The answer is that it's a mixture of both. But the entrepreneurial part of the mix is rapidly gaining ascendancy. One yardstick is the number of business startups. They averaged 29,000 a year between 1984 and 1989 and 36,000 between 1994 and 1999, an increase of nearly 25%.
+[12] Cradle-to-grave security is the rule in Sweden, and has been since the early 1950s (the country went socialist in 1932). Go on the dole in Sweden, for example, and you can get 80% of your last job's pay for at least five years. Like to fish? The government will put you in a twelve-month program to learn how to be a fishing guide. Health care is free. So is education; hence those obscenely high taxes.
+[15] Less well known, however, is that starting in the early 1990s, Sweden finally woke up to the fact that to be successful, a country needs entrepreneurs. No entrepreneurs, no new businesses. No new businesses, rising unemployment. Rising unemployment, politicians looking for new jobs—or new careers. Deciding that they like their jobs, a new generation of Swedish Social Democrats has created a much more friendly environment for business. [17] Sweden is not a capitalistic heaven on earth, but it's not the hell on earth for entrepreneurs that it was until a few years ago.
+@endpassage
+
+? The Swedish government taxes what percent of the country's GDP?
+a) 47%
+b) 49%
+c) 52%
+d) 39%
+!c
+= Snapshot A: the government takes more than 52% of GDP.
+
+? How does "Swedish Snapshot A" contrast with "Swedish Snapshot B?"
+a) Snapshot A portrays Sweden negatively, while Snapshot B portrays it positively.
+b) Snapshots A and B portray Sweden as Communistic in nature.
+c) Snapshot B provides a positive interpretation of the data in Snapshot A.
+d) Snapshots A and B provide balanced portrayals of Sweden.
+!a
+= A shows a "taxed-to-the-eyeballs" welfare state; B shows a "booming economy."
+
+? How does Snapshot B support the fact that Sweden is a booming economy?
+a) By relaying anecdotes on the Swedish economy.
+b) By directly contrasting it with Snapshot A.
+c) By providing statistics.
+d) By quoting expert opinion.
+!c
+= Snapshot B is mostly numbers: growth, inflation, unemployment, productivity, R&D spending.
+
+? Why does the author refer to Sweden as a "People's Republic of Entrepreneurs?"
+a) To present Sweden as a model of an ideal, egalitarian society.
+b) To show Swedish totalitarianism.
+c) To discredit Sweden.
+d) To compare Sweden to a socialist state.
+!d
+= "People's Republic" echoes the names of socialist states, playfully combined with entrepreneurs.
+
+? How does the author respond to the questions posed in line 9?
+a) By saying that Snapshot B is correct
+b) By stating that it is an amalgamation of both descriptions
+c) By dismissing both statements as erroneous.
+d) By qualifying both statements as true on different levels.
+!b
+= Line 10: "The answer is that it's a mixture of both."
+
+? What happened to the number of startups between 1984 and 1999?
+a) It increased steadily
+b) It increased exponentially
+c) It stagnated
+d) It decreased slowly
+!a
+= From about 29,000 a year to 36,000 a year, an increase of nearly 25%.
+
+? According to the passage, why are taxes high in Sweden?
+a) Because of the high number of entrepreneurs
+b) Because funding for its business ventures is required
+c) Because health care and education is free.
+d) Because Sweden needs to fund its military
+!c
+= "Health care is free. So is education; hence those obscenely high taxes."
+
+? According to line 15, what does a country need to be successful?
+a) Taxes
+b) Entrepreneurs
+c) Bureaucrats
+d) GDP growth
+!b
+= "To be successful, a country needs entrepreneurs."
+
+? How did the Swedish Social Democrats respond to the new needs of Sweden?
+a) It democratized society.
+b) It lowered taxes back to normal levels for industrial countries.
+c) It created a more business friendly atmosphere.
+d) It gave jobs to entrepreneurs in government.
+!c
+= They "created a much more friendly environment for business."
+
+? From lines 17-18, it can be inferred that ______.
+a) The Swedes returned to socialism a few years ago.
+b) The Swedish Social Democrats cemented their hold on government by abolishing other parties.
+c) Entrepreneurs are starting to have a more difficult time doing business.
+d) The Swedes learned to construct a compromise between the extremes of socialism and capitalism.
+!d
+= Not a capitalist heaven, no longer a hell for entrepreneurs: a middle ground.
+@endgroup
+
+@passage P-M1-r4 Passages 4A and 4B: Genetic modification
+## Passage 4A (from Emily Anthes, The New York Times, March 9, 2013)
+[1] If patience is a virtue, then AquaBounty, a Massachusetts biotech company, might be the most virtuous entity on the planet.
+[2] In 1993, the company approached the Food and Drug Administration about selling a genetically modified salmon that grew faster than normal fish. In 1995, AquaBounty formally applied for approval. Last month, more than 17 years later, the public comment period, one of the last steps in the approval process, was finally supposed to conclude. But the F.D.A. has extended the deadline — members of the public now have until late April to submit their thoughts on the AquAdvantage salmon. It's just one more delay in a process that's dragged on far too long.
+[6] The AquAdvantage fish is an Atlantic salmon that carries two foreign bits of DNA: a growth hormone gene from the Chinook salmon that is under the control of a genetic "switch" from the ocean pout, an eel-like fish that lives in the chilly deep. Normally, Atlantic salmon produce growth hormone only in the warm summer months, but these genetic adjustments let the fish churn it out year round. As a result, the AquAdvantage salmon typically reach their adult size in a year and a half, rather than three years.
+[10] If the modified fish is approved, which could still happen later this year, it will be the first transgenic animal to officially enter the human food supply. Appropriately, it has been subjected to rigorous reviews, with scientists all over the country weighing in on whether it is fit for human consumption and what might happen if it was to make its way into the wild. Some environmentalists fear that the modified salmon might wriggle free from fish farms, start reproducing, and ultimately drive wild salmon populations to extinction. But scientists, including the F.D.A.'s experts, have concluded that the fish is just as safe to eat as conventional salmon and that, raised in isolated tanks, it poses little risk to wild populations.
+[16] This decision isn't meant to be made quickly; due scientific diligence requires time. But some suspect that political considerations have played a role in drawing the approval process out to tortuous lengths. Many of the members of Congress who oppose the modified fish represent states with strong salmon industries. And some nonprofit groups seem to be opposing the modified salmon reflexively, as part of an agenda to oppose all animal biotechnology, regardless of its safety or potential benefits.
+[20] We should all be rooting for the agency to do the right thing and approve the AquAdvantage salmon. It's a healthy and relatively cheap food source that, as global demand for fish increases, can take some pressure off our wild fish stocks. But most important, a rejection will have a chilling effect on biotechnological innovation in this country.
+[23] Some scientists may move abroad, to China, Argentina, India or another nation where the political climate is more favorable. (Indeed, some have already done so — researchers at the University of California, Davis, who have developed goats whose modified milk could be used to treat and prevent childhood diarrhea, are moving much of their operation to Brazil.) Others may decide not to pursue such research at all. If a company that has done everything right can't get its product approved, who else will be foolish enough to embark upon this kind of research? Who will finance it? Of course, all this would be just fine with some anti-biotech groups, which traffic in scare tactics rather than science. But it shouldn't be fine with the rest of us.
+[29] The F.D.A. must make sure that other promising genetically modified animals don't come to the same end. Of course every application needs to be painstakingly evaluated, and not every modified animal should be approved. But in cases like AquaBounty's, where all the available evidence indicates that the animals are safe, we shouldn't let political calculations or unfounded fears keep these products off the market. If we do that, we'll be closing the door on innovations that could help us face the public health and environmental threats of the future, saving countless animals — [32] and perhaps ourselves.
+## Passage 4B (from Helen Wallace, The Guardian)
+[1] Should we improve our genetic make-up so we live longer, healthier lives? At first, the answer to this question may seem obvious - we all dream of winning the battle against ageing. But the idea of genetic improvement is deeply flawed.
+[3] The term "eugenics" was first coined by Francis Galton in 1883 to mean 'truly' or 'purely' born. It was later developed as 'the science of the improvement of the human race by better breeding'. Galton's many disciples believed that traits such as intelligence, feeblemindedness, criminality, alcoholism and prostitution were all caused by genes passed on by parents to successive generations. Eugenicists developed research programmes into all these conditions, as well as medical conditions such as deafness, blindness, depression, cancer and schizophrenia. They also lobbied for compulsory sterilisation and incarceration of the genetically unfit and, eventually, in Nazi Germany, for euthanasia.
+[8] Modern genetics has improved our understanding of genetic disorders such as cystic fibrosis and sickle cell disease. However, there are also important debates about the extent to which prenatal screening programmes prejudge the value of disabled people's lives. Genetic research into more complex conditions - such as heart disease - can sometimes help to find clues about the biological mechanisms underlying such diseases. In addition, a high risk of some rare familial forms of cancer - including about 5% of breast cancer cases - have been traced to mutations in particular genes, passed from one generation to the next. But genetic research has not delivered the much-promised 'genetic revolution' in health - the prediction and prevention of common diseases in most people - or an explanation of intelligence, criminality, heart disease or schizophrenia.
+[14] What more and more research has shown is that the underlying assumptions of eugenics - that some people are born genetically superior to others - are simply wrong. For example, the growing global epidemic of obesity is caused by overeating and lack of exercise, not by an increase in 'genes for obesity'. Of more than 600 obesity genes that have been identified, only a handful have been relevant to just a small number of families with children who are unusually obese. This relative unimportance of genetic factors limits the potential of human genetic engineering to improve our quality of life. Even for those relatively rare conditions known as genetic disorders, the genetic mutation does not determine a person's quality of life or their other attributes and value as a human being.
+[20] Genetic research can sometimes help to find new treatments for disease, and today's experimental gene therapy (known as 'somatic gene therapy') may one day become safe enough to treat some people with serious conditions - but this is not the same as altering the genetic make-up that an individual passes on to their children and their grandchildren.
+[23] Changing genetic make-up (known as 'germline gene therapy') would involve enormous risks, experimenting on mothers and unborn babies, and would have unpredictable biological consequences which are passed to future generations. As most conditions are affected by many complex interactions between our biology and our environment, there is also likely to be little benefit to this approach.
+[26] Genetic enhancement is a dangerous fantasy, which distracts us from the real issues affecting our quality of life. According to the United Nations, poverty is still the world's biggest killer. A billion people are suffering from malnutrition and another billion are threatening their health by eating too much saturated fat and sugar. Many of the latter are also poor people, living in cities in developing countries, or on our own housing estates. Genetic engineering isn't going to help them - tackling the global fast food industry, agricultural subsidies and other social and environmental factors might.
+@endpassage
+
+? Passage A tackles what kind of salmon?
+a) Norwegian
+b) Pacific
+c) Atlantic
+d) Antarctic
+!c
+= "The AquAdvantage fish is an Atlantic salmon."
+
+? According to Passage A, what is the F.D.A.'s stance on the safety of genetically modified salmon for raising and consumption?
+a) It could be unsafe for consumption in some isolated cases.
+b) It is totally safe for consumption and may be bred alongside normal salmon.
+c) It is unsafe for consumption and will be banned.
+d) It is safe for consumption, but should be bred in isolated areas.
+!d
+= Safe to eat and, "raised in isolated tanks," little risk to wild salmon.
+
+? What did the genetic adjustment do to the salmon?
+a) It accelerated growth.
+b) It made the salmon disease-proof.
+c) It made salmon breeding in warm water possible.
+d) It increased the average salmon size and weight fourfold.
+!a
+= The salmon reach adult size in a year and a half instead of three years.
+
+? It can be inferred from lines 16-19 of Passage A that the process is taking longer than it should because of __________.
+a) Public protests on the issue
+b) Political opposition
+c) Lack of investors
+d) Movement of researchers to foreign countries
+!b
+= "Political considerations have played a role": opponents in Congress represent salmon-industry states.
+
+? What is the example given of researchers moving to foreign countries to do their work?
+a) China, India and Argentina have hired fresh graduates from American Universities.
+b) Some American researchers stopped doing research.
+c) European anti-Biotech groups hired researchers to do work against Bio Engineering in Switzerland.
+d) Scientists from the University of California moved to do their work in Brazil.
+!d
+= UC Davis researchers with the modified goats are moving much of their work to Brazil.
+
+? Why does the author of Passage A give emphasis to the last part of line 32 shown below?
+"…and perhaps ourselves."
+a) To underline the importance of developing Bio Engineering technology.
+b) To invoke a sense of urgency in the reader.
+c) To destroy the confidence of readers in the government.
+d) To link the dangers of Bio Engineering to humans.
+!a
+= Ending on saving "ourselves" stresses how much this technology could matter.
+
+? Who came up with the term eugenics found in line 3 of passage B?
+a) Helen Wallace
+b) Francis Galton
+c) Emily Anthes
+d) Lloyd Dalton
+!b
+= "The term 'eugenics' was first coined by Francis Galton in 1883."
+
+? What is the main premise of the science of eugenics?
+a) That humans with inferior genes should be isolated in islands
+b) That life is largely determined by genes and inherited traits
+c) That intelligence and health can never be inherited
+d) That genetics is only a very minor cause of social ills
+!b
+= Eugenicists believed traits from intelligence to criminality were caused by inherited genes.
+
+? How does the author of Passage B refute the belief of the followers of eugenics?
+a) By flatly dismissing it as insufficiently researched
+b) By giving examples of "abnormal" people who succeeded
+c) By presenting Genetic Engineering as a viable solution
+d) By explaining how a person's lifestyle, not genetics, has a bigger effect on his quality of life.
+!d
+= Example: obesity comes from overeating and lack of exercise, not from "genes for obesity."
+
+? What is the main idea of Passage B?
+a) Genetic Engineering is dangerous for the environment.
+b) Genetic Engineering is not the solution to the world's problems
+c) The fast food industry and the environment are the major issues of the day.
+d) Eugenics is a dangerous science that should be suppressed.
+!b
+= Genetic enhancement is "a dangerous fantasy" that distracts from real problems like poverty.
+
+? Which of the following is the main difference between Passage A and B?
+a) Passage A talks about Genetic Engineering on animals, while passage B talks about Genetic Engineering on humans.
+b) They have identical topics.
+c) Passage A talks about the political implications of science while Passage B talks about how science is used by politics.
+d) Passage A is hostile to Bio Engineering while Passage B is in support of it.
+!a
+= A is about modified salmon; B is about altering human genes.
+
+? Both authors would agree that Genetic Engineering is ____.
+a) Insignificant
+b) Powerful
+c) Highly unstable
+d) Unethical
+!b
+= A sees great promise; B warns of enormous risks. Both treat it as a powerful technology.
+
+? Unlike Passage B, Passage A ______.
+a) Uses a lot of anecdotes to support her theory
+b) Portrays politics as an irrelevant force
+c) Makes greater use of statistics and data to support her claims
+d) Generally takes a supportive stance towards genetic engineering
+!d
+= Passage A argues the F.D.A. should approve the salmon; B is critical.
+
+? How would the author of Passage B react to the developments in Passage A?
+a) With outright rejection, since genetic engineering should be done away with entirely.
+b) With caution, since this development in genetics could later be used on humans.
+c) With unrestrained optimism, since it will solve world hunger.
+d) With disgust, because of the involvement of politics in science.
+!b
+= B accepts some genetic research but warns against altering human genes, so she would be cautious.
+@endgroup
+
+@passage P-M1-r5 Passage 5: College admissions (from Sam Dillon, The New York Times)
+[1] Harvard turned down 1,100 student applicants with perfect 800 scores on the SAT math exam. Yale rejected several applicants with perfect 2400 scores on the three-part SAT, and Princeton turned away thousands of high school applicants with 4.0 grade point averages. Needless to say, high school valedictorians were a dime a dozen.
+[4] It was the most selective spring in modern memory at America's elite schools, according to college admissions officers. More applications poured into top schools this admissions cycle than in any previous year on record. Schools have been sending decision letters to student applicants in recent days, and rejection letters have overwhelmingly outnumbered the acceptances.
+[7] Stanford received a record 23,956 undergraduate applications for the fall term, accepting 2,456 students, meaning the school took 10.3 percent of applicants.
+[9] Harvard College received applications from 22,955 students, another record, and accepted 2,058 of them, for an acceptance rate of 9 percent. The university called that "the lowest admit rate in Harvard's history." Applications to Columbia numbered 18,081, and the college accepted 1,618 of them, for what was certainly one of the lowest acceptance rates this spring at an American university: 8.9 percent.
+[13] "There's a sense of collective shock among parents at seeing extraordinarily talented kids getting rejected," said Susan Gzesh, whose son Max Rothstein is a senior with an exemplary record at the Laboratory School, a private school associated with the University of Chicago. Max applied to 12 top schools and was accepted outright only by Wesleyan, New York University and the University of Michigan.
+[16] "Some of his classmates, with better test scores than his, were rejected at every Ivy League School," Ms. Gzesh said.
+[17] The brutally low acceptance rates this year were a result of an avalanche of applications to top schools, which college admissions officials attributed to three factors. First, a demographic bulge is working through the nation's population — the children of the baby boomers are graduating from high school in record numbers. The federal Department of Education projects that 3.2 million students will graduate from high school this spring, compared with 3.1 million last year and 2.4 million in 1993. (The statistics project that the number of high school graduates will peak in 2008.) Another factor is that more high school students are enrolling in college immediately after high school. In the 1970s, less than half of all high school graduates went directly to college, compared with more than 60 percent today, said David Hawkins, a director at the National Association of College Admission Counseling.
+[23] The third trend driving the frantic competition is that the average college applicant applies to many more colleges than in past decades. In the 1960s, fewer than 2 percent of college freshmen had applied to six or more colleges, whereas in 2006 more than 2 percent reported having applied to 11 or more, according to The American Freshman: National Norms for Fall 2006, an annual report on a continuing long-term study published by the University of California, Los Angeles.
+[27] "Multiple applications per student," Mr. Hawkins said, "is a factor that exponentially crowds the college admissions environment." One reason that students are filing more applications is the increasing use of the Common Application, a form that can be completed and filed via the Internet.
+[30] The ferocious competition at the most selective schools has not affected the overall acceptance rate at the rest of the nation's 2,500 four-year colleges and universities, which accept an average of 70 percent of applicants.
+[32] "That overall 70 percent acceptance rate hasn't changed since the 1980s," Mr. Hawkins said.
+[33] But with more and more students filling out ever more applications, schools like the California Institute of Technology received a record number of applications this year — 3,595, or 8 percent more than last year — and admitted 576 students. Among so many talented applicants, a prospective student with perfect SAT scores was not unusual, said Jill Perry, a Caltech spokeswoman.
+[37] "The successful students have to have shown some passion for science and technology in high school or their personal life," Ms. Perry said. "That means creating a computer system for your high school, or taking a tractor apart and putting it back together."
+[39] The competition was ferocious not only at the top universities, but at selective small colleges, like Williams, Bowdoin and Amherst, all of which reported record numbers of applications.
+[41] Amherst received 6,668 applications and accepted 1,167 students for its class of 2011, compared with the 4,491 applications and 1,030 acceptance letters it sent for the class of 2002 nine years ago, said Paul Statt, an Amherst spokesman.
+[43] "Many of us who went to Amherst three decades ago know we couldn't get in now; I know I couldn't," said Mr. Statt, who graduated from Amherst in 1978.
+@endpassage
+
+? According to the passage, Harvard College has an acceptance rate of ____%.
+a) 8
+b) 5
+c) 3
+d) 9
+!d
+= Line 9: 2,058 of 22,955, "an acceptance rate of 9 percent."
+
+? What does the phrase "a dime a dozen," used to describe valedictorian applicants in line 3, most nearly mean?
+a) Hard to find
+b) Common
+c) In high demand
+d) Cheap
+!b
+= "A dime a dozen" means very common.
+
+? Why were parents shocked by the results of the previous admissions cycle?
+a) Extraordinarily talented kids were getting rejected by colleges
+b) There were too many applicants to the colleges
+c) Acceptance rates were brutally low
+d) Perfect SAT scores were no longer enough
+!a
+= Ms. Gzesh: "collective shock among parents at seeing extraordinarily talented kids getting rejected."
+
+? Which of the following is not mentioned as a contributing factor to the low acceptance rates in the top colleges?
+a) Multiple applications per student
+b) The high number of high school graduates
+c) More students are enrolling in college right after high school
+d) Super-students with high test scores, stellar grades and outstanding activities have become more common.
+!d
+= The three factors named are more graduates, more going straight to college, and more applications each.
+
+? This quote about Caltech applicants below, from line 37 of the passage indicates that _______.
+"The successful students have to have shown some passion for science and technology in high school or their personal life…"
+a) Applicants to Caltech need to have created a computer system independently while in high school.
+b) Caltech does not hold extracurricular activities in the humanities in high regard.
+c) Because of the highly competitive applicant pool, applicants need to distinguish themselves with activities that clearly show their passion.
+d) Science and technology are always given the most value in college admissions for all schools.
+!c
+= Perfect scores were common, so applicants stood out by showing real passion.
+
+? The tone in lines 1-3 can best be described as ________.
+a) Excited
+b) Matter-of-factly
+c) Sarcastic
+d) Stricken
+!b
+= The opening simply lists facts about rejections, without emotion.
+
+? What would be an appropriate title for the passage?
+a) Selectivity in Today's Colleges.
+b) Destruction of Hopes and Dreams
+c) The End of the American Dream
+d) Ivy League Admissions
+!a
+= The passage covers top universities and small colleges, so "Ivy League" alone is too narrow.
+
+? What is the author's purpose for writing this passage?
+a) To entertain
+b) To persuade
+c) To inform
+d) To criticize
+!c
+= It is a news report full of figures and quotes.
+
+? What does Mr. Statt's statement in line 43 regarding college admissions imply?
+a) Students have it easier these days.
+b) Amherst decreased its number of enrollees this year.
+c) Colleges everywhere have raised the bar for admissions significantly.
+d) Admission to college was less competitive before.
+!d
+= He could not get into his own college now, so admission used to be easier.
+
+? What is the main idea of the passage?
+a) The Ivy League admissions process is ridiculously outdated.
+b) Admission to America's top colleges has become fiercely competitive.
+c) Top schools should accept more students to help stymie the intense competition for limited slots.
+d) Extraordinary students with stellar grades, test scores and activities should prepare for eventual rejection.
+!b
+= Every part of the passage describes record selectivity at top schools.
+@endgroup
+
+@passage P-M1-r6 Passage 6: Remembering Kurosawa (adapted from Donald Richie, Criterion.com)
+[1] Not that he himself wanted to be remembered. Rather, he wanted his work to be remembered. He once wrote: "Take 'myself,' subtract 'movies,' and the result is 'zero.'" It was as though he thought he did not exist except through his movies. When I was writing my book about him, he sometimes complained that there was nothing to write about if I persisted in asking him about himself. He became interested in my project only when he learned it was to be called The Films of Akira Kurosawa.
+[5] He was interested in practice—how to make films more convincing, more real, more right. He would have agreed with Picasso's remark that when critics get together they talk about theory, but when artists get together they talk about turpentine. He was interested in focal lengths, in multiple camera positions, in color values, just as he was interested in convincing narrative, in consistent characters, and in the moral concern that was his subject.
+[8] I do not think he even considered himself an artist. He talked about his methods as though he were a carpenter or a mason. And he was old-fashioned enough to believe in the traditional Japanese lack of distinction between the arts and the crafts.
+[10] Though he sometimes said that he photographed merely in order to have something to edit, he was nonetheless very particular about how and what he filmed. He had the castle for Throne of Blood dismantled, unphotographed, when he found that the carpenters had used nails, an anachronism the long-distance lens would have readily revealed; he allegedly had assistants pour twenty years' worth of tea into the teacups for the hospital scenes of Red Beard, in order to achieve the proper patina.
+[14] To exercise such complete control, Kurosawa had also to exhibit such socially unattractive qualities as egotism and a dictatorial disposition. "Though I am certainly not a militarist," he once said, "if you compare a production unit to an army, then the script is the battle flag and the director is the commander of the front line."
+[17] I remember a number of consequently bellicose blowups, lots of storming off the set, and an unfortunate habit of needling individuals in order to show the others what awaited if they did not behave. It was through the employment of such perhaps necessary strategies that he had earned his sobriquet of Tenno—the Emperor—a title not at all popular in postwar Japan.
+[20] It was, indeed, Kurosawa's concern for perfecting the product that led to his later reversals. Though many film companies would have been delighted by such directorial devotion, Japanese studios are commonly more impressed by cooperation than by innovation. They thus refused to fund his films. He occasionally did not finish a production on time and/or went over the amount of money budgeted; they said he was expensive, difficult to work with. And he was famously uncooperative with the media.
+[24] As a result, his films became fewer. Convinced that Kagemusha would never get made, Kurosawa spent his time painting pictures of every scene—this collection would have to take the place of the unrealized film. He had, like many other directors, long used storyboards. These now blossomed into whole galleries—screening rooms for unmade masterpieces.
+[27] Finally, fully abandoned by big-business Japan, Kurosawa had to search for funds elsewhere—Russia, the USA, France. Like Lear himself, he wandered the blighted heath to get the money for Ran. All of this was then seen by the local media as yet more proof of horrid Western influence on his films. Once, exasperated by this repeated canard, he said: "I hear a lot about foreigners being able to understand my movies, but I certainly never thought of them when I was making the films. Perhaps because I am making them for today's young Japanese, I find a Western-looking format most practical, but I really only make my pictures for young Japanese in their twenties."
+[32] With the young, the director was different. During one of his birthday parties—there were some Mosfilm guests, so it must have been 1975, when negotiations were concluding on Dersu Uzala—it had been all business talk and grumpiness, and then Kurosawa's little grandson toddled in. The change in the director was so swift, so dramatic, that I was as surprised as the Soviets were. The stern figure of authority, the Emperor himself, melted before our eyes, and here was a doting grandpa and a smiling, trusting grandchild—since children liked him as much as he liked them: just look at the kids in Rhapsody in August, the little tubercular patient in Drunken Angel, even that baby in Rashomon.
+[37] He was very fond not only of the young, but older kids as well. It was perhaps another birthday, or a celebration of some sort, when the much younger director Nagisa Oshima suddenly approached Kurosawa. Everyone turned to stare. Oshima had never before spoken to Kurosawa, would have refused to, had attacked him, as well as many another grown-up Japanese film director.
+[40] And here was the young perpetrator again setting upon his aging target. But now his purpose was different. I was near enough to the two that I could hear Kurosawa being congratulated, on whatever the occasion was, but also being addressed as "sensei," a title of the highest respect, "teacher" plus "master."
+[42] What had happened? I have no idea. Perhaps Oshima had reconsidered, and just as Shohei Imamura later decided that his mentor, Yasujiro Ozu, was not the calcified creator he had earlier accused him of being but a teacher from whom he had learned much, so Oshima had come to recognize the worth of Kurosawa.
+[45] I wonder what Kurosawa made of this. There is no knowing, but it might have seemed to him a kind of vindication—the most noticeably rebellious of the young rebels was now seeking him out, an indication that his films, always moral and even toward the end moralistic, held lessons that could be imparted across the generations.
+[48] And that was what he valued most. Who he himself was interested him very little, because just as he insisted that his heroes neglect the past and live only in the present, so was he unconcerned with anything that had happened to him.
+[50] He perhaps initially thought that in my book I was after a summing-up, a taking into account of the past but not the present. If so, then it would follow that I was not properly concerned with life. Life is not that.
+[52] And in Kurosawa's films, the major theme is that the heroes are always, from Sugata on, not being but becoming. They live in a present where, though history may indicate, it does not define. You cannot sum up a living person. You can sum up only the dead.
+[54] Maybe that is why the films of Kurosawa remain so alive and why this dedicated director, about whom we really don't know all that much, becomes so admirably the sum of all of his parts.
+@endpassage
+
+? Why was Kurosawa only interested in the author's project when he learned it was to be called "The Films of Akira Kurosawa?"
+a) Kurosawa had an unfulfilled ego.
+b) He was flattered by the title.
+c) It will help him become remembered by the future generations of the world, which was his objective.
+d) He did not believe that he could be written or talked about without his films, because his life was only about his films.
+!d
+= "Take 'myself,' subtract 'movies,' and the result is 'zero.'"
+
+? Why does Picasso use the word turpentine in line 6?
+a) He wanted to convey the fact that artists were more concerned with the practical side of art, not theory.
+b) He wanted to show how artists were obsessed over the emotions and feelings that their works invoke.
+c) Artists were impractical, and thus discussed only mundane concerns.
+d) He wanted it to complement the discussion on theory by critics.
+!a
+= Turpentine is a practical painting material: artists talk about practice, critics about theory.
+
+? Kurosawa had the castle from which film dismantled because it used nails?
+a) Rashomon
+b) Throne of Blood
+c) Kagemusha
+d) Sugata
+!b
+= "He had the castle for Throne of Blood dismantled."
+
+? Why did Kurosawa gain the title of "Tenno?"
+a) Because he made only ten films in his life as a matter of principle.
+b) Because of his destructive nature in and out of work.
+c) Because of his dictatorial style as director.
+d) Because of the fame he garnered in Japan and abroad.
+!c
+= His blowups and commanding control on set earned him the nickname "the Emperor."
+
+? What did Kurosawa do when he realized that local organizations and companies would not fund his films?
+a) He gave up and focused on less expensive films, and was thus able to continue his work.
+b) He immigrated to America to gain funding.
+c) He made detailed storyboards of his unmade films and looked for funding abroad.
+d) He quit filmmaking for the rest of his life, and focused on taking care of his grandchildren and negotiating film contracts instead.
+!c
+= He painted every scene of Kagemusha and searched for funds in Russia, the USA and France.
+
+? What did the event in lines 33-36 show about Kurosawa?
+a) Kurosawa was still obsessed over minor details in his later years.
+b) The Soviets from Mosfilm had an easy time negotiating, since Kurosawa was desperate for funding.
+c) Kurosawa had another side to his strict and dictatorial nature.
+d) Age had tempered Kurosawa's attitude.
+!c
+= With his grandson, "the Emperor himself, melted": a gentle side beneath the sternness.
+
+? What do lines 38-39 imply about Kurosawa?
+a) He was not popular among Japanese filmmakers.
+b) His reputation was tarnished by his collaboration with Mosfilm.
+c) Oshima had a personal grudge against Kurosawa because he fired him when he was just beginning in the industry.
+d) Kurosawa was never seen as a sensei by anybody before or after the meeting.
+!a
+= Oshima had attacked him and other older directors, so younger filmmakers did not all admire him.
+
+? What does the word vindication, mentioned in line 45, mean for Kurosawa?
+a) It gave him approval to make even more films after rejection by Japanese producers.
+b) It affirmed the influence and greatness of his films, after the doubts cast over him by his countrymen.
+c) It let him retire peacefully and return to the life he had before filmmaking.
+d) It fulfilled his desire to become known as the greatest Japanese filmmaker of his generation.
+!b
+= Even the most rebellious young director now honored him, proving his films' lessons lasted.
+
+? Lines 45-49 indicate that ________.
+a) Kurosawa was still obsessed over his reputation.
+b) Kurosawa had created his newest films to cement his legacy.
+c) Kurosawa was about to die, and intended to pass on his experience to a successor.
+d) Kurosawa was always more concerned about imparting lessons to future generations
+!d
+= "That was what he valued most": lessons passed across generations, not himself.
+
+? Why does the author say that you "can sum up only the dead" in line 53?
+a) Life was, in Kurosawa's point of view, only about the past.
+b) To contrast with the perception that he was "summing up" Kurosawa's life
+c) To point out a common misconception among scholars of Kurosawa
+d) Kurosawa will always remain a mysterious figure whom we may never know well enough.
+!b
+= Kurosawa may have thought the book was a summing-up; the author answers that a living person cannot be summed up.
+@endgroup
+
+@passage P-M1-r7 Passage 7: from Pride and Prejudice, by Jane Austen
+> In the story, Elizabeth had just expressed her gratitude to Mr. Darcy, whom she dislikes, for his assistance to her family. She left little doubt that her feelings about him had completely changed. Darcy replies:
+[1] 'If you will thank me,' he replied, 'let it be for yourself alone. That the wish of giving happiness to you might add force to the other inducements which led me on, I shall not attempt to deny. But your family owe me nothing. Much as I respect them, I believe I thought only of you.'
+[3] Elizabeth was too much embarrassed to say a word. After a short pause, her companion added, 'You are too generous to trifle with me. If your feelings are still what they were last April, tell me so at once. My affections and wishes are unchanged; but one word from you will silence me on this subject for ever.'
+[5] Elizabeth, feeling all the more than common awkwardness and anxiety of his situation, now forced herself to speak; and immediately, though not very fluently, gave him to understand that her sentiments had undergone so material a change since the period to which he alluded, as to make her receive with gratitude and pleasure his present assurances. The happiness which this reply produced was such as he had probably never felt before, and he expressed himself on the occasion as sensibly and as warmly as a man violently in love can be supposed to do. Had Elizabeth been able to encounter his eyes, she might have seen how well the expression of heartfelt delight diffused over his face became him; but, though she could not look, she could listen, and he told her of feelings which, in proving of what importance she was to him, made his affection every moment more valuable.
+[11] They walked on, without knowing in what direction. There was too much to be thought, and felt, and said, for attention to any other objects.
+@endpassage
+
+? The phrase "If you will thank me" in line 1 indicates that _______.
+a) Mr. Darcy was egotistical.
+b) Mr. Darcy was looking for a favor from Elizabeth.
+c) Mr. Darcy did something good for Elizabeth's family.
+d) Mr. Darcy helped everyone in town with their problems.
+!c
+= She is thanking him for his assistance to her family.
+
+? What does the word "inducements" in line 2 most nearly mean?
+a) Motives
+b) Initiatives
+c) Thoughts
+d) Punishments
+!a
+= Inducements are the reasons, or motives, that "led me on."
+
+? What does the phrase "I believe I thought only of you," in line 2 mean?
+a) Mr. Darcy did not care at all for Elizabeth's family.
+b) Mr. Darcy did it out of his affection for Elizabeth.
+c) Mr. Darcy was an obsessive and mad person.
+d) Mr. Darcy only wanted to return a favor to Elizabeth for her help.
+!b
+= He helped her family because he loved her.
+
+? Why was Elizabeth embarrassed by Darcy's remarks?
+a) She was flattered and shocked by his unexpected remarks.
+b) Darcy was making her family look helpless.
+c) Darcy was being rude to Elizabeth
+d) Elizabeth felt that Darcy was trying to embarrass her again.
+!a
+= His open declaration that he thought only of her took her by surprise.
+
+? What does the word "trifle" mentioned in line 3 most nearly mean?
+a) To eat
+b) To dabble
+c) To squander
+d) To give back
+!b
+= To trifle with someone is to toy or dabble with their feelings, not treating them seriously.
+
+? What did Darcy wish to express in lines 3-5?
+a) That if Elizabeth still dislikes him, she only needs to say so, then he will leave her life.
+b) That he is willing to make peace, even if they hated each other before.
+c) That their love has never faltered at all.
+d) That he had no affection for her at all.
+!a
+= "One word from you will silence me on this subject for ever."
+
+? What did Mr. Darcy feel about Elizabeth's reaction in lines 6-8?
+a) Regret
+b) Happiness
+c) Pride
+d) Shame
+!b
+= "The happiness which this reply produced was such as he had probably never felt before."
+
+? Though Elizabeth was not able to see Darcy's affection visually, ____.
+a) Darcy conducted himself in such a manner that showed it.
+b) Darcy's words expressed it.
+c) Darcy still showed his contempt through his body language.
+d) It showed in his actions.
+!b
+= "Though she could not look, she could listen, and he told her of feelings..."
+
+? What does the word "alluded" in line 6 most nearly mean?
+a) Referenced
+b) Withheld
+c) Remembered
+d) Neglect
+!a
+= "The period to which he alluded" is the time he referred to (last April).
+
+? Line 11 shows that _______.
+a) They did not mind each other because of the awkwardness that came about.
+b) They were in love, and could not mind anything else.
+c) They were expressing resentment, and so did not talk much.
+d) Although they admitted that they liked each other, they could not actually converse with each other properly.
+!b
+= They walked without knowing where, too absorbed in each other to notice anything else.
+@endgroup
+
+@passage P-M1-r8 Passage 8: Invictus, by William Ernest Henley
+| [1] Out of the night that covers me,
+| [2] Black as the Pit from pole to pole,
+| [3] I thank whatever gods may be
+| [4] For my unconquerable soul.
+| [5] In the fell clutch of circumstance
+| [6] I have not winced nor cried aloud.
+| [7] Under the bludgeonings of chance
+| [8] My head is bloody, but unbowed.
+| [9] Beyond this place of wrath and tears
+| [10] Looms but the Horror of the shade,
+| [11] And yet the menace of the years
+| [12] Finds, and shall find, me unafraid.
+| [13] It matters not how strait the gate,
+| [14] How charged with punishments the scroll.
+| [15] I am the master of my fate:
+| [16] I am the captain of my soul.
+@endpassage
+
+? What is the pit being referred to in line 2?
+a) The pit of his enemies
+b) An executioner's pit
+c) Hell
+d) His grave
+!c
+= "The Pit" is a traditional name for hell, used here for utter darkness.
+
+? In lines 3-4, the author expresses his ___________.
+a) Pride at being unbeaten or unconquered.
+b) Defiance of fate
+c) Appreciation of his will to survive
+d) Indebtedness to the gods
+!d
+= The booklet's answer: he thanks "whatever gods may be" for his soul, expressing gratitude to them.
+
+? What does the word circumstance in line 5 refer to?
+a) His situation
+b) His blessedness
+c) His mentality
+d) His indomitable attitude
+!a
+= "The fell clutch of circumstance" is the cruel grip of his situation.
+
+? When the author wrote that he has "not winced nor cried aloud," what was he trying to express?
+a) That he was suffering much
+b) That he will not complain or back down to the circumstances that befell him
+c) That he was weakened by long periods of trying to fight
+d) That he will not go against fate anymore.
+!b
+= He has borne his suffering without flinching or complaining.
+
+? Lines 7-8 would most likely convey an image of ________.
+a) A helpless prisoner being executed
+b) A madman inflicting wounds on himself
+c) A soldier fighting on despite his wounds
+d) An animal that remains hostile despite being caged.
+!c
+= "Bloody, but unbowed": wounded but still standing and fighting.
+
+? What lies in the "beyond" being referred to in line 9?
+a) Safety and peace
+b) More suffering and darkness
+c) Memories and regrets
+d) The warm embrace of the gods
+!b
+= Beyond "this place of wrath and tears" looms only "the Horror of the shade."
+
+? What does the author say he is as the "menace of the years" finds him?
+a) Fearless
+b) Destitute
+c) Cold and just barely alive
+d) Desperate
+!a
+= It "finds, and shall find, me unafraid."
+
+? What beckons for the author in line 14?
+a) Peace
+b) A short break from suffering
+c) Death
+d) Even more suffering and punishment
+!d
+= "How charged with punishments the scroll": more punishment may await him.
+
+? The words in lines 15-16 are a statement of __________.
+a) Fear
+b) Impudence
+c) Defiance
+d) Effrontery
+!c
+= "I am the master of my fate": he defies whatever comes.
+
+? Based on the tone and content of the passage, the title Invictus probably means __________.
+a) Fearless
+b) Unconquerable
+c) Vanquished
+d) Protected by the gods
+!b
+= Invictus is Latin for unconquered, echoing "my unconquerable soul."
+@endgroup
+
+# ===================== Section 8: Numerical ability (items 251-275) =====================
+@section numerical | Numerical ability | 900
+? In this set of numbers, what is the mode?
+{0, 2, 3, 4, 4, 5, 6}
+a) 0 and 6
+b) 24
+c) 4
+d) 3
+!c
+= 4 appears twice; every other number once.
+
+? You got an average score of 72 over 100 in three tests. If an average of 75 is passing and you only have one more test, what score must you get in that test to get a passing mark?
+a) 92
+b) 82
+c) 84
+d) 78
+!c
+= You need 4 × 75 = 300 in total and have 3 × 72 = 216, so 84.
+
+? What is the probability of getting a perfect score in 3 items of a test that have 5 choices per item?
+a) 125
+b) 3/15
+c) 1/64
+d) 1/125
+!d
+= (1/5)³ = 1/125.
+
+? A rocket travels at a speed of 3 miles per second. How far would it have traveled at constant speed if the rocket was traveling for 1 hour?
+a) 10,800 miles
+b) 5,400 miles
+c) 3,600 miles
+d) 12,504 miles
+!a
+= 3 × 3,600 seconds = 10,800 miles.
+
+? Gabriel is 3 years younger than Frank at the moment. When their ages are doubled, Frank is 6 years older than Gabriel. Finally, the current total of their ages right now is 17. Which of the following could be Gabriel's age right now?
+a) 15 years old
+b) 7 years old
+c) 17 years old
+d) 20 years old
+!b
+= G + (G + 3) = 17, so G = 7 (Frank is 10).
+
+? Chris can finish painting a wall in 6 hours. Gretchen can finish painting the same wall twice as fast as Chris does. How quickly can they finish painting the wall together?
+a) 3 hours
+b) 1 hour
+c) 4 hours
+d) 2 hours
+!d
+= Gretchen takes 3 hours. 1/6 + 1/3 = 1/2 of the wall per hour, so 2 hours.
+
+? The Ateneo has 18,000 applicants every year. Only 25% of these applicants will be accepted into the college and only the top 10% of the accepted students can take honors courses in the School of Management. How many students can take honors courses in the School of Management?
+a) 520
+b) 450
+c) 1000
+d) 840
+!b
+= 18,000 × 0.25 = 4,500; 10% of that is 450.
+
+? A chemist wants to mix a 5% alcohol solution with a 10% alcohol solution to make an 8% solution. If there are 3 liters of the 10% solution, around how many liters of the 5% solution does he need to get an 8% solution?
+a) 4.6 liters
+b) 6 liters
+c) 2 liters
+d) 10.3 liters
+!c
+= 0.05v + 0.10(3) = 0.08(v + 3), so 0.3 − 0.24 = 0.03v and v = 2. (The booklet's key says 4.6.)
+
+? Rachel saved 100,000 pesos in a bank that has an interest rate of 5% per annum. Around how much money will she have in 5 years if the amount earned from the interest is deposited with the original amount?
+a) 121,530 pesos
+b) 127,627 pesos
+c) 105,000 pesos
+d) 115,762 pesos
+!b
+= Compound interest: 100,000 × 1.05⁵ ≈ 127,628.
+
+? 10 students in section A play Ultimate while 14 play basketball. If 4 of the students who play Ultimate play basketball too, how many students play basketball only?
+a) 3
 b) 13
-c) 15
-d) 17
-!b
-= R + (R + 4) = 30, so R = 13.
+c) 10
+d) 7
+!c
+= 14 − 4 = 10.
 
-? A can finish a job in 4 days and B in 12 days. Working together, how many days do they take?
+? What is the median of this set of numbers?
+{1, 2, 3, 4, 5, 6}
 a) 3
 b) 4
-c) 6
-d) 8
-!a
-= 1/4 + 1/12 = 4/12 = 1/3 job per day, so 3 days.
-
-? How many liters of pure alcohol must be added to 12 liters of a 25% alcohol solution to make a 40% solution?
-a) 2
-b) 3
-c) 4
-d) 6
-!b
-= (3 + a) / (12 + a) = 0.4, so 3 + a = 4.8 + 0.4a, 0.6a = 1.8, a = 3.
-
-? What is the median of 12, 15, 11, 20, 18, 15, 9?
-a) 14
-b) 15
-c) 16
-d) 18
-!b
-= Sorted: 9, 11, 12, 15, 15, 18, 20. The middle (4th) value is 15.
-
-? In how many different orders can the letters of MANGO be arranged?
-a) 25
-b) 60
-c) 120
-d) 720
-!c
-= Five different letters: 5! = 120.
-
-? A card is drawn from a standard 52-card deck. What is the probability it is a king?
-a) 1/4
-b) 1/13
-c) 1/26
-d) 1/52
-!b
-= 4 kings / 52 cards = 1/13.
-
-? What is the 6th term of the sequence 2, 6, 18, 54, ...?
-a) 162
-b) 324
-c) 486
-d) 1458
-!c
-= Multiply by 3 each time: 162 (5th), 486 (6th).
-
-? ₱5,000 is divided among A, B and C in the ratio 2 : 3 : 5. How much does C get?
-a) ₱1,000
-b) ₱1,500
-c) ₱2,000
-d) ₱2,500
+c) 7
+d) 3.5
 !d
-= 10 parts of ₱500; C gets 5 parts = ₱2,500.
+= With an even count, average the middle two: (3 + 4) ÷ 2 = 3.5.
 
-@section numerical | Numerical ability | 350
-@gen N 8 2101
-@gen S 6 2102
-
-@section logic | Logical reasoning | 480
-? Some books are novels. All novels are stories. Which must be true?
-a) All books are stories.
-b) Some books are stories.
-c) All stories are novels.
-d) No book is a story.
+? A basketball team is behind by 40 points at the start of the 4th quarter. If the opponent does not score at all in the fourth quarter, what is the average number of points the team needs to score per 30 seconds if the game should be tied by the 10th minute?
+a) 4 points
+b) 2 points
+c) 13 points
+d) 5 points
 !b
-= The books that are novels must be stories.
+= 10 minutes = 20 half-minutes; 40 ÷ 20 = 2 points.
 
-? No reptiles have fur. All snakes are reptiles. Which must be true?
-a) Some snakes have fur.
-b) No snakes have fur.
-c) All reptiles are snakes.
-d) Some furry animals are snakes.
-!b
-= Snakes are inside the reptile circle, which shares nothing with furry animals.
+? What is the probability of getting a sum of 12 after rolling a die twice?
+a) 1/36
+b) 1/12
+c) 1/6
+d) 1/4
+!a
+= Only 6 and 6 gives 12: 1 out of 36.
 
-? If the store is open, the lights are on. The lights are off. Which must be true?
-a) The store is open.
-b) The store is closed.
-c) The power is out.
-d) Nothing can be concluded.
-!b
-= If the store were open, the lights would be on. They are off, so the store is closed.
-
-? All cats meow. Tom meows. Which must be true?
-a) Tom is a cat.
-b) Tom is not a cat.
-c) Tom may or may not be a cat.
-d) All animals that meow are cats.
+? City A is 10,000 miles away from City B. If a plane travels at an average speed of 200 miles per hour, how long will it take for it to travel from City A to City B?
+a) 20 hours
+b) 5 hours
+c) 50 hours
+d) 45 hours
 !c
-= The statements do not say only cats meow.
+= 10,000 ÷ 200 = 50 hours.
 
-? Five people sit in seats 1 to 5 in a row. A sits in seat 1 and E in seat 5. B sits immediately between A and D. C sits next to E. Who sits in seat 3?
-a) B
-b) C
-c) D
-d) E
+? Justin can finish cleaning the garage in 5 hours. Bella can finish cleaning the same garage in 10 hours. They worked together for two hours, then Bella left to do some errands, leaving Justin to finish the work. How long did it take in total to clean the garage?
+a) 2.5 hours
+b) 3 hours
+c) 4 hours
+d) 5 hours
 !c
-= A(1), B(2), D(3), C(4), E(5).
+= Together: 2 × (1/5 + 1/10) = 0.6 done. Justin does the last 0.4 at 1/5 per hour: 2 more hours. Total 4 hours. (The booklet's key says 3.)
 
-? Ana's mother is the only daughter of Pedro. How is Pedro related to Ana?
-a) Father
-b) Uncle
-c) Grandfather
-d) Brother
+? In a small village of 12,000 people, 20% of all residents have been vaccinated for the flu. If the village leader wants to increase this percentage to 40%, how many more people will need to be vaccinated?
+a) 4,800
+b) 2,000
+c) 2,400
+d) 3,400
 !c
-= Pedro is the father of Ana's mother.
+= 20% more of 12,000 is 2,400.
 
-? In a code, PEN is written 16-5-14. How is INK written?
-a) 9-14-11
-b) 9-13-11
-c) 8-14-11
-d) 9-14-10
+? In a factory, a worker needs to make a 10% solution of chlorine. If there are 15 liters of 20% chlorine solution and an endless supply of 5% chlorine solution, what is the minimum amount of 5% solution needed to make a 10% solution?
+a) 30 liters
+b) 15 liters
+c) 10 liters
+d) 5 liters
 !a
-= Each letter becomes its position in the alphabet: I = 9, N = 14, K = 11.
+= 0.20(15) + 0.05v = 0.10(15 + v), so 3 − 1.5 = 0.05v and v = 30.
 
-? You face east, turn left, turn left again, then turn right. Which way do you face?
-a) North
-b) South
-c) East
-d) West
+? KC invested 20,000 pesos into a business that earns 5% every year. How much more money will she need to invest in a business that earns 10% per year if she wants to earn 5,000 pesos a year?
+a) 20,000
+b) 40,000
+c) 30,000
+d) 35,000
+!b
+= The first earns 1,000; she needs 4,000 more, and 4,000 ÷ 0.10 = 40,000.
+
+? A pair of shoes costs 5,000 pesos. It was initially being sold at a 20% discount, but an additional 15% was decreased from the discounted price. What is the price of the pair of shoes?
+a) 3400 pesos
+b) 3600 pesos
+c) 4000 pesos
+d) 3200 pesos
 !a
-= East, then north, then west, then north.
+= 5,000 × 0.80 = 4,000; 4,000 × 0.85 = 3,400.
 
-@section abstract | Abstract reasoning | 480
-@gen A 12 2103
+? Kim has 400 pesos worth of 20 peso and 50 peso bills. If two more than two times the number of 50 peso bills is equal to the number of 20 peso bills, what is the value of the 50 peso bills she has?
+a) 250
+b) 300
+c) 200
+d) 100
+!c
+= Let f be the 50s: 20(2f + 2) + 50f = 400, so 90f = 360 and f = 4. Value: 4 × 50 = 200.
 
-@section gk | General knowledge | 480
-? Ferdinand Magellan's 1519 to 1522 expedition sailed for which country?
-a) Portugal
-b) Spain
-c) England
-d) Netherlands
-!b
-= Magellan was Portuguese but sailed for Spain.
+? A boat in a river travels upstream at a rate of 10 km/h and downstream at a rate of 14 km/h. What is the speed of the river's current?
+a) 1 km/h
+b) 3 km/h
+c) 4 km/h
+d) 2 km/h
+!d
+= Current = (downstream − upstream) ÷ 2 = (14 − 10) ÷ 2 = 2 km/h.
 
-? Who wrote the Kartilya ng Katipunan, the Katipunan's code of conduct?
-a) Andres Bonifacio
-b) Emilio Jacinto
-c) Apolinario Mabini
-d) Jose Rizal
-!b
-= Emilio Jacinto, the "Brains of the Katipunan."
-
-? Who founded the newspaper La Solidaridad in 1889?
-a) Graciano Lopez Jaena
-b) Jose Rizal
-c) Antonio Luna
-d) Andres Bonifacio
+? John's password uses twenty-eight different letters and symbols, each exactly once. How many possible passwords are there?
+a) 28!
+b) 27!
+c) 5!
+d) 28²⁸
 !a
-= Graciano Lopez Jaena founded it in Barcelona; Marcelo H. del Pilar later edited it.
+= Arranging 28 different characters in order gives 28! possibilities. (The stem is reworded so that 28!, the booklet's answer, is the only correct choice.)
 
-? Where was Jose Rizal exiled from 1892 to 1896?
-a) Palawan
-b) Dapitan
-c) Guam
-d) Hong Kong
+? If 10 cows can produce 20 liters of milk per week, how long will it take 2 cows to make the same amount?
+a) 3 weeks
+b) 2 weeks
+c) 5 weeks
+d) 4 weeks
+!c
+= Each cow makes 2 liters a week, so 2 cows make 4; 20 ÷ 4 = 5 weeks.
+
+? How many games are played in a season if there are 10 teams and each team plays another team only once?
+a) 10!
+b) 20
+c) 30
+d) 45
+!d
+= Number of pairs: 10 × 9 ÷ 2 = 45.
+
+? What is the probability that 2 coins tossed at the same time will yield two tails?
+a) 1/2
+b) 1/4
+c) 1/8
+d) 1/10
 !b
-= Dapitan, in Zamboanga del Norte.
-
-? Who was elected president at the Tejeros Convention in 1897?
-a) Andres Bonifacio
-b) Emilio Aguinaldo
-c) Mariano Trias
-d) Artemio Ricarte
-!b
-= Aguinaldo was elected president; Bonifacio was elected Director of the Interior but his election was challenged.
-
-? Which young general died defending Tirad Pass in 1899?
-a) Antonio Luna
-b) Gregorio del Pilar
-c) Emilio Jacinto
-d) Miguel Malvar
-!b
-= Gregorio del Pilar, aged 24, held the pass to cover Aguinaldo's retreat.
-
-? The Thomasites who arrived in 1901 were American
-a) soldiers
-b) teachers
-c) missionaries
-d) engineers
-!b
-= They were teachers, named after the ship USAT Thomas.
-
-? In what year was the Commonwealth of the Philippines established?
-a) 1916
-b) 1935
-c) 1941
-d) 1946
-!b
-= November 15, 1935.
-
-? In what year did the Bataan Death March take place?
-a) 1941
-b) 1942
-c) 1944
-d) 1945
-!b
-= April 1942, after the fall of Bataan.
-
-? Who was the first president of the Third Republic, after independence in 1946?
-a) Elpidio Quirino
-b) Manuel Roxas
-c) Sergio Osmena
-d) Ramon Magsaysay
-!b
-= Manuel Roxas took office on July 4, 1946.
-
-? What does EDSA stand for?
-a) Epifanio de los Santos Avenue
-b) East Diliman Street Avenue
-c) Emilio de Santos Avenue
-d) Ermita District South Avenue
-!a
-= The highway is named after Epifanio de los Santos, a historian and writer.
-
-? Under the 1987 Constitution, party-list representatives make up what share of the House?
-a) 10%
-b) 20%
-c) 25%
-d) 50%
-!b
-= Party-list representatives make up 20% of the total membership of the House.
-
-? Who appoints the justices of the Supreme Court?
-a) The Senate
-b) The President, from nominees of the Judicial and Bar Council
-c) The people, by election
-d) The Chief Justice
-!b
-= The President appoints from a list prepared by the Judicial and Bar Council.
-
-? The Puerto Princesa Underground River is in which province?
-a) Bohol
-b) Palawan
-c) Surigao del Norte
-d) Cebu
-!b
-= Palawan; it is a UNESCO World Heritage site.
-
-? Mayon Volcano, known for its near-perfect cone, is in which province?
-a) Albay
-b) Sorsogon
-c) Batangas
-d) Camarines Sur
-!a
-= Albay, in the Bicol Region.
-
-? What is the capital of South Korea?
-a) Busan
-b) Seoul
-c) Pyongyang
-d) Incheon
-!b
-= Seoul. Pyongyang is the capital of North Korea.
-
-? In what year did Japan attack Pearl Harbor?
-a) 1939
-b) 1941
-c) 1942
-d) 1945
-!b
-= December 7, 1941 (December 8 in Asia). Japan attacked the Philippines within hours.
-
-? Which element has the chemical symbol Fe?
-a) Fluorine
-b) Iron
-c) Lead
-d) Francium
-!b
-= Fe comes from the Latin ferrum.
-
-? Which institution issues Philippine peso bills and coins?
-a) Department of Finance
-b) Bangko Sentral ng Pilipinas
-c) Land Bank of the Philippines
-d) Bureau of Internal Revenue
-!b
-= The Bangko Sentral ng Pilipinas is the central bank.
-
-? Ateneo de Manila University was founded by which religious order?
-a) Dominicans
-b) Jesuits (Society of Jesus)
-c) Franciscans
-d) Augustinians
-!b
-= Ateneo was founded by the Jesuits in 1859. (The Dominicans founded the University of Santo Tomas.)
+= ½ × ½ = ¼.
