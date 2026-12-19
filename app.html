@@ -299,7 +299,7 @@ const todayStr = () => { const d = new Date(); return d.getFullYear() + '-' + St
 const parseD = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
 const fmtD = s => parseD(s).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
 const hash = s => { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
-const KEEPLAST = /^(None of these|Nothing can be concluded|It cannot be determined|Neither B nor C|Both)/;
+const KEEPLAST = /^(None of these|Nothing can be concluded|It cannot be determined|Neither B nor C|Both|It is correct as written|There is no error|It cannot be improved)/;
 function view(it) { // display order of options
   const n = it.opts.length; const idx = [...Array(n).keys()];
   if (it.fixed || it.type === 'err' || it.gen || it.type === 'fig' || it.opts.every(o => /^Sentence \d/.test(o))) return idx;

@@ -1,88 +1,88 @@
 @set L1
 title: Syllogisms and conditional statements
 section: logic
-secs: 50
-intro: Draw circles (Venn diagrams) for "all," "some" and "no." A conclusion must be true in every possible drawing, not just likely. For "If P then Q": if Q is false, P is false (valid). If Q is true, nothing follows about P (a common trap).
+secs: 60
+intro: Mock 1-level logic and harder. Draw circles for "all," "some" and "no." For "if A, then B," the only safe conclusion from "not B" is "not A"; "B" alone proves nothing about A. "Unless A, B" means "if not A, then B." "Only members may vote" means every voter is a member.
 
-? All Ateneans are students. Some students are athletes. Which conclusion must be true?
-a) Some Ateneans are athletes.
-b) All athletes are students.
-c) All students are Ateneans.
-d) None of these must be true.
-!d
-= The athletes might be students who are not Ateneans, so "Some Ateneans are athletes" is not certain. The other two reverse the statements.
-
-? All squares are rectangles. All rectangles have four sides. Which conclusion must be true?
-a) All squares have four sides.
-b) All four-sided figures are squares.
-c) Some rectangles are not squares.
-d) No square is a rectangle.
+? All poets are dreamers. No dreamers are accountants. Which must be true?
+a) No poets are accountants.
+b) Some accountants are poets.
+c) All dreamers are poets.
+d) Some poets are accountants.
 !a
-= Squares sit inside rectangles, which sit inside four-sided figures. C may be true, but it does not follow from the two statements.
+= Poets are inside the dreamers circle, and no dreamer is an accountant.
 
-? No fish are mammals. All whales are mammals. Which conclusion must be true?
-a) Some whales are fish.
-b) No whales are fish.
+? Some teachers are musicians. All musicians practice daily. Which must be true?
+a) Some teachers practice daily.
+b) All teachers practice daily.
+c) No teachers practice daily.
+d) All people who practice daily are musicians.
+!a
+= The teachers who are musicians must practice daily.
+
+? If the mayor signs the ordinance, the plaza will be closed to cars. The plaza was not closed to cars. Which must be true?
+a) The mayor did not sign the ordinance.
+b) The mayor signed the ordinance.
+c) The ordinance was cancelled.
+d) Cars were banned elsewhere.
+!a
+= Not B, therefore not A.
+
+? If it is a holiday, the bank is closed. Today the bank is closed. Which must be true?
+a) It may or may not be a holiday.
+b) It is a holiday.
+c) It is not a holiday.
+d) The bank is closed every day.
+!a
+= The bank could be closed for another reason; B alone does not prove A.
+
+? Only members may vote in the club election. Liza voted. Which must be true?
+a) Liza is a member.
+b) All members voted.
+c) Liza is not a member.
+d) Some non-members voted.
+!a
+= "Only members may vote" means every voter is a member.
+
+? No fish are mammals. All whales are mammals. Which must be true?
+a) No whales are fish.
+b) Some whales are fish.
 c) All mammals are whales.
 d) Some fish are whales.
-!b
-= Whales are inside the mammal circle, which does not touch the fish circle.
-
-? If it rains, the game is canceled. The game was not canceled. Which must be true?
-a) It rained.
-b) It did not rain.
-c) The game was played indoors.
-d) Nothing can be concluded.
-!b
-= If it had rained, the game would have been canceled. It was not canceled, so it did not rain.
-
-? If it rains, the game is canceled. The game was canceled. Which must be true?
-a) It rained.
-b) It did not rain.
-c) The game may have been canceled for another reason; whether it rained is unknown.
-d) It will rain tomorrow.
-!c
-= "If P then Q" does not mean "if Q then P." Something other than rain could have canceled the game.
-
-? Some teachers are musicians. All musicians are creative. Which must be true?
-a) All teachers are creative.
-b) Some teachers are creative.
-c) All creative people are musicians.
-d) No teacher is creative.
-!b
-= The teachers who are musicians must be creative, so at least some teachers are creative.
-
-? Only members may vote. Rina voted. Which must be true?
-a) Rina is a member.
-b) All members voted.
-c) Rina is not a member.
-d) Rina is the president.
 !a
-= "Only members may vote" means anyone who votes is a member.
+= Whales are inside the mammals circle, which does not overlap with fish.
 
-? All of Kenji's friends speak Japanese. Maria speaks Japanese. Which must be true?
-a) Maria is Kenji's friend.
-b) Maria is not Kenji's friend.
-c) Maria is Japanese.
-d) It cannot be determined whether Maria is Kenji's friend.
+? "Unless it rains, the match will be played." The match was not played. Which must be true?
+a) It rained.
+b) It did not rain.
+c) The match was cancelled for another reason.
+d) Nothing can be concluded.
+!a
+= "Unless it rains" means "if it does not rain, the match is played." The match was not played, so it must have rained.
+
+? All A are B. Some B are C. Which must be true?
+a) Some A are C.
+b) All C are A.
+c) No A are C.
+d) None of these must be true.
 !d
-= Many people outside Kenji's friends may also speak Japanese.
+= The B's that are C might not be any of the A's, so none of the conclusions is certain.
 
-? Which statement means the opposite (negation) of "All students passed the exam"?
-a) No student passed the exam.
-b) At least one student did not pass the exam.
-c) Some students passed the exam.
-d) All students failed the exam.
-!b
-= To make "all passed" false, only one student needs to fail.
+? If Rina studies, she passes. If she passes, she celebrates. Rina did not celebrate. Which must be true?
+a) Rina did not study.
+b) Rina studied but failed.
+c) Rina passed.
+d) Rina celebrated anyway.
+!a
+= No celebration means she did not pass, which means she did not study.
 
-? If A is true, then B is true. If B is true, then C is true. A is true. Which must be true?
-a) Only B
-b) Only C
-c) Both B and C
-d) Neither B nor C
-!c
-= A gives B, and B gives C.
+? Every student who passed the exam attended the review. Paolo attended the review. Which must be true?
+a) Paolo may or may not have passed.
+b) Paolo passed.
+c) Paolo did not pass.
+d) Everyone who attended passed.
+!a
+= Passing requires attending, but attending does not guarantee passing.
 
 @set L2
 title: Arrangement, ranking, relations, directions, coding
@@ -173,104 +173,104 @@ d) 20th
 @set G1
 title: Philippine history: before 1521 to 1898
 section: gk
-secs: 20
-intro: Answer fast; general-knowledge items cannot be reasoned out. Study the timeline in the plan first, then drill. After the set, write every missed fact on a flashcard.
+secs: 24
+intro: Mock 1-level history items. Know the order: Laguna Copperplate (c. 900), Sulu Sultanate (1400s), Magellan (1521), Legazpi (1565), Manila as capital (1571), British occupation (1762-64), Dagohoy (1744-1829), Suez Canal (1869), GomBurZa (1872), Katipunan (1892), Biak-na-Bato (1897), independence (1898).
 
-? What is the oldest known written document found in the Philippines?
-a) Laguna Copperplate Inscription
-b) Code of Kalantiaw
-c) Doctrina Christiana
-d) Boxer Codex
+? About when was the Laguna Copperplate Inscription, the oldest known written document found in the Philippines, made?
+a) 900 AD
+b) 1300 AD
+c) 1521 AD
+d) 400 BC
 !a
-= The Laguna Copperplate Inscription is dated 900 AD. The Code of Kalantiaw was shown to be a hoax.
+= Its text is dated to 900 AD.
 
-? In pre-colonial society, the leader of a barangay was called the
-a) sultan
-b) datu
-c) babaylan
-d) timawa
-!b
-= The datu led the barangay. The babaylan was a spiritual leader; timawa were free commoners.
+? Which sultanate, founded in the 15th century, is the oldest in the Philippines?
+a) Sulu
+b) Maguindanao
+c) Buayan
+d) Lanao
+!a
+= The Sultanate of Sulu was founded in the 1400s; Maguindanao followed in the 1500s.
 
-? What was the name of the pre-colonial writing system used in Luzon and the Visayas?
-a) Kanji
-b) Baybayin
-c) Sanskrit
-d) Jawi
-!b
-= Baybayin is a syllabic script; each character stands for a syllable.
+? Who led the Spanish expedition that founded the first permanent Spanish settlement in the Philippines, in Cebu in 1565?
+a) Miguel López de Legazpi
+b) Ferdinand Magellan
+c) Ruy López de Villalobos
+d) Juan de Salcedo
+!a
+= Legazpi arrived in 1565 and later made Manila the capital.
 
-? Who defeated Ferdinand Magellan at the Battle of Mactan in 1521?
-a) Rajah Humabon
-b) Lapulapu
-c) Rajah Sulayman
-d) Diego Silang
-!b
-= Lapulapu, chief of Mactan, defeated Magellan's forces on April 27, 1521.
+? In what year was Manila proclaimed the capital of the Spanish colony?
+a) 1571
+b) 1565
+c) 1521
+d) 1600
+!a
+= Legazpi established Manila as the capital in 1571.
 
-? Who named the islands "Las Islas Filipinas" in honor of Prince Philip of Spain?
-a) Miguel Lopez de Legazpi
-b) Ruy Lopez de Villalobos
-c) Ferdinand Magellan
-d) Andres de Urdaneta
-!b
-= Villalobos gave the name in 1543; Prince Philip later became King Philip II.
+? Who led the longest revolt in Philippine history, lasting about 85 years in Bohol?
+a) Francisco Dagohoy
+b) Diego Silang
+c) Apolinario de la Cruz (Hermano Pule)
+d) Juan Sumuroy
+!a
+= Dagohoy's revolt lasted from 1744 to 1829.
 
-? Miguel Lopez de Legazpi established the first permanent Spanish settlement in 1565 in
-a) Manila
-b) Cebu
-c) Iloilo
-d) Vigan
-!b
-= Legazpi settled Cebu in 1565 and moved the capital to Manila in 1571.
+? The opening of which canal in 1869 shortened the voyage between Spain and the Philippines and helped liberal ideas reach the islands?
+a) Suez Canal
+b) Panama Canal
+c) Kiel Canal
+d) Corinth Canal
+!a
+= The Suez Canal opened in 1869; the Panama Canal opened in 1914.
 
-? The galleon trade linked Manila with which port?
-a) Seville
-b) Acapulco
-c) Lima
-d) Macau
-!b
-= Galleons sailed between Manila and Acapulco, Mexico, from 1565 to 1815.
+? Who succeeded Graciano López Jaena as editor of La Solidaridad?
+a) Marcelo H. del Pilar
+b) José Rizal
+c) Mariano Ponce
+d) Antonio Luna
+!a
+= Del Pilar edited the paper from late 1889 until it closed in 1895.
 
-? Which was the longest revolt against Spanish rule?
-a) Silang revolt
-b) Dagohoy revolt
-c) Hermano Pule revolt
-d) Cavite Mutiny
-!b
-= Francisco Dagohoy's revolt in Bohol lasted from 1744 to 1829, about 85 years.
+? In what year was the Katipunan founded?
+a) 1892
+b) 1896
+c) 1872
+d) 1898
+!a
+= It was founded on July 7, 1892, the day Rizal's exile to Dapitan was announced.
 
-? "Gomburza" refers to
-a) three Katipunan founders
-b) three priests executed in 1872
-c) three Spanish governors
-d) three provinces that first revolted
-!b
-= Fathers Mariano Gomez, Jose Burgos and Jacinto Zamora were executed on February 17, 1872.
+? The Pact of Biak-na-Bato (1897) was an agreement between Emilio Aguinaldo and which Spanish governor-general?
+a) Fernando Primo de Rivera
+b) Basilio Augustín
+c) Camilo de Polavieja
+d) Ramón Blanco
+!a
+= Primo de Rivera negotiated the truce, after which Aguinaldo went into exile in Hong Kong.
 
-? Who founded the Katipunan in 1892?
-a) Jose Rizal
-b) Andres Bonifacio
-c) Emilio Aguinaldo
-d) Apolinario Mabini
-!b
-= Bonifacio founded the Katipunan on July 7, 1892, the night Rizal's arrest became known.
-
-? What was Jose Rizal's first novel?
-a) El Filibusterismo
-b) Noli Me Tangere
-c) Florante at Laura
-d) Mi Ultimo Adios
-!b
-= Noli Me Tangere (1887) came first; El Filibusterismo followed in 1891. Mi Ultimo Adios is a poem.
-
-? Where was Philippine independence declared on June 12, 1898?
-a) Malolos, Bulacan
-b) Kawit, Cavite
+? In which town was Philippine independence proclaimed on June 12, 1898?
+a) Kawit, Cavite
+b) Malolos, Bulacan
 c) Biak-na-Bato, Bulacan
-d) Intramuros, Manila
-!b
-= Aguinaldo declared independence from his house in Kawit, Cavite.
+d) Manila
+!a
+= It was proclaimed from Aguinaldo's house in Kawit. Malolos was the seat of the later republic.
+
+? Who wrote the Philippine Declaration of Independence that was read on June 12, 1898?
+a) Ambrosio Rianzares Bautista
+b) Apolinario Mabini
+c) Felipe Calderón
+d) Emilio Jacinto
+!a
+= Ambrosio Rianzares Bautista wrote and read the Acta. Felipe Calderón later drafted the Malolos Constitution.
+
+? Diego Silang's revolt in Ilocos (1762-1763) took advantage of the occupation of Manila by which country?
+a) Great Britain
+b) The Netherlands
+c) Portugal
+d) China
+!a
+= The British occupied Manila from 1762 to 1764 during the Seven Years' War.
 
 @set G2
 title: Philippine history: 1898 to today
@@ -479,203 +479,203 @@ d) 40
 @set G4
 title: World history and geography
 section: gk
-secs: 20
-intro: Anchor dates by century and connect them: 1517 Reformation, 1776 US independence, 1789 French Revolution, 1868 Meiji Restoration, 1914 and 1939 world wars. Capitals that are not the largest city are favorite test items.
+secs: 24
+intro: World knowledge at the level of the Mock 1 general information section. Anchor events by date: 1215 Magna Carta, 1337-1453 Hundred Years' War, 1648 Peace of Westphalia, 1839-1860 Opium Wars, 1991 end of the Soviet Union.
 
-? In what year did World War II end?
-a) 1918
-b) 1939
-c) 1945
-d) 1950
-!c
-= Japan surrendered in August 1945, after the atomic bombings of Hiroshima and Nagasaki.
-
-? What is the capital of Australia?
-a) Sydney
-b) Melbourne
-c) Canberra
-d) Perth
-!c
-= Canberra, not the larger cities of Sydney or Melbourne.
-
-? Which is the largest ocean?
-a) Atlantic
-b) Indian
-c) Arctic
-d) Pacific
-!d
-= The Pacific, which also borders both Japan and the Philippines.
-
-? Who posted the 95 Theses in 1517, starting the Protestant Reformation?
-a) John Calvin
-b) Martin Luther
-c) Henry VIII
-d) Erasmus
-!b
-= Martin Luther, in Wittenberg, Germany.
-
-? In what year did the French Revolution begin?
-a) 1776
-b) 1789
-c) 1815
-d) 1848
-!b
-= It began with the storming of the Bastille in 1789.
-
-? In what year did the Meiji Restoration begin in Japan?
-a) 1603
-b) 1853
-c) 1868
-d) 1912
-!c
-= 1868 restored imperial rule and began Japan's rapid modernization.
-
-? ASEAN was founded in 1967 in which city?
-a) Manila
-b) Jakarta
-c) Bangkok
-d) Kuala Lumpur
-!c
-= The Bangkok Declaration was signed on August 8, 1967.
-
-? Where are the headquarters of the United Nations?
-a) Geneva
-b) New York
-c) Paris
-d) Washington, D.C.
-!b
-= New York City. Geneva hosts other UN offices.
-
-? In what year did the Berlin Wall fall?
-a) 1961
-b) 1985
-c) 1989
-d) 1991
-!c
-= November 1989. The Soviet Union dissolved in 1991.
-
-? What is the capital of Canada?
-a) Toronto
-b) Ottawa
-c) Vancouver
-d) Montreal
-!b
-= Ottawa, not the larger Toronto.
-
-? Who was the first person to walk on the Moon?
-a) Yuri Gagarin
-b) Buzz Aldrin
-c) Neil Armstrong
-d) John Glenn
-!c
-= Neil Armstrong, in July 1969. Gagarin was the first human in space (1961).
-
-? The Silk Road was a network of trade routes linking
-a) China with the Mediterranean world
-b) Japan with the Americas
-c) Africa with Australia
-d) Spain with Mexico
+? In what year was the Magna Carta sealed?
+a) 1215
+b) 1066
+c) 1492
+d) 1688
 !a
-= It carried silk and other goods between China and the Mediterranean.
+= King John sealed it in 1215. 1066 is the Norman Conquest.
+
+? Which West African empire was ruled by Mansa Musa, famous for his enormous wealth?
+a) Mali
+b) Ghana
+c) Songhai
+d) Benin
+!a
+= Mansa Musa ruled the Mali Empire in the 1300s.
+
+? The Hundred Years' War was fought mainly between England and ______.
+a) France
+b) Spain
+c) Scotland
+d) the Netherlands
+!a
+= It was fought between England and France from 1337 to 1453.
+
+? Which river flows through Baghdad?
+a) Tigris
+b) Euphrates
+c) Nile
+d) Jordan
+!a
+= Baghdad stands on the Tigris.
+
+? The Peace of Westphalia (1648) ended which war?
+a) The Thirty Years' War
+b) The Hundred Years' War
+c) The Seven Years' War
+d) The War of the Spanish Succession
+!a
+= It ended the Thirty Years' War in Europe.
+
+? What is the smallest country in the world by area?
+a) Vatican City
+b) Monaco
+c) San Marino
+d) Liechtenstein
+!a
+= Vatican City covers less than half a square kilometer.
+
+? Which strait separates Asia from North America?
+a) Bering Strait
+b) Strait of Malacca
+c) Strait of Gibraltar
+d) Bosporus
+!a
+= The Bering Strait lies between Russia and Alaska.
+
+? The Opium Wars of the 1800s were fought mainly between China and ______.
+a) Britain
+b) Japan
+c) Russia
+d) the United States
+!a
+= Britain fought both wars, with France joining the second.
+
+? Mount Everest lies on the border between Nepal and ______.
+a) China
+b) India
+c) Bhutan
+d) Pakistan
+!a
+= Everest is on the border of Nepal and the Tibet region of China.
+
+? Who was the first emperor of a unified China?
+a) Qin Shi Huang
+b) Kublai Khan
+c) Liu Bang
+d) Puyi
+!a
+= Qin Shi Huang unified China in 221 BC. Puyi was the last emperor.
+
+? In what year did the Soviet Union dissolve, ending the Cold War?
+a) 1991
+b) 1989
+c) 1985
+d) 1979
+!a
+= The Soviet Union dissolved in December 1991, two years after the Berlin Wall fell.
+
+? Which African country kept its independence through the colonial era, apart from a brief Italian occupation from 1936 to 1941?
+a) Ethiopia
+b) Egypt
+c) Kenya
+d) Nigeria
+!a
+= Ethiopia defeated Italy at Adwa in 1896 and was occupied only briefly before World War II ended.
 
 @set G5
-title: Science, arts and current events
+title: Science, arts and culture
 section: gk
-secs: 20
-intro: General knowledge also covers basic science and Filipino arts. Current events cannot be predicted, so keep up with 10 minutes of Philippine news each day; these items cover 2025 and 2026.
+secs: 24
+intro: Science and the arts at Mock 1 level: Filipino National Artists and literature, world art, basic physics, chemistry and biology. Learn the "firsts" and the people behind famous works.
 
-? What is the chemical symbol for sodium?
-a) S
-b) So
-c) Na
-d) Sd
-!c
-= Na, from its Latin name natrium.
-
-? Which organelle produces most of a cell's energy?
-a) Nucleus
-b) Mitochondrion
-c) Ribosome
-d) Chloroplast
-!b
-= Mitochondria release energy from food through cellular respiration.
-
-? Which planet is closest to the Sun?
-a) Venus
-b) Mars
-c) Mercury
-d) Earth
-!c
-= Mercury.
-
-? Plants take in which gas for photosynthesis?
-a) Oxygen
-b) Nitrogen
-c) Carbon dioxide
-d) Hydrogen
-!c
-= Plants use carbon dioxide and water, with sunlight, to make sugar and release oxygen.
-
-? Who painted the Spoliarium, which won a gold medal in Madrid in 1884?
-a) Felix Resurreccion Hidalgo
-b) Juan Luna
-c) Fernando Amorsolo
-d) Botong Francisco
-!b
-= Juan Luna. It hangs in the National Museum of Fine Arts in Manila.
-
-? Who wrote the narrative poem "Florante at Laura"?
-a) Jose Rizal
-b) Francisco Balagtas
-c) Nick Joaquin
-d) Marcelo H. del Pilar
-!b
-= Francisco Balagtas, in the 19th century.
-
-? Who was named the first National Artist of the Philippines in 1972?
-a) Fernando Amorsolo
-b) Nick Joaquin
-c) Lucio San Pedro
-d) Lea Salonga
+? Who painted The Persistence of Memory, with its melting clocks?
+a) Salvador Dalí
+b) René Magritte
+c) Pablo Picasso
+d) Claude Monet
 !a
-= Fernando Amorsolo, the painter known for sunlit rural scenes.
+= Dalí painted it in 1931.
 
-? Which country chaired ASEAN in 2026?
-a) Malaysia
-b) Philippines
-c) Singapore
-d) Myanmar
-!b
-= The Philippines chaired ASEAN in 2026 under the theme "Navigating Our Future, Together." Singapore chairs in 2027.
+? What is the most abundant gas in Earth's atmosphere?
+a) Nitrogen
+b) Oxygen
+c) Carbon dioxide
+d) Argon
+!a
+= Nitrogen makes up about 78% of the air; oxygen about 21%.
 
-? Which country became ASEAN's 11th member in 2025?
-a) Papua New Guinea
-b) Timor-Leste
-c) Sri Lanka
-d) Bangladesh
-!b
-= Timor-Leste was admitted in October 2025.
+? Who was named the first National Artist of the Philippines in 1972, for painting?
+a) Fernando Amorsolo
+b) Carlos "Botong" Francisco
+c) Vicente Manansala
+d) Juan Luna
+!a
+= Fernando Amorsolo was the first National Artist (1972). Juan Luna died long before the award existed.
 
-? Which country won the 2026 FIFA World Cup?
-a) Argentina
-b) France
-c) Spain
-d) Brazil
-!c
-= Spain beat Argentina 1-0 in extra time in the final in New Jersey, its second title after 2010.
+? Which blood type can be given to almost anyone, making it the "universal donor"?
+a) O negative
+b) AB positive
+c) A positive
+d) B negative
+!a
+= O negative red cells lack A, B and Rh antigens. AB positive is the universal recipient.
 
-? Pope Leo XIV, elected in 2025, is the first pope from which country?
-a) Italy
-b) Philippines
-c) United States
-d) Argentina
-!c
-= Pope Leo XIV, born in Chicago, is the first pope from the United States.
+? Who composed the opera Noli Me Tangere (1957), based on Rizal's novel?
+a) Felipe Padilla de León
+b) Lucio San Pedro
+c) Antonio Molina
+d) Julián Felipe
+!a
+= Felipe Padilla de León composed operas on both of Rizal's novels.
 
-? What is the unit of electrical resistance?
-a) Volt
-b) Ampere
-c) Ohm
+? What is the process in which a solid changes directly into a gas, as dry ice does?
+a) Sublimation
+b) Evaporation
+c) Condensation
+d) Deposition
+!a
+= Sublimation skips the liquid stage. Deposition is the reverse.
+
+? Which scientist formulated the three laws of motion?
+a) Isaac Newton
+b) Galileo Galilei
+c) Johannes Kepler
+d) Albert Einstein
+!a
+= Newton published them in 1687. Kepler's laws describe planetary orbits.
+
+? What is the SI unit of force?
+a) Newton
+b) Joule
+c) Pascal
 d) Watt
-!c
-= The ohm. Volts measure voltage, amperes current, watts power.
+!a
+= Force is measured in newtons. The joule is energy, the pascal pressure, the watt power.
+
+? Which chanted epic of the Ifugao was proclaimed by UNESCO in 2001 as a Masterpiece of the Oral and Intangible Heritage of Humanity?
+a) Hudhud
+b) Biag ni Lam-ang
+c) Darangen
+d) Hinilawod
+!a
+= The Hudhud chants of the Ifugao. The Darangen of the Maranao was recognized later, in 2005.
+
+? Who wrote the novel Dekada '70?
+a) Lualhati Bautista
+b) Amado V. Hernandez
+c) F. Sionil José
+d) Nick Joaquin
+!a
+= Lualhati Bautista wrote Dekada '70, set during martial law.
+
+? Which part of the eye controls how much light enters it?
+a) Iris
+b) Retina
+c) Lens
+d) Cornea
+!a
+= The iris widens or narrows the pupil. The retina detects light.
+
+? Which Filipino folk dance imitates the movements of a bird stepping between bamboo poles?
+a) Tinikling
+b) Singkil
+c) Pandanggo sa Ilaw
+d) Cariñosa
+!a
+= Tinikling imitates the tikling bird dodging bamboo traps. Singkil is a Maranao dance.

@@ -87,88 +87,88 @@ d) 270
 @set Q2
 title: Algebra: equations, factoring, exponents, radicals
 section: math
-secs: 50
-intro: Without Desmos, solve by hand. Factor quadratics by finding two numbers that multiply to c and add to b. For a quadratic ax^2 + bx + c, the sum of the roots is -b/a and the product is c/a. When stuck, test the answer choices.
+secs: 60
+intro: Mock 1-level algebra, a step harder. No calculator. Look for shortcuts: square both sides of x + 1/x, factor sums and differences of cubes, and always check answers to radical equations, because squaring can create false solutions.
 
-? If 3x - 7 = 2x + 5, what is x?
-a) -2
-b) 2
-c) 12
-d) -12
-!c
-= Subtract 2x from both sides: x - 7 = 5, so x = 12.
-
-? Which is the factored form of x^2 - 5x - 14?
-a) (x - 7)(x + 2)
-b) (x + 7)(x - 2)
-c) (x - 14)(x + 1)
-d) (x - 2)(x - 7)
+? If x + 1/x = 5, what is x² + 1/x²?
+a) 23
+b) 25
+c) 27
+d) 10
 !a
-= Need two numbers with product -14 and sum -5: -7 and +2.
+= Square both sides: x² + 2 + 1/x² = 25, so x² + 1/x² = 23.
 
-? What are the solutions of x^2 - 9 = 0?
-a) 3 only
-b) 3 and -3
-c) 9 only
-d) 9 and -9
-!b
-= x^2 = 9, so x = 3 or x = -3.
+? Solve: √(2x + 7) = x + 2
+a) 1
+b) −3
+c) 1 and −3
+d) 3
+!a
+= Squaring gives x² + 2x − 3 = 0, so x = 1 or −3. Checking −3: √1 = 1, but x + 2 = −1, so −3 is false. Only x = 1 works.
 
-? (2^3)(2^4) / 2^5 =
-a) 2
-b) 4
-c) 8
-d) 16
-!b
-= Add exponents when multiplying and subtract when dividing: 2^(3+4-5) = 2^2 = 4.
+? Factor completely: x³ − 8
+a) (x − 2)(x² + 2x + 4)
+b) (x − 2)³
+c) (x − 2)(x² − 2x + 4)
+d) (x + 2)(x² − 2x + 4)
+!a
+= Difference of cubes: a³ − b³ = (a − b)(a² + ab + b²).
 
-? If 2x + y = 11 and x - y = 1, what is y?
-a) 2
-b) 3
-c) 4
-d) 5
-!b
-= Add the equations: 3x = 12, so x = 4; then y = x - 1 = 3.
+? If 3ˣ = 5, what is 9<sup>x + 1</sup>?
+a) 225
+b) 45
+c) 75
+d) 81
+!a
+= 9<sup>x + 1</sup> = 9 × 9ˣ = 9 × (3ˣ)² = 9 × 25 = 225.
 
-? sqrt(50) + sqrt(18) =
-a) sqrt(68)
-b) 8 sqrt(2)
-c) 15 sqrt(2)
-d) 34
-!b
-= sqrt(50) = 5 sqrt(2) and sqrt(18) = 3 sqrt(2); together 8 sqrt(2). Square roots do not add directly.
+? Simplify: (8x⁶)<sup>2/3</sup>
+a) 4x⁴
+b) 16x⁴
+c) 4x⁹
+d) (16/3)x⁴
+!a
+= 8<sup>2/3</sup> = (∛8)² = 4, and (x⁶)<sup>2/3</sup> = x⁴.
 
-? If f(x) = 2x^2 - 3x + 1, what is f(-2)?
+? What is the sum of the roots of 2x² − 6x + 3 = 0?
 a) 3
-b) 7
-c) 15
-d) -13
-!c
-= 2(4) - 3(-2) + 1 = 8 + 6 + 1 = 15.
+b) −3
+c) 3/2
+d) 6
+!a
+= Sum of roots = −b/a = 6/2 = 3. (The product is c/a = 3/2.)
 
-? Solve: 5 - 2x > 11
-a) x > -3
-b) x < -3
-c) x > 3
-d) x < 3
-!b
-= -2x > 6. Dividing by a negative number flips the sign: x < -3.
+? If f(x) = (x + 3)/(x − 1), what is f⁻¹(x)?
+a) (x + 3)/(x − 1)
+b) (x − 1)/(x + 3)
+c) (x − 3)/(x + 1)
+d) (x + 1)/(x − 3)
+!a
+= Swap and solve: x(y − 1) = y + 3 gives y(x − 1) = x + 3, so y = (x + 3)/(x − 1). The function is its own inverse.
 
-? (x + 3)^2 =
-a) x^2 + 9
-b) x^2 + 3x + 9
-c) x^2 + 6x + 9
-d) x^2 + 6x + 6
-!c
-= (x + 3)(x + 3) = x^2 + 3x + 3x + 9.
+? Solve: |2x − 3| ≤ 5
+a) −1 ≤ x ≤ 4
+b) x ≤ −1 or x ≥ 4
+c) −4 ≤ x ≤ 1
+d) x ≤ 4
+!a
+= −5 ≤ 2x − 3 ≤ 5, so −2 ≤ 2x ≤ 8 and −1 ≤ x ≤ 4.
 
-? What is the sum of the roots of 2x^2 - 8x + 3 = 0?
-a) -4
-b) 3/2
+? If 2x + 3y = 12 and 4x − y = 10, what is x + y?
+a) 5
+b) 6
 c) 4
-d) 8
-!c
-= Sum of roots = -b/a = 8/2 = 4.
+d) 7
+!a
+= From the second equation y = 4x − 10. Then 2x + 12x − 30 = 12, so x = 3 and y = 2.
+
+? If (x − 2) is a factor of x³ + kx − 6, what is k?
+a) −1
+b) 1
+c) 7
+d) −7
+!a
+= Substitute x = 2: 8 + 2k − 6 = 0, so k = −1.
 
 @set Q3
 title: Classic word problems
@@ -345,85 +345,85 @@ d) 75π
 @set Q5
 title: Statistics, probability, counting and sequences
 section: math
-secs: 45
-intro: Mean = total / count. Median = middle value after sorting (average the two middle values if the count is even). Order matters: permutation (n x (n - 1) x ...). Order does not matter: combination. Arithmetic sequence: a_n = a_1 + (n - 1)d.
+secs: 60
+intro: Mock 1 tests mean, median, mode, standard deviation, probability and sequences. Here they come with an extra step. Mean problems: work with totals. "At least one": use 1 minus the probability of none. Items that must stay together: glue them into one block.
 
-? What is the mean of 4, 8, 10, 12 and 16?
-a) 8
-b) 10
-c) 11
-d) 12
-!b
-= Total 50 / 5 = 10.
+? The mean of five numbers is 12. When a sixth number is added, the mean becomes 13. What is the sixth number?
+a) 18
+b) 13
+c) 17
+d) 25
+!a
+= The totals are 60 and 78, so the sixth number is 18.
 
-? What is the median of 3, 9, 1, 7, 5, 11?
-a) 5
+? What is the median of {7, 2, 9, 4, 4, 11, 6, 8}?
+a) 6.5
 b) 6
 c) 7
-d) 36
-!b
-= Sorted: 1, 3, 5, 7, 9, 11. Middle two are 5 and 7; median 6.
-
-? The average of five numbers is 20. Four of them add up to 82. What is the fifth?
-a) 16
-b) 18
-c) 20
-d) 22
-!b
-= Total = 5 x 20 = 100; 100 - 82 = 18.
-
-? A bag has 3 red, 5 blue and 2 green marbles. One is drawn at random. What is the probability it is red?
-a) 1/3
-b) 3/10
-c) 3/7
-d) 1/10
-!b
-= 3 red out of 10 marbles.
-
-? Two fair dice are rolled. What is the probability that the sum is 7?
-a) 1/12
-b) 1/6
-c) 7/36
-d) 1/9
-!b
-= Six of the 36 outcomes give 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1).
-
-? In how many ways can 5 students stand in a row?
-a) 25
-b) 60
-c) 120
-d) 125
-!c
-= 5! = 5 x 4 x 3 x 2 x 1 = 120.
-
-? A president and a vice president are chosen from 6 candidates. How many outcomes are possible?
-a) 12
-b) 15
-c) 30
-d) 36
-!c
-= Order matters: 6 x 5 = 30.
-
-? How many 3-person committees can be formed from 7 people?
-a) 21
-b) 35
-c) 210
-d) 343
-!b
-= Order does not matter: (7 x 6 x 5) / (3 x 2 x 1) = 35.
-
-? What is the 10th term of the sequence 5, 9, 13, 17, ...?
-a) 41
-b) 45
-c) 37
-d) 49
+d) 4
 !a
-= a_10 = 5 + 9(4) = 41.
+= Sorted: 2, 4, 4, 6, 7, 8, 9, 11. The middle two are 6 and 7, so the median is 6.5.
 
-? What is the sum of the first five terms of 3, 6, 12, 24, ...?
+? In how many ways can 5 different books be arranged on a shelf if two particular books must stay side by side?
 a) 48
-b) 81
-c) 93
-d) 96
-!c
-= 3 + 6 + 12 + 24 + 48 = 93.
+b) 120
+c) 24
+d) 240
+!a
+= Treat the pair as one block: 4! = 24 orders, times 2 for the pair's order = 48.
+
+? A bag holds 5 red and 3 blue balls. Two balls are drawn without replacement. What is the probability that both are red?
+a) 5/14
+b) 25/64
+c) 5/8
+d) 10/56
+!a
+= 5/8 × 4/7 = 20/56 = 5/14.
+
+? What is the sum of the first 15 terms of the arithmetic sequence 3, 7, 11, …?
+a) 465
+b) 420
+c) 435
+d) 59
+!a
+= The 15th term is 3 + 14 × 4 = 59. Sum = 15 × (3 + 59) ÷ 2 = 465.
+
+? What is the 8th term of the geometric sequence 3, 6, 12, …?
+a) 384
+b) 192
+c) 768
+d) 48
+!a
+= 3 × 2⁷ = 384.
+
+? A committee of 2 boys and 2 girls is chosen from 5 boys and 4 girls. How many different committees are possible?
+a) 60
+b) 126
+c) 20
+d) 120
+!a
+= C(5, 2) × C(4, 2) = 10 × 6 = 60.
+
+? A die is rolled twice. What is the probability of getting at least one 6?
+a) 11/36
+b) 1/3
+c) 1/6
+d) 25/36
+!a
+= P(no 6) = 5/6 × 5/6 = 25/36, so P(at least one 6) = 11/36.
+
+? If every value in a data set is increased by 4, what happens to the standard deviation?
+a) It stays the same.
+b) It increases by 4.
+c) It doubles.
+d) It increases by 16.
+!a
+= Adding the same amount shifts every value but does not change how spread out they are.
+
+? What is the sum of the infinite geometric series 12 + 6 + 3 + 1.5 + …?
+a) 24
+b) 22.5
+c) 18
+d) 36
+!a
+= Sum = a/(1 − r) = 12/(1 − ½) = 24.
