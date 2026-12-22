@@ -1,0 +1,475 @@
+@test PX1
+title: Practice paper 1 (50 items from Mock 1)
+intro: Fifty items drawn at random from Mock exam 1, kept in the booklet's section order with the booklet's answer letters. Answer on paper, then enter your letters on the website to see your score and statistics.
+order: fixed
+
+@section english | Language proficiency | 660
+?e Akihiro tried to acquire {A|as many of the} {B|valuable and groundbreaking} knowledge {C|as he can} from the lecture.
+!A
+= "Knowledge" cannot be counted, so it takes "as much of the," not "as many." (Mock 1, item 6.)
+
+?e The proposal made {A|by the British Labour Party} was in {B|opposition of} privatization {C|of state holdings}.
+!B
+= The idiom is "in opposition to." (Mock 1, item 10.)
+
+? Alexei had ______ over the vast Siberian expanse more than once.
+a) Drove
+b) Drived
+c) Driven
+d) Been Driving
+!c
+= "Had" needs the past participle: "had driven." (Mock 1, item 13.)
+
+? As one continues to play basketball, ____ will realize that handling the ball becomes second nature.
+a) He
+b) They
+c) I
+d) One
+!d
+= Keep the same pronoun: the sentence starts with "one," so it continues with "one." (Mock 1, item 14.)
+
+? Give the OPPOSITE: The defendant was <i>acquitted</i> by the court in yesterday's hearing.
+a) Arrested
+b) Absolved
+c) Convicted
+d) Released
+!c
+= Acquitted means found not guilty; the opposite is convicted. (Mock 1, item 31.)
+
+? Give the OPPOSITE: Van Gogh certainly wasn't a proponent of <i>achromatic</i> painting.
+a) Colorful
+b) Abstract
+c) Matte
+d) Multifaceted
+!a
+= Achromatic means without color; the opposite is colorful. (Mock 1, item 32.)
+
+? Give the OPPOSITE: Coach Mike, ever the <i>optimist</i>, went into the game with such confidence.
+a) Underdog
+b) Pessimist
+c) Antagonist
+d) Naysayer
+!b
+= An optimist expects the best; a pessimist expects the worst. (Mock 1, item 34.)
+
+? Give the OPPOSITE: It was thought as late as the 1960's that a <i>proletarian</i> takeover was inevitable.
+a) Bourgeoisie
+b) Anarchist
+c) Elitist
+d) Government
+!a
+= In Marxist terms the proletariat (workers) is opposed to the bourgeoisie (owners). (Mock 1, item 35.)
+
+? <u>Right of the bat, the critics</u> told the painter that his work was horrendous.
+a) Right of the bat, the critics
+b) Right off the bat, the critics
+c) Right with the bat, the critics had
+d) Right on the bat, critics have
+!b
+= The idiom is "right off the bat," meaning immediately. (Mock 1, item 42.)
+
+@passage P-PX1-jp Draft essay: Japanese eccentricity
+> This is the first draft of an essay written by a journalist. It has multiple errors in usage and grammar.
+(1) The Japanese have built a reputation for the most eccentric things.
+(2) Its difficult to find a place to begin with, as this eccentricity is present in most facets of Japanese life.
+(3) For example, to show how this eccentricity affects everything, we can start with the humble toilet.
+(4) Japanese toilets are naturally weird.
+(5) First off, is the famous Washlet, which is one of the most advanced toilets in the world.
+(6) These toilets have heated seats, warm water massages, warm air dryers, automatic deodorizers and a digital thermostat.
+(7) Also, one more Japanese oddity in the toilet world is the Otohime or "Sound Princess."
+(8) These devices are available in women's cubicles, mainly because Japanese women feel ashamed when other people hear the sounds they make when they are in the toilet.
+(9) The Otohime, when activated, creates the sound of flushing water, therefore drowning out the sounds the users make.
+@endpassage
+
+? What is wrong with sentence 9?
+a) It refers to the gadget as "Otohime."
+b) The use of the verb "drowning" is inappropriate.
+c) The word "creates" does not follow Subject-Verb Agreement rules.
+d) There is no error.
+!d
+= "The Otohime ... creates" agrees, and "drowning out" is the right idiom. No error. (Mock 1, item 56.)
+
+@endgroup
+@passage P-PX1-dar Arrange the sentences
+(a) Before him, people thought of themselves as beings that were special, set apart from all creation.
+(b) With this in mind, the notion of being no different from the heathen chimpanzees in the rainforests of Africa caused quite a stir back in his day.
+(c) In time, Darwin has proved that he was correct, and his theory is now generally accepted by students, teachers and academics everywhere.
+(d) Charles Darwin was the man who formulated the theory of evolution.
+@endpassage
+
+? What should be the third sentence?
+a) (a)
+b) (b)
+c) (c)
+d) (d)
+!b
+= "With this in mind" refers back to the belief in (a). Order: d, a, b, c. (Mock 1, item 59.)
+
+@endgroup
+
+@section gk | General information | 120
+? What was the most downloaded song on iTunes in the year 2012?
+a) "Starships" – Nicki Minaj
+b) "Call me Maybe" – Carly Rae Jepsen
+c) "Payphone" – Maroon 5
+d) "What Makes You Beautiful" – One Direction
+!b
+= The booklet's answer is "Call Me Maybe," one of the biggest hits of 2012. (Mock 1, item 64.)
+
+? Who was the Japanese emperor that presided over Japan's transition towards modernization?
+a) Hirohito
+b) Mutsuhito
+c) Jimmu
+d) Amaterasu
+!b
+= Mutsuhito, the Meiji Emperor, reigned during the Meiji Restoration (1868 onward). (Mock 1, item 66.)
+
+? Which writer wrote Histoire de ma vie and became famous in history for his womanizing?
+a) Henry XIII
+b) Giacomo Casanova
+c) Maximilien de Robespierre
+d) Amerigo Vespucci
+!b
+= Giacomo Casanova wrote the memoir Histoire de ma vie. (Mock 1, item 71.)
+
+? Which is the 12th longest river in the world?
+a) Yangtze
+b) Amazon
+c) Mississippi
+d) Mekong
+!d
+= The Mekong is about the 12th longest; the Amazon and Yangtze are in the top three. (Mock 1, item 73.)
+
+? North Korean leader Kim Jong-Un was educated where?
+a) Switzerland
+b) North Korea
+c) U.K.
+d) China
+!a
+= He studied at a school in Bern, Switzerland. (Mock 1, item 82.)
+
+
+@section math | Mathematics | 540
+? Given the equation (x − y) × (y − x) = −4, where x and y are whole numbers and y = 1, which of the following can be the value of x?
+a) 3
+b) 5
+c) 10
+d) −3
+!a
+= (x − y)(y − x) = −(x − y)², so (x − y)² = 4 and x − y = ±2. With y = 1, x = 3 (or −1, which is not whole). ("y = 1" is added; without it 3, 5 and 10 all work.) (Mock 1, item 88.)
+
+? What is the x-intercept of y = 17x + 51?
+a) 5
+b) 3
+c) 14
+d) −3
+!d
+= Set y = 0: 17x = −51, so x = −3. (Mock 1, item 91.)
+
+? What is the volume of the biggest sphere that can fit in a cube with a volume of 216 cm³?
+a) 9π²
+b) 20
+c) 36π
+d) 40π
+!c
+= The cube's side is 6, so the sphere's radius is 3: V = (4/3)π(27) = 36π. (Mock 1, item 96.)
+
+? Given the figure with cubic and linear functions f(x) and t(x), where f(y) = t(y), which could be a value of y?
+[[fig:q100]]
+a) −1
+b) 567
+c) 2
+d) −6
+!c
+= f(y) = t(y) where the graphs cross. They meet near x = 1.5 to 2, so 2 is the only reasonable choice. (Mock 1, item 100.)
+
+? When the perimeter of square ABCD is doubled, then its area, x, will be ____.
+a) Quadrupled
+b) Doubled
+c) Squared
+d) Cubed
+!a
+= Doubling the perimeter doubles each side, and the area grows by 2² = 4. (Mock 1, item 113.)
+
+? Given the equation (4ˣ)⁴ = 4ʸ · 4⁶, what is x in terms of y?
+a) (3/2)y
+b) y/4 + 3/2
+c) 4<sup>6 + y</sup>
+d) ⁴√(4<sup>y + 6</sup>)
+!b
+= 4⁴ˣ = 4<sup>y + 6</sup>, so 4x = y + 6 and x = y/4 + 3/2. (Mock 1, item 116.)
+
+? If 3x + 4 = n, 6x + 8 is equal to what?
+a) n²
+b) 4n
+c) 2n
+d) 2n + 3
+!c
+= 6x + 8 = 2(3x + 4) = 2n. (Mock 1, item 124.)
+
+? The Trans-Siberian Railway travels 9000 km from Vladivostok to Moscow in 4 days. It then travels another 3000 km from Moscow to Novosibirsk in 1 day. What is the average speed of the train in kilometers per hour throughout its journey?
+a) 100 km/hr
+b) 90 km/hr
+c) 110 km/hr
+d) 120 km/hr
+!a
+= 12,000 km in 5 days = 120 hours: 12,000 ÷ 120 = 100 km/h. (Mock 1, item 128.)
+
+? Every year, the price of a Big Mac increases by 15%. If a Big Mac currently costs 145 pesos, around how much will it cost in 4 years?
+a) 254 pesos
+b) 270 pesos
+c) 284 pesos
+d) 195 pesos
+!a
+= 145 × 1.15⁴ ≈ 145 × 1.749 ≈ 254. (Mock 1, item 130.)
+
+? For general exponential functions, where f(x) = bˣ, what should be the value of base b?
+a) A positive integer
+b) A negative integer
+c) A whole number
+d) A positive constant
+!d
+= The base must be a positive constant (and not 1); it need not be an integer. (Mock 1, item 135.)
+
+? What is the mode of the following set of numbers?
+{1, 1, 2, 2, 4, 5, 5, 5, 7}
+a) 5
+b) 7
+c) 4
+d) 1
+!a
+= 5 appears three times, more than any other number. (Mock 1, item 138.)
+
+
+@section english | Verbal analogy | 120
+? Eyes : Ophthalmologist :: Feet : _____
+a) Paleopathologist
+b) Podiatrist
+c) Orthopedist
+d) Gerontologist
+!b
+= An ophthalmologist treats eyes; a podiatrist treats feet. (Mock 1, item 149.)
+
+? Fire : Water :: Wood : _____
+a) Tree
+b) Axe
+c) Fire
+d) Water
+!c
+= Water destroys fire; fire destroys wood. (Mock 1, item 151.)
+
+? Oppression : Revolution :: Eradication : _____
+a) Extinction
+b) Dissipation
+c) Emancipation
+d) Infection
+!a
+= Cause and effect: oppression leads to revolution; eradication leads to extinction. (Mock 1, item 153.)
+
+? Washington : U.S.A. :: ___ : ___
+a) L'Ouverture : Haiti
+b) Napoleon : France
+c) Raffles : Hong Kong
+d) Togo : Japan
+!a
+= George Washington led the fight for U.S. independence; Toussaint L'Ouverture led Haiti's. (Mock 1, item 165.)
+
+
+@section logic | Logical reasoning | 120
+? If Steven has money, he eats ice cream. If Daniel has money, he buys ice cream and shares it with Steven. If only Steven is eating ice cream____________.
+a) Steven and Daniel had no money.
+b) Steven has no money.
+c) Daniel has no money.
+d) Steven and Daniel both have money.
+!c
+= If Daniel had money, he would be eating ice cream too. So Daniel has no money. (Mock 1, item 168.)
+
+? There are 10 pencils that are divided among Johnny, Nicky and Art. If Johnny gives all his pencils to Art, Art will have more than half of all the pencils. If Art and Nicky combine their pencils, they will have exactly half of the pencils available. If Art has an even number of pencils, and if Nicky has more pencils than Art, how many pencils does Art have?
+a) 5
+b) 4
+c) 0
+d) 2
+!d
+= Art + Nicky = 5, so Johnny has 5; Johnny + Art > 5 means Art ≥ 1. Art is even and less than Nicky: Art = 2, Nicky = 3. (Mock 1, item 173.)
+
+
+@section reading | Reading comprehension | 660
+@passage P-PX1-r3 Passage 3: Sweden (adapted from Richard Heller, Forbes)
+[1] Swedish snapshot A: Shows a taxed-to-the-eyeballs welfare state where the government grabs more than 52% of the country's GDP—the highest percentage of any industrial country. A Swedish businessman who earns Euro 200,000 a year gets to keep just 49% of his paycheck. Of OECD countries, only France comes close to Sweden in taxing its most successful businesspeople.
+[4] Swedish snapshot B: Shows a booming economy bubbling with entrepreneurial activity. Growth is predicted to be 3.5% for 2001; inflation, 1.7%; unemployment, 4% (less than half the European average). In 1999, according to the European Information Technology Observatory, Sweden ranked first in the world in investment in information technology and telecommunications. Venture capital is pouring into Sweden, and labor productivity is rocketing: From 1990 to 1999 productivity climbed 47% in Sweden, against 39% in the U.S. and 31% (on average) in the EU. Last year, Sweden topped the global standings in R&D spending as a percentage of GDP with 3.7% (in the U.S. it was 3.1%), according to the OECD.
+[9] How to reconcile snapshots A and B? Is Sweden a bloated welfare state? Or a People's Republic of Entrepreneurs?
+[10] The answer is that it's a mixture of both. But the entrepreneurial part of the mix is rapidly gaining ascendancy. One yardstick is the number of business startups. They averaged 29,000 a year between 1984 and 1989 and 36,000 between 1994 and 1999, an increase of nearly 25%.
+[12] Cradle-to-grave security is the rule in Sweden, and has been since the early 1950s (the country went socialist in 1932). Go on the dole in Sweden, for example, and you can get 80% of your last job's pay for at least five years. Like to fish? The government will put you in a twelve-month program to learn how to be a fishing guide. Health care is free. So is education; hence those obscenely high taxes.
+[15] Less well known, however, is that starting in the early 1990s, Sweden finally woke up to the fact that to be successful, a country needs entrepreneurs. No entrepreneurs, no new businesses. No new businesses, rising unemployment. Rising unemployment, politicians looking for new jobs—or new careers. Deciding that they like their jobs, a new generation of Swedish Social Democrats has created a much more friendly environment for business. [17] Sweden is not a capitalistic heaven on earth, but it's not the hell on earth for entrepreneurs that it was until a few years ago.
+@endpassage
+
+? The Swedish government taxes what percent of the country's GDP?
+a) 47%
+b) 49%
+c) 52%
+d) 39%
+!c
+= Snapshot A: the government takes more than 52% of GDP. (Mock 1, item 187.)
+
+? How does "Swedish Snapshot A" contrast with "Swedish Snapshot B?"
+a) Snapshot A portrays Sweden negatively, while Snapshot B portrays it positively.
+b) Snapshots A and B portray Sweden as Communistic in nature.
+c) Snapshot B provides a positive interpretation of the data in Snapshot A.
+d) Snapshots A and B provide balanced portrayals of Sweden.
+!a
+= A shows a "taxed-to-the-eyeballs" welfare state; B shows a "booming economy." (Mock 1, item 188.)
+
+? How does the author respond to the questions posed in line 9?
+a) By saying that Snapshot B is correct
+b) By stating that it is an amalgamation of both descriptions
+c) By dismissing both statements as erroneous.
+d) By qualifying both statements as true on different levels.
+!b
+= Line 10: "The answer is that it's a mixture of both." (Mock 1, item 191.)
+
+? From lines 17-18, it can be inferred that ______.
+a) The Swedes returned to socialism a few years ago.
+b) The Swedish Social Democrats cemented their hold on government by abolishing other parties.
+c) Entrepreneurs are starting to have a more difficult time doing business.
+d) The Swedes learned to construct a compromise between the extremes of socialism and capitalism.
+!d
+= Not a capitalist heaven, no longer a hell for entrepreneurs: a middle ground. (Mock 1, item 196.)
+
+@endgroup
+@passage P-PX1-r6 Passage 6: Remembering Kurosawa (adapted from Donald Richie, Criterion.com)
+[1] Not that he himself wanted to be remembered. Rather, he wanted his work to be remembered. He once wrote: "Take 'myself,' subtract 'movies,' and the result is 'zero.'" It was as though he thought he did not exist except through his movies. When I was writing my book about him, he sometimes complained that there was nothing to write about if I persisted in asking him about himself. He became interested in my project only when he learned it was to be called The Films of Akira Kurosawa.
+[5] He was interested in practice—how to make films more convincing, more real, more right. He would have agreed with Picasso's remark that when critics get together they talk about theory, but when artists get together they talk about turpentine. He was interested in focal lengths, in multiple camera positions, in color values, just as he was interested in convincing narrative, in consistent characters, and in the moral concern that was his subject.
+[8] I do not think he even considered himself an artist. He talked about his methods as though he were a carpenter or a mason. And he was old-fashioned enough to believe in the traditional Japanese lack of distinction between the arts and the crafts.
+[10] Though he sometimes said that he photographed merely in order to have something to edit, he was nonetheless very particular about how and what he filmed. He had the castle for Throne of Blood dismantled, unphotographed, when he found that the carpenters had used nails, an anachronism the long-distance lens would have readily revealed; he allegedly had assistants pour twenty years' worth of tea into the teacups for the hospital scenes of Red Beard, in order to achieve the proper patina.
+[14] To exercise such complete control, Kurosawa had also to exhibit such socially unattractive qualities as egotism and a dictatorial disposition. "Though I am certainly not a militarist," he once said, "if you compare a production unit to an army, then the script is the battle flag and the director is the commander of the front line."
+[17] I remember a number of consequently bellicose blowups, lots of storming off the set, and an unfortunate habit of needling individuals in order to show the others what awaited if they did not behave. It was through the employment of such perhaps necessary strategies that he had earned his sobriquet of Tenno—the Emperor—a title not at all popular in postwar Japan.
+[20] It was, indeed, Kurosawa's concern for perfecting the product that led to his later reversals. Though many film companies would have been delighted by such directorial devotion, Japanese studios are commonly more impressed by cooperation than by innovation. They thus refused to fund his films. He occasionally did not finish a production on time and/or went over the amount of money budgeted; they said he was expensive, difficult to work with. And he was famously uncooperative with the media.
+[24] As a result, his films became fewer. Convinced that Kagemusha would never get made, Kurosawa spent his time painting pictures of every scene—this collection would have to take the place of the unrealized film. He had, like many other directors, long used storyboards. These now blossomed into whole galleries—screening rooms for unmade masterpieces.
+[27] Finally, fully abandoned by big-business Japan, Kurosawa had to search for funds elsewhere—Russia, the USA, France. Like Lear himself, he wandered the blighted heath to get the money for Ran. All of this was then seen by the local media as yet more proof of horrid Western influence on his films. Once, exasperated by this repeated canard, he said: "I hear a lot about foreigners being able to understand my movies, but I certainly never thought of them when I was making the films. Perhaps because I am making them for today's young Japanese, I find a Western-looking format most practical, but I really only make my pictures for young Japanese in their twenties."
+[32] With the young, the director was different. During one of his birthday parties—there were some Mosfilm guests, so it must have been 1975, when negotiations were concluding on Dersu Uzala—it had been all business talk and grumpiness, and then Kurosawa's little grandson toddled in. The change in the director was so swift, so dramatic, that I was as surprised as the Soviets were. The stern figure of authority, the Emperor himself, melted before our eyes, and here was a doting grandpa and a smiling, trusting grandchild—since children liked him as much as he liked them: just look at the kids in Rhapsody in August, the little tubercular patient in Drunken Angel, even that baby in Rashomon.
+[37] He was very fond not only of the young, but older kids as well. It was perhaps another birthday, or a celebration of some sort, when the much younger director Nagisa Oshima suddenly approached Kurosawa. Everyone turned to stare. Oshima had never before spoken to Kurosawa, would have refused to, had attacked him, as well as many another grown-up Japanese film director.
+[40] And here was the young perpetrator again setting upon his aging target. But now his purpose was different. I was near enough to the two that I could hear Kurosawa being congratulated, on whatever the occasion was, but also being addressed as "sensei," a title of the highest respect, "teacher" plus "master."
+[42] What had happened? I have no idea. Perhaps Oshima had reconsidered, and just as Shohei Imamura later decided that his mentor, Yasujiro Ozu, was not the calcified creator he had earlier accused him of being but a teacher from whom he had learned much, so Oshima had come to recognize the worth of Kurosawa.
+[45] I wonder what Kurosawa made of this. There is no knowing, but it might have seemed to him a kind of vindication—the most noticeably rebellious of the young rebels was now seeking him out, an indication that his films, always moral and even toward the end moralistic, held lessons that could be imparted across the generations.
+[48] And that was what he valued most. Who he himself was interested him very little, because just as he insisted that his heroes neglect the past and live only in the present, so was he unconcerned with anything that had happened to him.
+[50] He perhaps initially thought that in my book I was after a summing-up, a taking into account of the past but not the present. If so, then it would follow that I was not properly concerned with life. Life is not that.
+[52] And in Kurosawa's films, the major theme is that the heroes are always, from Sugata on, not being but becoming. They live in a present where, though history may indicate, it does not define. You cannot sum up a living person. You can sum up only the dead.
+[54] Maybe that is why the films of Kurosawa remain so alive and why this dedicated director, about whom we really don't know all that much, becomes so admirably the sum of all of his parts.
+@endpassage
+
+? Why was Kurosawa only interested in the author's project when he learned it was to be called "The Films of Akira Kurosawa?"
+a) Kurosawa had an unfulfilled ego.
+b) He was flattered by the title.
+c) It will help him become remembered by the future generations of the world, which was his objective.
+d) He did not believe that he could be written or talked about without his films, because his life was only about his films.
+!d
+= "Take 'myself,' subtract 'movies,' and the result is 'zero.'" (Mock 1, item 221.)
+
+? What did Kurosawa do when he realized that local organizations and companies would not fund his films?
+a) He gave up and focused on less expensive films, and was thus able to continue his work.
+b) He immigrated to America to gain funding.
+c) He made detailed storyboards of his unmade films and looked for funding abroad.
+d) He quit filmmaking for the rest of his life, and focused on taking care of his grandchildren and negotiating film contracts instead.
+!c
+= He painted every scene of Kagemusha and searched for funds in Russia, the USA and France. (Mock 1, item 225.)
+
+? Lines 45-49 indicate that ________.
+a) Kurosawa was still obsessed over his reputation.
+b) Kurosawa had created his newest films to cement his legacy.
+c) Kurosawa was about to die, and intended to pass on his experience to a successor.
+d) Kurosawa was always more concerned about imparting lessons to future generations
+!d
+= "That was what he valued most": lessons passed across generations, not himself. (Mock 1, item 229.)
+
+? Why does the author say that you "can sum up only the dead" in line 53?
+a) Life was, in Kurosawa's point of view, only about the past.
+b) To contrast with the perception that he was "summing up" Kurosawa's life
+c) To point out a common misconception among scholars of Kurosawa
+d) Kurosawa will always remain a mysterious figure whom we may never know well enough.
+!b
+= Kurosawa may have thought the book was a summing-up; the author answers that a living person cannot be summed up. (Mock 1, item 230.)
+
+@endgroup
+@passage P-PX1-r7 Passage 7: from Pride and Prejudice, by Jane Austen
+> In the story, Elizabeth had just expressed her gratitude to Mr. Darcy, whom she dislikes, for his assistance to her family. She left little doubt that her feelings about him had completely changed. Darcy replies:
+[1] 'If you will thank me,' he replied, 'let it be for yourself alone. That the wish of giving happiness to you might add force to the other inducements which led me on, I shall not attempt to deny. But your family owe me nothing. Much as I respect them, I believe I thought only of you.'
+[3] Elizabeth was too much embarrassed to say a word. After a short pause, her companion added, 'You are too generous to trifle with me. If your feelings are still what they were last April, tell me so at once. My affections and wishes are unchanged; but one word from you will silence me on this subject for ever.'
+[5] Elizabeth, feeling all the more than common awkwardness and anxiety of his situation, now forced herself to speak; and immediately, though not very fluently, gave him to understand that her sentiments had undergone so material a change since the period to which he alluded, as to make her receive with gratitude and pleasure his present assurances. The happiness which this reply produced was such as he had probably never felt before, and he expressed himself on the occasion as sensibly and as warmly as a man violently in love can be supposed to do. Had Elizabeth been able to encounter his eyes, she might have seen how well the expression of heartfelt delight diffused over his face became him; but, though she could not look, she could listen, and he told her of feelings which, in proving of what importance she was to him, made his affection every moment more valuable.
+[11] They walked on, without knowing in what direction. There was too much to be thought, and felt, and said, for attention to any other objects.
+@endpassage
+
+? What does the word "inducements" in line 2 most nearly mean?
+a) Motives
+b) Initiatives
+c) Thoughts
+d) Punishments
+!a
+= Inducements are the reasons, or motives, that "led me on." (Mock 1, item 232.)
+
+? What does the word "trifle" mentioned in line 3 most nearly mean?
+a) To eat
+b) To dabble
+c) To squander
+d) To give back
+!b
+= To trifle with someone is to toy or dabble with their feelings, not treating them seriously. (Mock 1, item 235.)
+
+? What does the word "alluded" in line 6 most nearly mean?
+a) Referenced
+b) Withheld
+c) Remembered
+d) Neglect
+!a
+= "The period to which he alluded" is the time he referred to (last April). (Mock 1, item 239.)
+
+? Line 11 shows that _______.
+a) They did not mind each other because of the awkwardness that came about.
+b) They were in love, and could not mind anything else.
+c) They were expressing resentment, and so did not talk much.
+d) Although they admitted that they liked each other, they could not actually converse with each other properly.
+!b
+= They walked without knowing where, too absorbed in each other to notice anything else. (Mock 1, item 240.)
+
+@endgroup
+
+@section numerical | Numerical ability | 180
+? A chemist wants to mix a 5% alcohol solution with a 10% alcohol solution to make an 8% solution. If there are 3 liters of the 10% solution, around how many liters of the 5% solution does he need to get an 8% solution?
+a) 4.6 liters
+b) 6 liters
+c) 2 liters
+d) 10.3 liters
+!c
+= 0.05v + 0.10(3) = 0.08(v + 3), so 0.3 − 0.24 = 0.03v and v = 2. (The booklet's key says 4.6.) (Mock 1, item 258.)
+
+? City A is 10,000 miles away from City B. If a plane travels at an average speed of 200 miles per hour, how long will it take for it to travel from City A to City B?
+a) 20 hours
+b) 5 hours
+c) 50 hours
+d) 45 hours
+!c
+= 10,000 ÷ 200 = 50 hours. (Mock 1, item 264.)
+
+? In a small village of 12,000 people, 20% of all residents have been vaccinated for the flu. If the village leader wants to increase this percentage to 40%, how many more people will need to be vaccinated?
+a) 4,800
+b) 2,000
+c) 2,400
+d) 3,400
+!c
+= 20% more of 12,000 is 2,400. (Mock 1, item 266.)
+
+? In a factory, a worker needs to make a 10% solution of chlorine. If there are 15 liters of 20% chlorine solution and an endless supply of 5% chlorine solution, what is the minimum amount of 5% solution needed to make a 10% solution?
+a) 30 liters
+b) 15 liters
+c) 10 liters
+d) 5 liters
+!a
+= 0.20(15) + 0.05v = 0.10(15 + v), so 3 − 1.5 = 0.05v and v = 30. (Mock 1, item 267.)
+
+? If 10 cows can produce 20 liters of milk per week, how long will it take 2 cows to make the same amount?
+a) 3 weeks
+b) 2 weeks
+c) 5 weeks
+d) 4 weeks
+!c
+= Each cow makes 2 liters a week, so 2 cows make 4; 20 ÷ 4 = 5 weeks. (Mock 1, item 273.)
+
