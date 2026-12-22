@@ -86,6 +86,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
 th{font-weight:700;color:var(--mute);font-size:14px}
 .note{font-size:14px;color:var(--mute)}
+.banner.warn{border:2px solid #000;font-weight:600}.sent{font-weight:700;margin:12px 0 0}
 </style>
 <main id="app" class="wrap"></main>
 
@@ -390,7 +391,7 @@ function home(practice) {
   const miss = load('miss', {}); const mc = g => missIds(g).length;
   const tile = (code, t, s, cls = '') => `<button class="tile ${cls}" data-a="${code}"><span class="code">${esc(t[0])}</span><span class="t">${esc(t[1])}</span><span class="s">${esc(s)}</span></button>`;
   const setTiles = codes => codes.map(c => { const s = BANK.sets[c]; return tile('set:' + c, [c, s.title], (lastScore(c) || (s.items.length + s.gen.reduce((a, g) => a + g.count, 0)) + ' items')); }).join('');
-  const banner = !API ? '' : !me ? `<div class="banner"><span>Students: sign in so your tutor and parent can follow your progress.</span><button class="btn sm" id="bin">Sign in</button></div>` : me.role !== 'student' ? `<div class="banner"><span>You are looking at the practice center as ${esc(me.role)}. Your own answers here are not tracked.</span><button class="btn sm" id="bdash">Back to the dashboard</button></div>` : '';
+  const banner = !API ? '' : !me ? `<div class="banner ${load('log', []).length ? 'warn' : ''}"><span>${load('log', []).length ? `You have ${load('log', []).length} result${load('log', []).length > 1 ? 's' : ''} on this device that your tutor cannot see. Sign in to send them.` : 'Students: sign in so your tutor and parent can follow your progress.'}</span><button class="btn sm" id="bin">Sign in</button></div>` : me.role !== 'student' ? `<div class="banner"><span>You are looking at the practice center as ${esc(me.role)}. Your own answers here are not tracked.</span><button class="btn sm" id="bdash">Back to the dashboard</button></div>` : '';
   app.innerHTML = `${banner}
   <section class="today">
     <div class="daycard">
@@ -553,7 +554,7 @@ function results() {
   queue('saveAttempt', { attempt: entry });
   const essay = S.essay; const sess = S; S = null; persist();
   app.innerHTML = `<div class="res"><h2 style="font-size:clamp(26px,4vw,38px)">${esc(sess.title)}</h2>
-  <div class="score" style="margin-top:14px"><div><b>${c}/${n}</b></div><div><div style="font:700 24px Archivo,sans-serif">${Math.round(100 * c / Math.max(1, n))}%</div><div class="note">${sess.mode === 'timed' ? 'Timed' : sess.mode === 'paper' ? 'Paper test, answers entered' : 'Practice'} · missed items saved to "Retry my misses"</div></div></div>
+  <div class="score" style="margin-top:14px"><div><b>${c}/${n}</b></div><div><div style="font:700 24px Archivo,sans-serif">${Math.round(100 * c / Math.max(1, n))}%</div><div class="note">${sess.mode === 'timed' ? 'Timed' : sess.mode === 'paper' ? 'Paper test, answers entered' : 'Practice'} · missed items saved to "Retry my misses"</div></div></div>${sendNote(true)}
   <div class="bars">${Object.entries(by).map(([k, v]) => { const p = Math.round(100 * v[0] / v[1]); return `<div class="bar"><span>${esc(SECNAME[k] || k)}</span><span class="tr"><i class="${p < 60 ? 'lo' : ''}" style="width:${Math.max(2, p)}%"></i></span><span>${v[0]}/${v[1]}</span></div>`; }).join('')}</div>
   <div class="row" style="margin-top:20px">${essay ? `<button class="btn" id="ess">Go to the essay (25 min)</button>` : ''}<button class="btn ${essay ? 'ghost' : ''}" id="home">Back to the plan</button></div>
   <div class="rev"><h3 style="font-size:22px">Review every item</h3>${sess.sections.map(sec => `${sess.sections.length > 1 ? `<h3 style="margin-top:18px">${esc(sec.title)}</h3>` : ''}${sec.items.map((id, i) => { const it = getItem(id); const order = view(it); const yours = sess.ans[id]; const ok = yours === it.ans; const L = x => x === undefined ? 'blank' : LET[order.indexOf(x)];
@@ -562,7 +563,7 @@ function results() {
     const ops = it.type === 'fig' ? `<div class="opts figs" style="max-width:600px">${order.map((oi, p) => `<div class="opt ${oi === it.ans ? 'right' : (oi === yours ? 'wrong' : '')}"><span class="L">${LET[p]}</span>${GEN.svgPanel(it.optFigs[oi], 70)}</div>`).join('')}</div>` : it.type === 'err' ? '' : `<ol type="A" style="margin:6px 0">${order.map(oi => `<li class="${oi === it.ans ? 'ok' : (oi === yours ? 'no' : '')}">${richStem(it.opts[oi])}</li>`).join('')}</ol>`;
     return `<details ${ok ? '' : ''}><summary><span class="m ${ok ? 'ok' : 'no'}">${ok ? '✓' : '✗'}</span><span>${i + 1}. ${esc((it.type === 'err' ? it.stem.replace(/\{[A-D]\|([^}]*)\}/g, '$1') : it.stem.replace(/<\/?(u|sup|sub|i|b)>|\[\[fig:[^\]]*\]\]/g, '')).slice(0, 110))}</span></summary>
     <div style="padding:8px 0 4px 30px">${pas ? `<p class="note">Passage: ${esc(pas.title)}</p>` : ''}<div class="stem" style="font-size:16px">${st}</div>${it.type === 'fig' ? GEN.figHTML(it.fig) : ''}${ops}<p><b>Your answer:</b> ${L(yours)} · <b>Correct:</b> ${L(it.ans)}</p><div class="exp">${richStem(it.exp || '')}</div></div></details>`; }).join('')}`).join('')}</div></div>`;
-  $('#home').onclick = home; const e = $('#ess'); if (e) e.onclick = () => openEssay(essay);
+  $('#home').onclick = home; const e = $('#ess'); if (e) e.onclick = () => openEssay(essay); bindSignin();
   window.scrollTo(0, 0);
 }
 
@@ -575,7 +576,7 @@ function openEntry(code) {
   const ent = load('entry.' + code, {}); let n = 0;
   const past = load('log', []).filter(e => e.code === code).slice(-6).reverse();
   app.innerHTML = `<div class="entry" style="margin-top:24px"><div class="row" style="justify-content:space-between;align-items:flex-end"><div><p class="note" style="margin:0">${esc(code)} · answer entry</p><h2 style="font-size:clamp(24px,3.6vw,32px);margin:4px 0 0">${esc(t.title)}</h2></div><div class="row"><span class="cnt" id="cnt"></span></div></div>
-  <p class="lead" style="margin-top:10px">Tap the letter you shaded for each number. Tap it again to clear it. Leave an item blank if you left it blank on paper.</p>
+  ${sendNote(false)}<p class="lead" style="margin-top:10px">Tap the letter you shaded for each number. Tap it again to clear it. Leave an item blank if you left it blank on paper.</p>
   ${t.sections.map((sec, si) => `<div class="esec"><h3>${esc(sec.title)} <span class="note">${ids[si].length} items</span></h3><div class="egrid">${ids[si].map(id => { n++; const it = getItem(id); return `<div class="erow" data-id="${id}"><b>${n}</b>${[...Array(it.opts.length)].map((_, j) => `<button type="button" data-j="${j}" class="${ent[id] === j ? 'on' : ''}" aria-label="Item ${n}, ${LET[j]}">${LET[j]}</button>`).join('')}</div>`; }).join('')}</div></div>`).join('')}
   <div class="row" style="margin-top:22px"><button class="btn" id="chk">Check my answers</button><button class="btn ghost" id="clr">Clear all</button><button class="btn ghost" id="bk">Back to the plan</button></div>
   ${past.length ? `<h3 style="margin-top:28px;font-size:20px">Past results for this test</h3><div class="scroll"><table class="rub hist"><thead><tr><th>Date</th><th>Score</th>${t.sections.map(s => s.key).filter((k, i, a) => a.indexOf(k) === i).map(k => `<th>${esc(SECNAME[k] || k)}</th>`).join('')}</tr></thead><tbody>${past.map(e => `<tr><td>${esc(new Date(e.t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }))}</td><td><b>${e.c}/${e.n}</b> (${Math.round(100 * e.c / e.n)}%)</td>${t.sections.map(s => s.key).filter((k, i, a) => a.indexOf(k) === i).map(k => { const v = (e.by || {})[k]; return `<td>${v ? `${v[0]}/${v[1]}` : ''}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>` : ''}</div>`;
@@ -587,7 +588,7 @@ function openEntry(code) {
     row.querySelectorAll('button').forEach(x => x.classList.toggle('on', ent[id] === +x.dataset.j));
     save('entry.' + code, ent); cnt();
   });
-  $('#bk').onclick = home;
+  $('#bk').onclick = home; bindSignin();
   $('#clr').onclick = () => { const go = () => { save('entry.' + code, {}); openEntry(code); }; Object.keys(ent).length ? ask('Clear every answer you entered for this test?', go) : go(); };
   $('#chk').onclick = () => {
     const blanks = total - Object.keys(ent).length;
@@ -657,6 +658,16 @@ async function api(action, data = {}) {
   if (!j.ok) { if (/sign in/i.test(j.error || '')) { save('auth', null); acctBar(); } throw new Error(j.error || 'Request failed.'); }
   return j;
 }
+// where a finished result goes: 'off' (this copy has no tracker), 'out' (not signed in as the student), 'on'
+function sendState() { if (!API) return 'off'; const me = user(); return me && me.role === 'student' ? 'on' : 'out'; }
+const SITE = 'https://saiphangel.github.io/ACET-Reviewer/';
+function sendNote(after) {
+  const st = sendState();
+  if (st === 'on') return after ? `<p class="sent ok">Saved and sent to your tutor's dashboard.</p>` : '';
+  if (st === 'off') return `<div class="banner warn"><span>This copy of the Practice Center does not send results to your tutor. To have your scores tracked, use <b>${SITE}</b> and sign in.</span></div>`;
+  return `<div class="banner warn"><span>${after ? 'Not sent to your tutor yet: you are not signed in. Sign in on this device and this result will be sent.' : 'You are not signed in, so your tutor will not see this result. Sign in first.'}</span>${user() ? '' : '<button class="btn sm" data-signin>Sign in</button>'}</div>`;
+}
+function bindSignin() { app.querySelectorAll('[data-signin]').forEach(b => b.onclick = loginView); }
 // student writes go through an outbox so nothing is lost offline
 let flushing = false;
 function queue(action, data) {
@@ -726,7 +737,8 @@ async function syncStudent(first) {
     if (first) Object.keys(localDone).forEach(k => { if (!done[k]) { done[k] = 1; queue('saveProgress', { task: k, done: true }); } });
     save('done', done);
     const log = load('log', []); const have = new Set(d.attempts.map(a => a.id));
-    if (first) log.forEach(e => { e.id = e.id || 'L' + e.t; if (!have.has(e.id)) queue('saveAttempt', { attempt: { id: e.id, t: e.t, code: e.code, title: e.title, mode: e.mode, c: e.c, n: e.n, by: e.by, items: e.items || [] } }); });
+    const queued = new Set(load('outbox', []).filter(x => x.action === 'saveAttempt').map(x => x.data.attempt.id));
+    log.forEach(e => { e.id = e.id || 'L' + e.t; if (!have.has(e.id) && !queued.has(e.id)) queue('saveAttempt', { attempt: { id: e.id, t: e.t, code: e.code, title: e.title, mode: e.mode, c: e.c, n: e.n, by: e.by, items: e.items || [] } }); });
     const merged = new Map(); d.attempts.forEach(a => merged.set(a.id, a)); log.forEach(e => { if (!merged.has(e.id || 'L' + e.t)) merged.set(e.id || 'L' + e.t, e); });
     save('log', [...merged.values()].sort((a, b) => a.t - b.t));
     d.essays.forEach(e => { const cur = load('essay.' + e.code, null); if (!cur || !(cur.text || '').trim()) save('essay.' + e.code, { text: e.text, left: 1500 }); });
