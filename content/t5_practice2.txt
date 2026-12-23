@@ -1,0 +1,237 @@
+@test PX2
+title: Practice paper 2 (UPCAT-level English and word problems)
+intro: Thirty new items on the Dec 22 lesson: grammar and mechanics, vocabulary, idioms, one reading passage and word problems, at UPCAT difficulty. Thirty minutes in all. Answer on paper, then enter your letters on the website to see your score and statistics.
+order: fixed
+
+@section english | Grammar, vocabulary and idioms | 720
+?e Neither the coach nor the players {A|was} {B|happy} with {C|the referee's} decision.
+!A
+= With "neither ... nor," the verb agrees with the nearer subject. "Players" is plural, so the verb is "were."
+
+?e If I had known about the traffic, I {A|would} {B|leave} {C|much earlier} this morning.
+!B
+= A past condition ("had known") takes "would have left," not "would leave."
+
+?e The plan {A|is not} {B|likely} to work, {C|between you and I}.
+!C
+= "Between" is a preposition, so it takes the object pronoun: "between you and me."
+
+?e The number of applicants to the university {A|has risen} {B|steadily} {C|since} 2020.
+!D
+= "The number of" is singular, so "has risen" is right. No error.
+
+? The documents have ______ on the desk untouched for a week.
+a) laid
+b) lain
+c) lay
+d) lied
+!b
+= Lie (to rest) goes lie, lay, lain. After "have," use "lain." "Laid" means put something down.
+
+? Mathematics ______ my favorite subject, but statistics ______ the part I find hardest.
+a) are ... are
+b) is ... are
+c) is ... is
+d) are ... is
+!c
+= Names of subjects ending in -s, such as mathematics and statistics, are singular.
+
+? It is essential that every student ______ the safety rules during the experiment.
+a) follows
+b) followed
+c) will follow
+d) follow
+!d
+= After "it is essential that," use the base form of the verb (the subjunctive): "follow."
+
+? Hardly ______ the room when the phone began to ring.
+a) had she entered
+b) she had entered
+c) did she entered
+d) she entered
+!a
+= A sentence that opens with "Hardly" inverts the helping verb and subject: "Hardly had she entered."
+
+? Choose the correct and effective sentence.
+a) Having finished the report, the computer was shut down by Ana.
+b) Having finished the report, Ana shut down the computer.
+c) The computer was shut down, having finished the report.
+d) Ana, the report having been finished, the computer was shut down.
+!b
+= Only this sentence makes Ana, the one who finished the report, the subject right after the opening phrase.
+
+? Choose the correct and effective sentence.
+a) She enjoys reading, to swim, and going on hikes.
+b) She enjoys reading, swimming, and to hike.
+c) She enjoys to read, swimming, and hiking.
+d) She enjoys reading, swimming, and hiking.
+!d
+= Items in a series must have the same form: reading, swimming, hiking.
+
+? The senator's ______ speech lasted three hours, although everything he said could have been said in ten minutes.
+a) laconic
+b) cogent
+c) verbose
+d) terse
+!c
+= Verbose means using far more words than needed. Laconic and terse mean the opposite.
+
+? Far from being ______, the new manager listened patiently to every complaint.
+a) dismissive
+b) attentive
+c) receptive
+d) diligent
+!a
+= "Far from being" signals the opposite of listening patiently, so the word is dismissive.
+
+? The witness's account was so ______ that the jury could not tell what had actually happened.
+a) lucid
+b) equivocal
+c) succinct
+d) candid
+!b
+= Equivocal means unclear, open to more than one meaning. The other choices all mean clear or direct.
+
+? garrulous : reticent
+a) affluent : indigent
+b) candid : frank
+c) placid : calm
+d) lucid : clear
+!a
+= The pair are antonyms (talkative and quiet). Affluent (rich) and indigent (poor) are the only antonyms; the rest are synonyms.
+
+? ameliorate : improve
+a) exacerbate : soothe
+b) abate : intensify
+c) castigate : praise
+d) emulate : imitate
+!d
+= The pair are synonyms. Emulate and imitate are synonyms; the others are antonyms.
+
+? The new sports complex, which cost millions and is rarely used, has become a <b>white elephant</b>. This means it is ______.
+a) an unexpected success
+b) a symbol of peace
+c) a costly thing that is more trouble than it is worth
+d) a secret government project
+!c
+= A white elephant costs a lot to keep but gives little use in return.
+
+? The manager threatened to fire anyone who joined the strike, but the workers <b>called his bluff</b>. This means the workers ______.
+a) obeyed him at once
+b) reported him to the owner
+c) challenged him to carry out a threat they believed was empty
+d) laughed at his jokes
+!c
+= To call someone's bluff is to dare them to do what they threatened, believing they will not.
+
+@section reading | Reading comprehension | 300
+@passage P-PX2-terr Passage: The terraces
+[1] Visitors to the Ifugao rice terraces often describe them as a monument, as if they had been finished long ago and simply left standing. The description is understandable but mistaken. A terrace is less a monument than a habit.
+[4] Its stone and mud walls slump after every heavy rain; its channels clog with silt; its paddies, left unplanted for a season or two, return to forest. What looks permanent is in fact the product of constant repair, carried out by families who learned the work from their parents.
+[6] When young people leave the mountains for jobs in the lowlands, the walls do not fall at once. They fall slowly, a few stones at a time, and by the time anyone notices, the work of a generation may be needed to restore them. The terraces, in other words, are not threatened by any single disaster. They are threatened by absence.
+@endpassage
+
+? What is the main point of the passage?
+a) The terraces survive only because people keep repairing them.
+b) The terraces were built more recently than visitors think.
+c) Heavy rains will soon destroy the terraces.
+d) Tourists are the main cause of damage to the terraces.
+!a
+= The passage says the terraces last only through "constant repair" and are threatened when the people who repair them leave.
+
+? How is the first paragraph organized?
+a) Events are told in the order they happened.
+b) A common view is stated and then corrected.
+c) Two places are compared.
+d) A problem is stated and several solutions are given.
+!b
+= The paragraph gives the visitors' view (a monument) and then calls it mistaken (a habit).
+
+? "A terrace is less a monument than a habit" most nearly means that the terraces ______.
+a) were built by people with fixed routines
+b) are less important than the farms around them
+c) were made by accident
+d) exist through work repeated year after year, not as a finished object
+!d
+= A habit is something done again and again; the terraces exist because the repair work is repeated.
+
+? What does the author mean by saying the terraces "are threatened by absence"?
+a) Too few tourists visit them.
+b) The government has stopped funding them.
+c) The main danger is that too few people remain to care for them.
+d) The rains that water them have stopped.
+!c
+= The paragraph before it describes young people leaving and the walls falling slowly without them.
+
+@section math | Mathematics: word problems | 780
+? How many liters of a 20% acid solution must be added to 30 liters of a 50% acid solution to make a 30% acid solution?
+a) 40
+b) 50
+c) 55
+d) 60
+!d
+= 0.20x + 0.50(30) = 0.30(x + 30), so 0.2x + 15 = 0.3x + 9, and x = 60.
+
+? Ana can paint a room in 6 hours and Ben can paint it in 9 hours. Ana works alone for 2 hours, then Ben joins her. How much longer will it take them to finish?
+a) 2 hours 24 minutes
+b) 2 hours 36 minutes
+c) 3 hours
+d) 3 hours 12 minutes
+!a
+= Ana does 2/6 = 1/3 alone, leaving 2/3. Together they do 1/6 + 1/9 = 5/18 per hour, so (2/3) ÷ (5/18) = 12/5 hours = 2 hours 24 minutes.
+
+? A car leaves a town at 8:00 AM traveling at 60 kph. A second car leaves the same town at 9:00 AM on the same road at 80 kph. At what time does the second car catch up?
+a) 11:00 AM
+b) 11:30 AM
+c) 12:00 noon
+d) 1:00 PM
+!c
+= By 9:00 the first car is 60 km ahead. The second car gains 80 − 60 = 20 km each hour, so it needs 3 hours: 12:00 noon.
+
+? A boat travels 36 km downstream in 2 hours and returns upstream in 3 hours. What is the speed of the current?
+a) 3 kph
+b) 4 kph
+c) 5 kph
+d) 6 kph
+!a
+= Downstream speed = 18 kph, upstream = 12 kph. The current is half the difference: (18 − 12) ÷ 2 = 3 kph.
+
+? Six years ago, a mother was three times as old as her daughter. In six years, she will be twice as old as her daughter. How old is the mother now?
+a) 36
+b) 38
+c) 40
+d) 42
+!d
+= M − 6 = 3(D − 6) gives M = 3D − 12. M + 6 = 2(D + 6) gives 3D − 6 = 2D + 12, so D = 18 and M = 42.
+
+? The sum of three consecutive odd integers is 159. What is the largest of the three?
+a) 51
+b) 53
+c) 55
+d) 57
+!c
+= x + (x + 2) + (x + 4) = 159, so 3x = 153 and x = 51. The largest is 55.
+
+? A dress is priced 25% above its cost, then sold at 20% off that price. What is the result for the seller?
+a) a 5% loss
+b) no gain and no loss
+c) a 5% gain
+d) a 10% gain
+!b
+= Selling price = 1.25 × 0.80 × cost = 1.00 × cost, so there is no gain and no loss.
+
+? Paolo has ₱500 in ₱20 and ₱50 bills, 16 bills in all. How many ₱20 bills does he have?
+a) 8
+b) 10
+c) 12
+d) 14
+!b
+= 20x + 50(16 − x) = 500, so 800 − 30x = 500 and x = 10.
+
+? Mrs. Reyes invested ₱50,000, part at 4% and the rest at 6% simple interest a year. Her total interest for one year was ₱2,600. How much did she invest at 6%?
+a) ₱25,000
+b) ₱30,000
+c) ₱35,000
+d) ₱40,000
+!b
+= 0.04(50,000 − y) + 0.06y = 2,600, so 2,000 + 0.02y = 2,600 and y = ₱30,000.
