@@ -86,6 +86,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
 th{font-weight:700;color:var(--mute);font-size:14px}
 .note{font-size:14px;color:var(--mute)}
+.plinks{margin:6px 0 0 20px;font-size:15px}.plinks li{margin:4px 0}
 .banner.warn{border:2px solid #000;font-weight:600}.sent{font-weight:700;margin:12px 0 0}
 </style>
 <main id="app" class="wrap"></main>
@@ -415,7 +416,7 @@ function home(practice) {
 
   <section class="sec"><h2>Paper tests: enter your answers</h2><p class="lead">Took a test on paper? Type in only the letters you shaded. The site checks them, saves your score and shows your statistics by section. Your answers are kept as you go, so you can finish later.</p>
   <div class="grid">${ENTRY.map(c => { const t = BANK.tests[c]; const n = entryIds(c).flat().length; const d = Object.keys(load('entry.' + c, {})).length; return tile('enter:' + c, [c, t.title], lastScore(c) || (d ? `${d}/${n} entered, not yet checked` : `${n} answers to enter`)); }).join('')}</div>
-  <p class="note" style="margin-top:8px">Printable papers: <a href="${MATBASE}2026-12-26_Practice_paper_3_50_items_from_Mock_2.pdf" target="_blank" rel="noopener">Practice paper 3 (50 items from Mock 2)</a> · <a href="${MATBASE}2026-12-23_Practice_paper_2_UPCAT_level.pdf" target="_blank" rel="noopener">Practice paper 2 (UPCAT-level English and word problems, 30 minutes)</a> · <a href="${MATBASE}2026-12-22_Practice_paper_1_50_items.pdf" target="_blank" rel="noopener">Practice paper 1 (50 items from Mock 1)</a></p></section>
+  <p class="note" style="margin-top:8px"><b>Download the questions first:</b></p><ul class="plinks">${Object.keys(PAPERS).map(c => `<li>${paperLink(c)}</li>`).join('')}</ul></section>
 
   <section class="sec"><h2>Drills by question type</h2><p class="lead">Each drill opens with the method. Choose timed (ACET pace) or practice (answers shown as you go).</p>
   <div class="grp"><h3>English</h3><div class="grid">${setTiles(SPRINT.english)}</div></div>
@@ -556,7 +557,7 @@ function results() {
   app.innerHTML = `<div class="res"><h2 style="font-size:clamp(26px,4vw,38px)">${esc(sess.title)}</h2>
   <div class="score" style="margin-top:14px"><div><b>${c}/${n}</b></div><div><div style="font:700 24px Archivo,sans-serif">${Math.round(100 * c / Math.max(1, n))}%</div><div class="note">${sess.mode === 'timed' ? 'Timed' : sess.mode === 'paper' ? 'Paper test, answers entered' : 'Practice'} · missed items saved to "Retry my misses"</div></div></div>${sendNote(true)}
   <div class="bars">${Object.entries(by).map(([k, v]) => { const p = Math.round(100 * v[0] / v[1]); return `<div class="bar"><span>${esc(SECNAME[k] || k)}</span><span class="tr"><i class="${p < 60 ? 'lo' : ''}" style="width:${Math.max(2, p)}%"></i></span><span>${v[0]}/${v[1]}</span></div>`; }).join('')}</div>
-  <div class="row" style="margin-top:20px">${essay ? `<button class="btn" id="ess">Go to the essay (25 min)</button>` : ''}<button class="btn ${essay ? 'ghost' : ''}" id="home">Back to the plan</button></div>
+  <div class="row" style="margin-top:20px">${essay ? `<button class="btn" id="ess">${sess.mode === 'paper' ? 'Type your essay (25 min)' : 'Go to the essay (25 min)'}</button>` : ''}<button class="btn ${essay ? 'ghost' : ''}" id="home">Back to the plan</button></div>
   <div class="rev"><h3 style="font-size:22px">Review every item</h3>${sess.sections.map(sec => `${sess.sections.length > 1 ? `<h3 style="margin-top:18px">${esc(sec.title)}</h3>` : ''}${sec.items.map((id, i) => { const it = getItem(id); const order = view(it); const yours = sess.ans[id]; const ok = yours === it.ans; const L = x => x === undefined ? 'blank' : LET[order.indexOf(x)];
     const pas = it.passage ? BANK.passages[it.passage] : null;
     const st = it.type === 'err' ? errStem(it.stem) : richStem(it.stem);
@@ -568,7 +569,12 @@ function results() {
 }
 
 // ---------- answer entry for paper tests ----------
-const ENTRY = ['PX3', 'PX2', 'PX1', 'M1', 'M2', 'M3', 'DX'];
+const ENTRY = ['M2', 'PX2', 'PX1', 'M1', 'M3', 'DX'];
+// printable PDFs to download before entering answers
+const PAPERS = { M2: ['2026-12-26_Mock_exam_2_test_booklet.pdf', 'Mock exam 2: full test booklet and answer sheet', 'PDF, 43 pages, about 4 hours with the essay'],
+  PX2: ['2026-12-23_Practice_paper_2_UPCAT_level.pdf', 'Practice paper 2: UPCAT-level English and word problems', 'PDF, 5 pages, 30 minutes'],
+  PX1: ['2026-12-22_Practice_paper_1_50_items.pdf', 'Practice paper 1: 50 items from Mock 1', 'PDF, 13 pages, about 40 minutes'] };
+const paperLink = c => PAPERS[c] ? `<a href="${MATBASE}${PAPERS[c][0]}" target="_blank" rel="noopener">${esc(PAPERS[c][1])}</a> <span class="note">(${esc(PAPERS[c][2])})</span>` : '';
 function entryIds(code) { const t = BANK.tests[code]; return t.sections.map(sec => [...sec.items.map(i => i.id), ...sec.gen.flatMap(g => genItems(g).map(i => i.id))]); }
 function openEntry(code) {
   stopTimer(); document.body.classList.remove('running');
@@ -576,7 +582,7 @@ function openEntry(code) {
   const ent = load('entry.' + code, {}); let n = 0;
   const past = load('log', []).filter(e => e.code === code).slice(-6).reverse();
   app.innerHTML = `<div class="entry" style="margin-top:24px"><div class="row" style="justify-content:space-between;align-items:flex-end"><div><p class="note" style="margin:0">${esc(code)} · answer entry</p><h2 style="font-size:clamp(24px,3.6vw,32px);margin:4px 0 0">${esc(t.title)}</h2></div><div class="row"><span class="cnt" id="cnt"></span></div></div>
-  ${sendNote(false)}<p class="lead" style="margin-top:10px">Tap the letter you shaded for each number. Tap it again to clear it. Leave an item blank if you left it blank on paper.</p>
+  ${sendNote(false)}${PAPERS[code] ? `<p class="lead" style="margin-top:10px"><b>Questions:</b> ${paperLink(code)}. Answer on paper first.</p>` : ''}<p class="lead" style="margin-top:10px">Tap the letter you shaded for each number. Tap it again to clear it. Leave an item blank if you left it blank on paper.</p>
   ${t.sections.map((sec, si) => `<div class="esec"><h3>${esc(sec.title)} <span class="note">${ids[si].length} items</span></h3><div class="egrid">${ids[si].map(id => { n++; const it = getItem(id); return `<div class="erow" data-id="${id}"><b>${n}</b>${[...Array(it.opts.length)].map((_, j) => `<button type="button" data-j="${j}" class="${ent[id] === j ? 'on' : ''}" aria-label="Item ${n}, ${LET[j]}">${LET[j]}</button>`).join('')}</div>`; }).join('')}</div></div>`).join('')}
   <div class="row" style="margin-top:22px"><button class="btn" id="chk">Check my answers</button><button class="btn ghost" id="clr">Clear all</button><button class="btn ghost" id="bk">Back to the plan</button></div>
   ${past.length ? `<h3 style="margin-top:28px;font-size:20px">Past results for this test</h3><div class="scroll"><table class="rub hist"><thead><tr><th>Date</th><th>Score</th>${t.sections.map(s => s.key).filter((k, i, a) => a.indexOf(k) === i).map(k => `<th>${esc(SECNAME[k] || k)}</th>`).join('')}</tr></thead><tbody>${past.map(e => `<tr><td>${esc(new Date(e.t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }))}</td><td><b>${e.c}/${e.n}</b> (${Math.round(100 * e.c / e.n)}%)</td>${t.sections.map(s => s.key).filter((k, i, a) => a.indexOf(k) === i).map(k => { const v = (e.by || {})[k]; return `<td>${v ? `${v[0]}/${v[1]}` : ''}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>` : ''}</div>`;
@@ -594,7 +600,7 @@ function openEntry(code) {
     const blanks = total - Object.keys(ent).length;
     const go = () => {
     const ans = {}; ids.flat().forEach(id => { if (ent[id] !== undefined) ans[id] = view(getItem(id))[ent[id]]; });
-    S = { code, title: t.title, kind: 'paper', mode: 'paper', essay: null, sections: t.sections.map((sec, si) => ({ key: sec.key, title: sec.title, time: sec.time, items: ids[si] })), ans, flags: {}, checked: {} };
+    S = { code, title: t.title, kind: 'paper', mode: 'paper', essay: t.essay ? code : null, sections: t.sections.map((sec, si) => ({ key: sec.key, title: sec.title, time: sec.time, items: ids[si] })), ans, flags: {}, checked: {} };
     save('entry.' + code, {});
     results(); };
     blanks ? ask(`${blanks} item${blanks > 1 ? 's are' : ' is'} still blank. Blank items count as wrong. Check anyway?`, go) : go();
@@ -642,7 +648,7 @@ function printView(kind, code) {
     if (it.passage && it.passage !== lastP) { const p = BANK.passages[it.passage]; pre = `<div class="pp"><b>${esc(p.title)}</b>${passHTML(p.text)}</div>`; } lastP = it.passage;
     const st = it.type === 'err' ? errStem(it.stem) + `<br><span class="note">${it.opts.map((_, j) => `(${LET[j]})`).join(' ')} No error</span>` : richStem(it.stem);
     const ops = it.type === 'err' ? '' : it.type === 'fig' ? `<div class="po figs">${order.map((oi, p) => `<div><b>${LET[p]}</b> ${GEN.svgPanel(it.optFigs[oi], 64)}</div>`).join('')}</div>` : `<div class="po">${order.map((oi, p) => `<div>(${LET[p]}) ${richStem(it.opts[oi])}</div>`).join('')}</div>`;
-    return `${pre}<div class="pq"><div class="stem"><b>${n}.</b> ${st}</div>${it.type === 'fig' ? GEN.figHTML(it.fig) : ''}${ops}</div>`; }).join('')}`).join('')}${t.essay ? `<h2>Essay · 25 minutes</h2><p class="stem">${esc(t.essay)}</p>` : ''}</div>`;
+    return `${pre}<div class="pq"><div class="stem"><b>${n}.</b> ${st}</div>${it.type === 'fig' ? GEN.figHTML(it.fig) : ''}${ops}</div>`; }).join('')}`).join('')}${t.essay ? `<h2>Essay · 25 minutes</h2><p class="stem">${esc(t.essay)}</p><p class="note">Write it on paper, or type it on the website: after you enter your answers and press Check, choose "Type your essay."</p>` : ''}</div>`;
 }
 
 // ---------- accounts and tracking (Google Sheets through Apps Script) ----------
