@@ -1,0 +1,465 @@
+@test PX3
+title: Practice paper 3 (50 items from Mock 2)
+intro: Fifty items drawn at random from Mock exam 2, kept in the mock's section order and answer letters. About 40 minutes. Shade an answer for every item: never leave a blank. If an item is taking too long, shade your best guess, circle the number and move on. Then enter your letters on the website to see your score and statistics.
+order: fixed
+
+@section english | Language proficiency | 660
+?e There were {A|less} applicants this year {B|than} last year, {C|so} the waiting list was short.
+!A
+= Applicants can be counted, so the word is "fewer." (Mock 2, item 8.)
+
+? The students were told to bring a pencil, an eraser, ____ a valid ID.
+a) or
+b) and
+c) but
+d) nor
+!b
+= A list of things to bring ends with "and." (Mock 2, item 11.)
+
+? The cake was divided ____ the five children.
+a) besides
+b) beside
+c) along
+d) among
+!d
+= Use "among" for more than two. (Mock 2, item 20.)
+
+? Every spring, tourists come to see the <i>ephemeral</i> beauty of the cherry blossoms.
+a) Bright
+b) Short-lived
+c) Fragrant
+d) Famous
+!b
+= Ephemeral means lasting a very short time; cherry blossoms fall within days. (Mock 2, item 28.)
+
+? Give the OPPOSITE: Paolo is known as a <i>diligent</i> student.
+a) Lazy
+b) Bright
+c) Careful
+d) Quiet
+!a
+= Diligent means hardworking; the opposite is lazy. (Mock 2, item 34.)
+
+? The children enjoyed <u>singing, dancing, and to play games</u> at the party.
+a) singing, dancing, and to play games
+b) singing, dancing, and playing games
+c) to sing, dancing, and playing games
+d) singing, to dance, and games
+!b
+= Items in a list must share one form: singing, dancing, playing. (Mock 2, item 42.)
+
+? <u>She is one of those teachers who always arrive early.</u>
+a) She is one of those teachers who always arrive early.
+b) She is one of those teachers who always arrives early.
+c) She is one of those teachers whom always arrive early.
+d) She is one of those teacher who always arrive early.
+!a
+= "Who" refers to "teachers" (plural), so "arrive" is correct. No change. (Mock 2, item 46.)
+
+? <u>Hardly had we sat down than</u> the movie started.
+a) Hardly had we sat down than
+b) Hardly had we sat down when
+c) Hardly we had sat down when
+d) No sooner we sat down than
+!b
+= The idiom is "hardly ... when" (or "no sooner ... than"). (Mock 2, item 50.)
+
+@passage P-PX3-bay Draft essay: Bayanihan
+> This is the first draft of a student's essay. It has several errors in usage and organization.
+(1) Many Filipino families have kept a tradition called "bayanihan" for generations.
+(2) The word comes from "bayan," which means town or community.
+(3) In the past, when a family moved, their neighbors would literally carry the entire nipa hut to its new location.
+(4) Dozens of men would place bamboo poles under the house and lift it on their shoulders.
+(5) Me and my cousins once saw this happen in our province.
+(6) Today, the spirit of bayanihan can still be seen when communities help each other after typhoons and floods.
+(7) Volunteers pack relief goods, cook for evacuees, and they clean up the debris.
+(8) My favorite Filipino food is adobo.
+(9) Bayanihan reminds us that no family has to face hardship alone.
+@endpassage
+
+? How should sentence 5 be revised?
+a) It is correct as written.
+b) Change "Me and my cousins" to "My cousins and I"
+c) Change "saw" to "seen"
+d) Change "happen" to "happened"
+!b
+= The pronoun is a subject: "My cousins and I saw." (Mock 2, item 52.)
+
+? What does sentence 9 do in the essay?
+a) It introduces a new topic.
+b) It gives an example.
+c) It concludes with the main lesson.
+d) It contradicts sentence 6.
+!c
+= It sums up the meaning of bayanihan. (Mock 2, item 55.)
+
+@endgroup
+@passage P-PX3-tea Arrange the sentences
+(a) Once the water boils, the leaves are added and left to steep for three to five minutes.
+(b) Finally, the tea is poured into small cups and served to the guests with both hands.
+(c) Making tea in the traditional way begins with heating fresh water in a kettle.
+(d) While the water heats, the teapot is warmed with hot water so the tea will not cool too quickly.
+@endpassage
+
+? What should be the last sentence?
+a) (a)
+b) (b)
+c) (c)
+d) (d)
+!b
+= "Finally" signals the last step. Order: c, d, a, b. (Mock 2, item 59.)
+
+@endgroup
+
+@section gk | General information | 120
+? Who wrote the novel Noli Me Tangere?
+a) Marcelo H. del Pilar
+b) Graciano López Jaena
+c) Andrés Bonifacio
+d) José Rizal
+!d
+= Rizal published Noli Me Tangere in Berlin in 1887. (Mock 2, item 63.)
+
+? What is the chemical symbol for gold?
+a) Au
+b) Ag
+c) Go
+d) Gd
+!a
+= Au, from the Latin aurum. Ag is silver. (Mock 2, item 64.)
+
+? Who painted the Spoliarium?
+a) Juan Luna
+b) Fernando Amorsolo
+c) Félix Resurrección Hidalgo
+d) Carlos "Botong" Francisco
+!a
+= Juan Luna's Spoliarium won a gold medal in Madrid in 1884. (Mock 2, item 67.)
+
+? The 1986 People Power Revolution took place mainly along which road?
+a) EDSA
+b) Taft Avenue
+c) España Boulevard
+d) Roxas Boulevard
+!a
+= Millions gathered on EDSA in February 1986. (Mock 2, item 73.)
+
+? Which Filipino hero is known as the "Brains of the Katipunan"?
+a) Apolinario Mabini
+b) Andrés Bonifacio
+c) Emilio Jacinto
+d) Antonio Luna
+!c
+= Emilio Jacinto wrote the Kartilya of the Katipunan. Mabini is the "Brains of the Revolution." (Mock 2, item 80.)
+
+
+@section math | Mathematics | 540
+? A university received 1,200 applications and accepted 18% of them. How many applicants were accepted?
+a) 216
+b) 180
+c) 240
+d) 196
+!a
+= 0.18 × 1,200 = 216. (Mock 2, item 86.)
+
+? If 3x − 7 = 2x + 5, what is x?
+a) −2
+b) 2
+c) 12
+d) −12
+!c
+= Subtract 2x and add 7: x = 12. (Mock 2, item 88.)
+
+? What is the next term? 2, 6, 18, 54, …
+a) 108
+b) 72
+c) 162
+d) 216
+!c
+= Each term is 3 times the one before: 54 × 3 = 162. (Mock 2, item 112.)
+
+? Solve: 5 − 2x > 11
+a) x > −3
+b) x < −3
+c) x > 3
+d) x < 3
+!b
+= −2x > 6. Dividing by a negative flips the sign: x < −3. (Mock 2, item 114.)
+
+? Simplify: (a²b³)²
+a) a⁴b⁶
+b) a⁴b⁵
+c) a²b⁶
+d) 2a²b³
+!a
+= Multiply each exponent by 2. (Mock 2, item 115.)
+
+? A price rose from 250 pesos to 300 pesos. What is the percent increase?
+a) 50%
+b) 25%
+c) 16.7%
+d) 20%
+!d
+= 50 ÷ 250 = 20%. (16.7% divides by the new price.) (Mock 2, item 124.)
+
+? How many diagonals does an octagon have?
+a) 16
+b) 20
+c) 24
+d) 28
+!b
+= n(n − 3)/2 = 8 × 5 ÷ 2 = 20. (Mock 2, item 131.)
+
+? 40% of a number is 56. What is the number?
+a) 22.4
+b) 140
+c) 96
+d) 150
+!b
+= 56 ÷ 0.4 = 140. (Mock 2, item 136.)
+
+? If 1/x = 0.25, what is x?
+a) 0.25
+b) 2.5
+c) 25
+d) 4
+!d
+= 1/0.25 = 4. (Mock 2, item 138.)
+
+? Which expression is equal to x<sup>−2</sup>?
+a) −x²
+b) 1/x²
+c) −2x
+d) √x
+!b
+= A negative exponent means the reciprocal. (Mock 2, item 139.)
+
+? What is the value of 5! / 3! ?
+a) 2
+b) 60
+c) 120
+d) 20
+!d
+= 120 ÷ 6 = 20 (or 5 × 4). (Mock 2, item 144.)
+
+
+@section english | Verbal analogy | 120
+? Pen : Writer :: Brush : _____
+a) Painter
+b) Canvas
+c) Paint
+d) Studio
+!a
+= A writer uses a pen; a painter uses a brush. (Mock 2, item 148.)
+
+? Hungry : Ravenous :: Tired : _____
+a) Sleepy
+b) Bored
+c) Rested
+d) Exhausted
+!d
+= Ravenous is extremely hungry; exhausted is extremely tired. (Mock 2, item 149.)
+
+? Seed : Tree :: Egg : _____
+a) Shell
+b) Nest
+c) Chicken
+d) Yolk
+!c
+= A seed grows into a tree; an egg develops into a chicken. (Mock 2, item 151.)
+
+? Applause : Approval :: ___ : ___
+a) Smile : Mouth
+b) Cheer : Stadium
+c) Tear : Eye
+d) Frown : Displeasure
+!d
+= Applause shows approval; a frown shows displeasure. (Mock 2, item 164.)
+
+
+@section logic | Logical reasoning | 120
+? Some students in the club are athletes. All athletes train every morning. Which must be true?
+a) All club members train every morning.
+b) No club member trains every morning.
+c) Some club members train every morning.
+d) All athletes are in the club.
+!c
+= The club members who are athletes must train every morning. (Mock 2, item 167.)
+
+? Three boxes are labeled "Apples," "Oranges" and "Mixed," and every label is wrong. You take one fruit from the box labeled "Mixed" and it is an apple. What is in the box labeled "Oranges"?
+a) Mixed fruit
+b) Apples only
+c) Oranges only
+d) It cannot be determined.
+!a
+= The "Mixed" box is wrong, so it holds apples only. The "Oranges" box cannot hold oranges or apples, so it is the mixed box. (Mock 2, item 173.)
+
+
+@section reading | Reading comprehension | 660
+@passage P-PX3-r3 Passage 3: Why Hawker Centres Survived
+[1] When Singapore began building shopping malls and air-conditioned food courts in the 1980s, many people predicted the end of the hawker centre. These open-air halls, where dozens of small stalls sell cheap plates of chicken rice, laksa and satay, seemed old-fashioned next to the gleaming new malls. Surely, the critics said, a modern city would leave them behind.
+[2] Forty years later, the hawker centres are still crowded at lunchtime. In 2020, UNESCO even added Singapore's hawker culture to its list of the Intangible Cultural Heritage of Humanity. How did such a humble institution survive?
+[3] Part of the answer is price. Because the government owns most hawker centres and keeps stall rents low, a hawker can sell a full meal for a fraction of what a mall restaurant charges. For office workers, students and retirees, the hawker centre is not a luxury but a daily necessity.
+[4] Another part of the answer is skill. Many hawkers specialize in a single dish, which they may have cooked every day for thirty years. A stall that sells only one kind of noodle can perfect it in a way that a restaurant with a hundred-item menu cannot. Some hawker stalls have even been awarded stars by famous restaurant guides.
+[5] But the hawker centre also faces real dangers. The work is hot, tiring and poorly paid, and many hawkers' children have chosen office jobs instead. As the older generation retires, some well-loved dishes may disappear with them. The government has responded by offering training programs and grants to young hawkers, but whether these will be enough is uncertain.
+[6] In the end, the hawker centre survived because it gave people something the malls could not: good food at a fair price, served in a place where bankers and construction workers sit side by side. Whether it survives the next forty years will depend on whether young Singaporeans are willing to take up the ladle.
+@endpassage
+
+? According to paragraph 3, why can hawkers sell meals cheaply?
+a) They use low-quality ingredients.
+b) They serve very small portions.
+c) The government keeps stall rents low.
+d) Customers pay in advance.
+!c
+= "The government owns most hawker centres and keeps stall rents low." (Mock 2, item 189.)
+
+? According to paragraph 4, why can a single-dish stall make better food than a large restaurant?
+a) It has more workers.
+b) It buys more expensive equipment.
+c) It is open longer hours.
+d) It can focus on perfecting one dish.
+!d
+= Specializing lets a hawker perfect one dish. (Mock 2, item 191.)
+
+? What does "take up the ladle" in the last sentence mean?
+a) Become hawkers themselves
+b) Eat at hawker centres more often
+c) Complain about food prices
+d) Wash dishes in restaurants
+!a
+= A ladle is a cooking tool; taking it up means becoming a cook or hawker. (Mock 2, item 195.)
+
+? Which best describes the author's attitude toward hawker centres?
+a) Indifferent
+b) Openly hostile
+c) Appreciative but concerned about their future
+d) Certain they will disappear soon
+!c
+= The author praises them but notes that their survival is "uncertain." (Mock 2, item 196.)
+
+@endgroup
+@passage P-PX3-r5 Passage 5: The Library Comes Back
+[1] Ten years ago, the public library of San Isidro seemed to be dying. Fewer than twenty people visited on an average weekday. The building's roof leaked, its books were decades old, and the town council debated whether to close it and turn the space into a parking lot.
+[2] Today the library is one of the busiest buildings in town. On a Saturday afternoon, high school students crowd around tables preparing for college entrance exams, retirees attend a free smartphone class, and a reading circle of young mothers meets in a corner filled with picture books. "We stopped thinking of ourselves as a warehouse for books," said Marites Dela Cruz, the head librarian. "We started thinking of ourselves as the town's living room."
+[3] The change began with a simple survey. The staff asked residents what they needed, and the answers surprised them. Students wanted a quiet place with reliable internet. Parents wanted somewhere safe for their children after school. Older residents wanted help with online banking and government forms. Almost no one asked for more books.
+[4] So the library changed. It replaced half of its oldest shelves with study tables and electrical outlets, extended its hours into the evening, and recruited volunteers from a nearby college to tutor students. A small grant paid for a set of laptops that residents can borrow for two weeks at a time.
+[5] Not everyone approved. Some longtime patrons complained that the library had become too noisy, and a few accused it of abandoning its purpose. Dela Cruz takes the criticism seriously. The second floor is now a "silent zone," and the library still buys new books every month. "A library that people don't use isn't protecting reading," she said. "It's just protecting a building."
+[6] Other towns have taken notice. Librarians from three nearby municipalities visited last year to study San Isidro's approach, and two have already begun their own surveys.
+@endpassage
+
+? What was the condition of the San Isidro library ten years ago?
+a) It was the busiest building in town.
+b) It had just been built.
+c) It had too many new books.
+d) It had few visitors and was in poor condition.
+!d
+= Fewer than twenty visitors a day, a leaking roof and old books. (Mock 2, item 211.)
+
+? What does Dela Cruz mean by calling the library "the town's living room"?
+a) It sells furniture.
+b) It is a comfortable gathering place for the whole community.
+c) It is part of her own house.
+d) It is closed to the public.
+!b
+= A living room is where people gather; the library became a shared community space. (Mock 2, item 212.)
+
+? What did the survey reveal?
+a) Residents mainly wanted more books.
+b) Residents wanted the library closed.
+c) Residents did not know where the library was.
+d) Residents wanted spaces and services more than new books.
+!d
+= Paragraph 3: they wanted internet, a safe place and help with forms; "almost no one asked for more books." (Mock 2, item 213.)
+
+? Which change did the library make, according to paragraph 4?
+a) It closed on weekends.
+b) It sold its old books.
+c) It added study tables and extended its hours.
+d) It became a parking lot.
+!c
+= It replaced old shelves with tables and outlets and stayed open into the evening. (Mock 2, item 214.)
+
+@endgroup
+@passage P-PX3-r7 Passage 7: from A Christmas Carol, by Charles Dickens (1843)
+[1] Marley was dead: to begin with. There is no doubt whatever about that. The register of his burial was signed by the clergyman, the clerk, the undertaker, and the chief mourner. Scrooge signed it: and Scrooge's name was good upon 'Change, for anything he chose to put his hand to. Old Marley was as dead as a door-nail.
+[2] Mind! I don't mean to say that I know, of my own knowledge, what there is particularly dead about a door-nail. I might have been inclined, myself, to regard a coffin-nail as the deadest piece of ironmongery in the trade. But the wisdom of our ancestors is in the simile; and my unhallowed hands shall not disturb it, or the Country's done for. You will therefore permit me to repeat, emphatically, that Marley was as dead as a door-nail.
+[3] Scrooge knew he was dead? Of course he did. How could it be otherwise? Scrooge and he were partners for I don't know how many years. Scrooge was his sole executor, his sole administrator, his sole assign, his sole residuary legatee, his sole friend, and sole mourner. And even Scrooge was not so dreadfully cut up by the sad event, but that he was an excellent man of business on the very day of the funeral, and solemnised it with an undoubted bargain.
+[4] Oh! But he was a tight-fisted hand at the grindstone, Scrooge! a squeezing, wrenching, grasping, scraping, clutching, covetous, old sinner! Hard and sharp as flint, from which no steel had ever struck out generous fire; secret, and self-contained, and solitary as an oyster.
+@endpassage
+
+? Why does the narrator insist so strongly that Marley was dead?
+a) Because the narrator was Marley's friend
+b) Because no one attended the funeral
+c) Because Marley's death is important to the story that follows
+d) Because Scrooge did not believe it
+!c
+= The narrator stresses it ("to begin with") because the story depends on it. (Mock 2, item 231.)
+
+? What is the narrator doing in paragraph 2?
+a) Explaining the history of nails
+b) Criticizing Scrooge
+c) Describing Marley's coffin
+d) Joking about the expression "dead as a door-nail" in a playful tone
+!d
+= He playfully questions the simile, then keeps it anyway. (Mock 2, item 234.)
+
+? The word "solitary" in paragraph 4 most nearly means ______.
+a) alone, keeping to himself
+b) generous
+c) wealthy
+d) noisy
+!a
+= Scrooge is "solitary as an oyster": closed off and alone. (Mock 2, item 235.)
+
+? The list of words "squeezing, wrenching, grasping, scraping, clutching, covetous" in paragraph 4 shows that Scrooge is ______.
+a) greedy and miserly
+b) physically strong
+c) hardworking and honest
+d) sick and weak
+!a
+= Every word describes grabbing and holding on to money. (Mock 2, item 238.)
+
+@endgroup
+
+@section numerical | Numerical ability | 180
+? What is the mode of this set of numbers?
+{4, 6, 6, 8, 9, 9, 9, 10}
+a) 6
+b) 8
+c) 9
+d) 10
+!c
+= 9 appears three times. (Mock 2, item 251.)
+
+? How much water must be added to 10 liters of 30% juice concentrate to make a 20% mixture?
+a) 5 liters
+b) 2 liters
+c) 10 liters
+d) 15 liters
+!a
+= The juice stays 3 liters: 3 = 0.20(10 + w), so w = 5. (Mock 2, item 258.)
+
+? Leo invests 30,000 pesos at 4% a year. How much more must he invest at 8% a year to earn 3,000 pesos a year in total?
+a) 22,500 pesos
+b) 37,500 pesos
+c) 15,000 pesos
+d) 18,000 pesos
+!a
+= The first investment earns 1,200. He needs 1,800 more: 1,800 ÷ 0.08 = 22,500. (Mock 2, item 268.)
+
+? Eight people meet, and each shakes hands with every other person once. How many handshakes are there?
+a) 56
+b) 64
+c) 16
+d) 28
+!d
+= 8 × 7 ÷ 2 = 28. (Mock 2, item 274.)
+
+? Three coins are tossed. What is the probability that all three land heads?
+a) 1/3
+b) 1/6
+c) 1/4
+d) 1/8
+!d
+= ½ × ½ × ½ = 1/8. (Mock 2, item 275.)
+

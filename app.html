@@ -415,7 +415,7 @@ function home(practice) {
 
   <section class="sec"><h2>Paper tests: enter your answers</h2><p class="lead">Took a test on paper? Type in only the letters you shaded. The site checks them, saves your score and shows your statistics by section. Your answers are kept as you go, so you can finish later.</p>
   <div class="grid">${ENTRY.map(c => { const t = BANK.tests[c]; const n = entryIds(c).flat().length; const d = Object.keys(load('entry.' + c, {})).length; return tile('enter:' + c, [c, t.title], lastScore(c) || (d ? `${d}/${n} entered, not yet checked` : `${n} answers to enter`)); }).join('')}</div>
-  <p class="note" style="margin-top:8px">Printable papers: <a href="${MATBASE}2026-12-23_Practice_paper_2_UPCAT_level.pdf" target="_blank" rel="noopener">Practice paper 2 (UPCAT-level English and word problems, 30 minutes)</a> · <a href="${MATBASE}2026-12-22_Practice_paper_1_50_items.pdf" target="_blank" rel="noopener">Practice paper 1 (50 items from Mock 1)</a></p></section>
+  <p class="note" style="margin-top:8px">Printable papers: <a href="${MATBASE}2026-12-26_Practice_paper_3_50_items_from_Mock_2.pdf" target="_blank" rel="noopener">Practice paper 3 (50 items from Mock 2)</a> · <a href="${MATBASE}2026-12-23_Practice_paper_2_UPCAT_level.pdf" target="_blank" rel="noopener">Practice paper 2 (UPCAT-level English and word problems, 30 minutes)</a> · <a href="${MATBASE}2026-12-22_Practice_paper_1_50_items.pdf" target="_blank" rel="noopener">Practice paper 1 (50 items from Mock 1)</a></p></section>
 
   <section class="sec"><h2>Drills by question type</h2><p class="lead">Each drill opens with the method. Choose timed (ACET pace) or practice (answers shown as you go).</p>
   <div class="grp"><h3>English</h3><div class="grid">${setTiles(SPRINT.english)}</div></div>
@@ -568,7 +568,7 @@ function results() {
 }
 
 // ---------- answer entry for paper tests ----------
-const ENTRY = ['PX2', 'PX1', 'M1', 'M2', 'M3', 'DX'];
+const ENTRY = ['PX3', 'PX2', 'PX1', 'M1', 'M2', 'M3', 'DX'];
 function entryIds(code) { const t = BANK.tests[code]; return t.sections.map(sec => [...sec.items.map(i => i.id), ...sec.gen.flatMap(g => genItems(g).map(i => i.id))]); }
 function openEntry(code) {
   stopTimer(); document.body.classList.remove('running');
