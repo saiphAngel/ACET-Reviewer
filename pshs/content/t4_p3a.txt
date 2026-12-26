@@ -1,0 +1,905 @@
+@test P3A
+title: PSHS Foundation reviewer, volume 3: Abstract reasoning (100 items)
+intro: Answer entry for the abstract reasoning test in volume 3 of the PSHS Foundation reviewer for the NCE. The questions are in the printed reviewer, not on this site. Answer on paper, then enter the letter you chose for each item.
+order: fixed
+
+@section abstract | Abstract reasoning | 4800
+? Abstract reasoning, item 1 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 2 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 3 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 4 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 5 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 6 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 7 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 8 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 9 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 10 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 11 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 12 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 13 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 14 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 15 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 16 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 17 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E.
+
+? Abstract reasoning, item 18 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 19 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 20 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 21 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 22 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 23 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 24 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 25 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 26 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 27 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 28 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 29 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 30 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 31 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 32 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 33 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 34 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 35 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 36 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 37 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 38 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 39 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 40 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 41 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 42 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E.
+
+? Abstract reasoning, item 43 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 44 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 45 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 46 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 47 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 48 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 49 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 50 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 51 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 52 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 53 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 54 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 55 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 56 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 57 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 58 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 59 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 60 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 61 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 62 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 63 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E.
+
+? Abstract reasoning, item 64 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 65 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 66 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E.
+
+? Abstract reasoning, item 67 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 68 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E.
+
+? Abstract reasoning, item 69 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 70 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 71 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 72 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 73 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 74 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 75 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 76 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 77 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 78 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 79 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 80 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 81 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 82 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 83 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 84 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 85 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 86 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 87 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 88 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 89 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 90 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 91 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 92 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 93 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 94 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 95 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning, item 96 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 97 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning, item 98 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 99 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 100 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.

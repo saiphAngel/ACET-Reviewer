@@ -1,0 +1,1355 @@
+@test P3V
+title: PSHS Foundation reviewer, volume 3: Verbal ability (150 items)
+intro: Answer entry for the verbal ability test in volume 3 of the PSHS Foundation reviewer for the NCE. The questions are in the printed reviewer, not on this site. Answer on paper, then enter the letter you chose for each item.
+order: fixed
+
+@section english | Verbal ability | 6000
+? Verbal ability, item 1 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 2 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 3 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 4 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 5 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 6 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 7 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 8 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 9 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 10 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 11 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 12 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 13 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 14 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 15 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 16 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 17 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 18 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 19 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 20 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 21 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 22 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 23 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 24 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 25 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 26 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 27 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 28 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 29 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 30 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 31 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 32 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 33 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 34 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 35 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 36 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 37 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 38 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 39 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 40 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 41 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 42 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 43 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 44 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 45 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 46 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 47 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 48 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 49 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 50 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 51 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 52 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 53 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 54 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 55 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 56 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 57 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 58 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 59 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 60 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 61 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 62 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 63 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 64 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 65 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 66 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 67 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 68 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 69 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 70 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 71 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 72 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 73 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 74 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 75 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 76 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 77 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E.
+
+? Verbal ability, item 78 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 79 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 80 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 81 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 82 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 83 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 84 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 85 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 86 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 87 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 88 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 89 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 90 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 91 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 92 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 93 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 94 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 95 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 96 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 97 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 98 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E.
+
+? Verbal ability, item 99 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 100 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 101 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 102 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 103 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 104 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 105 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 106 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 107 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 108 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 109 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 110 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 111 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 112 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 113 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 114 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 115 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 116 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 117 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 118 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 119 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 120 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 121 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 122 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 123 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 124 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 125 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 126 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 127 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 128 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 129 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 130 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E.
+
+? Verbal ability, item 131 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 132 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 133 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 134 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 135 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 136 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 137 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 138 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 139 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 140 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 141 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 142 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 143 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 144 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Verbal ability, item 145 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 146 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 147 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Verbal ability, item 148 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Verbal ability, item 149 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Verbal ability, item 150 (see volume 3 of the reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.

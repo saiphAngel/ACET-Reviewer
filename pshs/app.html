@@ -355,7 +355,7 @@ function home(practice) {
 
   <section class="sec"><h2>Paper tests: enter your answers</h2><p class="lead">Took a test on paper? Sign in, then type in only the letters you shaded. The site checks them, saves your score and shows your results by test. Your answers are kept as you go, so you can finish later.</p>
   <div class="grid">${ENTRY.map(c => { const t = BANK.tests[c]; const n = entryIds(c).flat().length; const d = Object.keys(load('entry.' + c, {})).length; return tile('enter:' + c, [c, t.title], lastScore(c) || (d ? `${d}/${n} entered, not yet checked` : `${n} answers to enter`)); }).join('')}</div>
-  <p class="note" style="margin-top:8px"><b>Where the questions are:</b></p><ul class="plinks"><li>PD: the sample test in the official PSHS reviewer for the NCE (2024), on paper</li><li>PFA, PFV, PFM, PFS: the four 50-item tests in the PSHS Foundation reviewer (abstract reasoning, verbal aptitude, mathematics, science), on paper</li>${Object.keys(PAPERS).map(c => `<li>${paperLink(c)}</li>`).join('')}</ul></section>
+  <p class="note" style="margin-top:8px"><b>Where the questions are:</b></p><ul class="plinks"><li>PD: the sample test in the official PSHS reviewer for the NCE (2024), on paper</li><li>PFA, PFV, PFM, PFS: the four 50-item tests in the PSHS Foundation reviewer (abstract reasoning, verbal aptitude, mathematics, science), on paper</li><li>P3A, P3V, P3S, P3M: volume 3 of the PSHS Foundation reviewer (100 abstract, 150 verbal, 100 science, 100 math items), on paper</li>${Object.keys(PAPERS).map(c => `<li>${paperLink(c)}</li>`).join('')}</ul></section>
 
   <section class="sec"><h2>Full mock on screen</h2><p class="lead">The same mock, timed on screen: each test locks when its time is up. Take it in one sitting, in the morning if you can.</p>
   <div class="grid">${['PM1'].map(c => { const t = BANK.tests[c]; const n = t.sections.reduce((a, s) => a + s.items.length + s.gen.reduce((b, g) => b + g.count, 0), 0); const m = Math.round(t.sections.reduce((a, s) => a + s.time, 0) / 60); return tile('test:' + c, [c, t.title], (lastScore(c) || `${n} items · about ${m} min`), 'big'); }).join('')}</div></section>
@@ -487,7 +487,7 @@ function results() {
 }
 
 // ---------- answer entry for paper tests ----------
-const ENTRY = ['PD', 'PM1', 'PFA', 'PFV', 'PFM', 'PFS'];
+const ENTRY = ['PD', 'PM1', 'PFA', 'PFV', 'PFM', 'PFS', 'P3A', 'P3V', 'P3S', 'P3M'];
 // printable PDFs to download before entering answers
 const PAPERS = { PM1: ['2026-12-26_PSHS_NCE_Mock_1_test_booklet.pdf', 'PM1: PSHS-NCE mock exam 1, test booklet and answer sheet', 'PDF, about 3 hours 20 minutes'] };
 const paperLink = c => PAPERS[c] ? `<a href="${MATBASE}${PAPERS[c][0]}" target="_blank" rel="noopener">${esc(PAPERS[c][1])}</a> <span class="note">(${esc(PAPERS[c][2])})</span>` : '';
@@ -709,7 +709,7 @@ async function dashboard() {
   const adminBtns = me.role === 'admin' ? `<button class="btn ghost sm" id="acc">Manage accounts</button><button class="btn ghost sm" id="prc">Practice center</button>` : `<button class="btn ghost sm" id="prc">Look at the practice center</button>`;
   if (!d.student) { app.innerHTML = `<div class="intro"><h2>No student yet</h2><p>${me.role === 'admin' ? 'Create a student account first, then a parent account linked to it.' : 'Your account is not linked to a student yet. Ask the tutor to link it.'}</p><div class="row">${adminBtns}</div></div>`; bindDash(); return; }
   const A = d.attempts.slice().sort((a, b) => b.t - a.t);
-  const tests = A.filter(a => /^(PD|PM\d+|PF[AVMS])$/.test(a.code));
+  const tests = A.filter(a => /^(PD|PM\d+|PF[AVMS]|P3[AVSM])$/.test(a.code));
   const wk = A.filter(a => Date.now() - a.t < 7 * 864e5);
   const pct = a => Math.round(100 * a.c / Math.max(1, a.n));
   const avg = list => list.length ? Math.round(100 * list.reduce((s, a) => s + a.c, 0) / Math.max(1, list.reduce((s, a) => s + a.n, 0))) : null;
