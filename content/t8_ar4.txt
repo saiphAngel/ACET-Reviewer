@@ -1,0 +1,212 @@
+@test AR4
+title: Abstract reasoning test 4 (paper, 25 items)
+intro: Answer entry for the 25-item abstract reasoning test from psychometric-success.com that your tutor gave you on paper. The questions are not on this site. Answer as many as you can in 20 minutes, then enter the letters you circled.
+order: fixed
+
+@section abstract | Abstract reasoning | 1200
+? Abstract reasoning test 4, item 1 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning test 4, item 2 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning test 4, item 3 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning test 4, item 4 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning test 4, item 5 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning test 4, item 6 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning test 4, item 7 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning test 4, item 8 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning test 4, item 9 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning test 4, item 10 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning test 4, item 11 (see the paper)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.
+
+? Abstract reasoning test 4, item 12 (see the paper)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning test 4, item 13 (see the paper)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning test 4, item 14 (see the paper)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D.
+
+? Abstract reasoning test 4, item 15 (see the paper)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E.
+
+? Abstract reasoning test 4, item 16 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning test 4, item 17 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning test 4, item 18 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning test 4, item 19 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning test 4, item 20 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning test 4, item 21 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning test 4, item 22 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning test 4, item 23 (see the paper)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning test 4, item 24 (see the paper)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning test 4, item 25 (see the paper)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B.

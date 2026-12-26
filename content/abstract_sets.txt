@@ -11,3 +11,17 @@ section: abstract
 secs: 40
 intro: Same rules, faster pace. Name the rule in a few words before you look at the choices, then find the choice that matches it. In grids, read across each row and down each column.
 @gen A 12 502
+
+@set A3
+title: Harder abstract set 1 (cell patterns and groups)
+section: abstract
+secs: 60
+intro: Harder figures, like the psychometric-style tests: 3-by-3 cell patterns that turn, flip or swap black and white; figures that belong in neither of two groups; series with three rules at once. Check one feature at a time. For turns, follow one corner cell. For groups, count black cells and crossed cells separately.
+@gen H 10 704
+
+@set A4
+title: Harder abstract set 2 (cell patterns and groups)
+section: abstract
+secs: 60
+intro: Same harder types, new figures. Name the rule in a few words before you look at the choices. In "different from the other four," four figures are turns of one pattern; the odd one is a mirror image.
+@gen H 10 710

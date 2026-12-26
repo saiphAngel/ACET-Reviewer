@@ -98,10 +98,10 @@ const GEN = (() => {
   const NAME = { 0: 'circle', 3: 'triangle', 4: 'square', 5: 'pentagon', 6: 'hexagon', 7: 'heptagon', 8: 'octagon' };
   const k = p => JSON.stringify(p);
 
-  function series(r) {
-    let rules = shuf(r, ['rot', 'sides', 'dots', 'corner', 'fill']).slice(0, ri(r, 1, 2) === 1 && r() < 0.35 ? 1 : 2);
-    if (rules.includes('rot') && rules.includes('fill')) rules = ['rot', 'corner'];
-    if (rules.includes('rot') && rules.includes('sides')) rules = ['rot', 'dots'];
+  function series(r, forced) {
+    let rules = forced || shuf(r, ['rot', 'sides', 'dots', 'corner', 'fill']).slice(0, ri(r, 1, 2) === 1 && r() < 0.35 ? 1 : 2);
+    if (!forced && rules.includes('rot') && rules.includes('fill')) rules = ['rot', 'corner'];
+    if (!forced && rules.includes('rot') && rules.includes('sides')) rules = ['rot', 'dots'];
     const P = {}; const desc = [];
     const base = { n: pick(r, [0, 4, 5, 6]), f: 0, a: null, c: null, d: 0 };
     if (rules.includes('rot')) { P.rs = pick(r, [45, 90, -45, -90, 135]); base.a = pick(r, [0, 45, 90, 180, 270]); base.n = pick(r, [0, 4]); desc.push(`the arrow turns ${Math.abs(P.rs)}° ${P.rs > 0 ? 'clockwise' : 'counterclockwise'} each step`); }
@@ -192,10 +192,85 @@ const GEN = (() => {
     return analogy(r);
   }
 
+  // ---------- harder figures (H): 3-by-3 cell patterns, groups, three-rule series ----------
+  // a cell pattern is 9 values in reading order: 0 white, 1 black, 2 crossed
+  const ROT = [6, 3, 0, 7, 4, 1, 8, 5, 2], MIR = [2, 1, 0, 5, 4, 3, 8, 7, 6];
+  const rot9 = g => ROT.map(i => g[i]);
+  const mir9 = g => MIR.map(i => g[i]);
+  const inv9 = g => g.map(v => v === 1 ? 0 : v === 0 ? 1 : v);
+  const shift9 = g => [g[8], ...g.slice(0, 8)];
+  const syms = g => { const out = []; let a = g; for (let i = 0; i < 4; i++) { out.push(a, mir9(a)); a = rot9(a); } return out; };
+  function randCells(r, black, crossed = 0) {
+    for (let guard = 0; guard < 200; guard++) {
+      const g = Array(9).fill(0); const idx = shuf(r, [0, 1, 2, 3, 4, 5, 6, 7, 8]);
+      idx.slice(0, black).forEach(i => g[i] = 1); idx.slice(black, black + crossed).forEach(i => g[i] = 2);
+      if (new Set(syms(g).map(x => x.join(''))).size === 8) return g; // no symmetry, so every turn and flip looks different
+    }
+    return [1, 1, 0, 1, 0, 0, 0, 0, 2];
+  }
+  const C = g => ({ cells: g });
+  function finishH(r, fig, ans, wrong, stem, exp, nOpts = 4) {
+    const seen = new Set([k(ans)]); const opts = [ans];
+    for (const w of shuf(r, wrong)) { if (opts.length >= nOpts) break; if (!seen.has(k(w))) { seen.add(k(w)); opts.push(w); } }
+    let guard = 0; while (opts.length < nOpts && guard++ < 50) { const g = ans.cells.slice(); const i = ri(r, 0, 8); g[i] = g[i] === 1 ? 0 : 1; const w = C(g); if (!seen.has(k(w))) { seen.add(k(w)); opts.push(w); } }
+    const order = shuf(r, opts.map((_, i) => i));
+    return { type: 'fig', stem, fig, optFigs: order.map(i => opts[i]), opts: order.map((_, i) => 'ABCDE'[i]), ans: order.indexOf(0), exp };
+  }
+  function cellSeries(r) {
+    const rule = pick(r, ['rot', 'shift', 'rotinv', 'mirinv']);
+    const g0 = randCells(r, ri(r, 3, 4), rule === 'shift' ? 0 : ri(r, 0, 1));
+    const step = { rot: rot9, shift: shift9, rotinv: g => inv9(rot9(g)), mirinv: g => inv9(mir9(g)) }[rule];
+    const P = [g0]; for (let t = 1; t <= 4; t++) P.push(step(P[t - 1]));
+    const ans = P[4];
+    const wrong = [rot9(ans), mir9(ans), inv9(ans), P[3], rot9(rot9(ans)), inv9(P[3]), shift9(ans)].map(C);
+    const words = { rot: 'the whole pattern turns 90° clockwise each step', shift: 'every cell moves one place forward in reading order (the last cell wraps to the first) each step', rotinv: 'the pattern turns 90° clockwise and black and white swap each step', mirinv: 'the pattern flips left to right and black and white swap each step' };
+    return finishH(r, { kind: 'series', panels: P.slice(0, 4).map(C) }, C(ans), wrong, 'Which figure comes next in the series?', `Rule: ${words[rule]}.`);
+  }
+  function cellAnalogy(r) {
+    const T = pick(r, ['rot', 'rot2', 'mir', 'inv', 'rotinv', 'mirrot']);
+    const f = { rot: rot9, rot2: g => rot9(rot9(g)), mir: mir9, inv: inv9, rotinv: g => inv9(rot9(g)), mirrot: g => rot9(mir9(g)) }[T];
+    const A = randCells(r, ri(r, 3, 5), ri(r, 0, 1)); let Cc; do { Cc = randCells(r, ri(r, 3, 5), ri(r, 0, 1)); } while (Cc.join('') === A.join(''));
+    const ans = f(Cc);
+    const wrong = [Cc, rot9(Cc), mir9(Cc), inv9(Cc), rot9(rot9(Cc)), inv9(rot9(Cc)), rot9(mir9(Cc)), mir9(ans)].map(C);
+    const words = { rot: 'the pattern turns 90° clockwise', rot2: 'the pattern turns 180°', mir: 'the pattern flips left to right', inv: 'black and white cells swap', rotinv: 'the pattern turns 90° clockwise and black and white swap', mirrot: 'the pattern flips left to right and then turns 90° clockwise' };
+    return finishH(r, { kind: 'analogy', panels: [C(A), C(f(A)), C(Cc)] }, C(ans), wrong, 'Figure 1 is to figure 2 as figure 3 is to which figure?', `From figure 1 to figure 2, ${words[T]}. Do the same to figure 3.`);
+  }
+  function cellOdd(r) {
+    const g = randCells(r, ri(r, 4, 5), ri(r, 0, 1)); const odd = ri(r, 0, 4);
+    const four = shuf(r, [0, 1, 2, 3]); let q = 0;
+    const figs = [0, 1, 2, 3, 4].map(i => { const t = i === odd ? ri(r, 0, 3) : four[q++]; let a = i === odd ? mir9(g) : g; for (let j = 0; j < t; j++) a = rot9(a); return C(a); });
+    return { type: 'fig', stem: 'Which figure is different from the other four?', fig: null, optFigs: figs, opts: figs.map((_, i) => 'ABCDE'[i]), ans: odd, exp: `Four figures are the same pattern turned to different positions. Figure ${'ABCDE'[odd]} is its mirror image, which no turn can produce.` };
+  }
+  function cellGroups(r) {
+    // group 1: b1 black cells and one crossed cell; group 2: b2 black cells and no crossed cell
+    const b1 = ri(r, 2, 3), b2 = b1 + 2;
+    const g1 = [0, 1, 2, 3].map(() => C(randCells(r, b1, 1))), g2 = [0, 1, 2, 3].map(() => C(randCells(r, b2, 0)));
+    const ans = pick(r, [C(randCells(r, b1, 0)), C(randCells(r, b2, 1)), C(randCells(r, b1 + 1, 0))]);
+    const others = [C(randCells(r, b1, 1)), C(randCells(r, b2, 0)), pick(r, [C(randCells(r, b1, 1)), C(randCells(r, b2, 0))])];
+    for (let guard = 0; guard < 20 && new Set([ans, ...others].map(k)).size < 4; guard++) others[ri(r, 0, 2)] = pick(r, [C(randCells(r, b1, 1)), C(randCells(r, b2, 0))]);
+    const opts = [ans, ...others]; const order = shuf(r, [0, 1, 2, 3]);
+    return { type: 'fig', stem: 'Which figure belongs in neither group?', fig: { kind: 'groups', g1, g2 }, optFigs: order.map(i => opts[i]), opts: order.map((_, i) => 'ABCD'[i]), ans: order.indexOf(0),
+      exp: `Group 1 figures have ${b1} black cells and one crossed cell. Group 2 figures have ${b2} black cells and no crossed cell. Check both features: the answer fails at least one rule of each group.` };
+  }
+  function genH(r) {
+    const t = r();
+    if (t < 0.22) return cellSeries(r);
+    if (t < 0.44) return cellAnalogy(r);
+    if (t < 0.60) return cellOdd(r);
+    if (t < 0.80) return cellGroups(r);
+    return series(r, pick(r, [['rot', 'corner', 'dots'], ['sides', 'corner', 'fill'], ['rot', 'corner', 'fill']]));
+  }
+
   // ---------- SVG ----------
   function svgPanel(p, size = 90) {
     let s = `<svg viewBox="0 0 90 90" width="${size}" height="${size}" class="fig" aria-hidden="true"><rect x="1.5" y="1.5" width="87" height="87" rx="6" class="fb"/>`;
     if (!p) return s + `<text x="45" y="56" text-anchor="middle" class="fq">?</text></svg>`;
+    if (p.cells) {
+      for (let i = 0; i < 9; i++) { const x = 12 + (i % 3) * 22, y = 12 + Math.floor(i / 3) * 22, v = p.cells[i];
+        s += `<rect x="${x}" y="${y}" width="22" height="22" class="fs${v === 1 ? ' fk' : ''}" stroke-width="1.5"/>`;
+        if (v === 2) s += `<line x1="${x + 4}" y1="${y + 4}" x2="${x + 18}" y2="${y + 18}" class="fs" stroke-width="1.5"/><line x1="${x + 18}" y1="${y + 4}" x2="${x + 4}" y2="${y + 18}" class="fs" stroke-width="1.5"/>`; }
+      return s + '</svg>';
+    }
     if (p.glyph) {
       const tr = `translate(45 45) rotate(${p.g})${p.m ? ' scale(-1 1)' : ''}`;
       return s + `<g transform="${tr}"><line x1="0" y1="-24" x2="0" y2="24" class="fs"/><path d="M0 -24 L18 -15 L0 -6 Z" class="fk"/><line x1="-9" y1="24" x2="3" y2="24" class="fs"/><circle cx="6" cy="14" r="3" class="fk"/></g></svg>`;
@@ -218,14 +293,15 @@ const GEN = (() => {
     if (fig.kind === 'series') return `<div class="frow">${fig.panels.map(p => svgPanel(p, 72)).join('')}${svgPanel(null, 72)}</div>`;
     if (fig.kind === 'analogy') return `<div class="frow">${svgPanel(fig.panels[0], 72)}<span class="fsep">is to</span>${svgPanel(fig.panels[1], 72)}<span class="fsep">as</span>${svgPanel(fig.panels[2], 72)}<span class="fsep">is to</span>${svgPanel(null, 72)}</div>`;
     if (fig.kind === 'grid') return `<div class="fgrid">${fig.cells.map(c => svgPanel(c, 64)).join('')}</div>`;
+    if (fig.kind === 'groups') return `<div class="fgroups"><div><b>Group 1</b><div class="fg4">${fig.g1.map(c => svgPanel(c, 60)).join('')}</div></div><div><b>Group 2</b><div class="fg4">${fig.g2.map(c => svgPanel(c, 60)).join('')}</div></div></div>`;
     return '';
   }
 
-  const KINDS = { N: genN, S: genS, A: genA };
+  const KINDS = { N: genN, S: genS, A: genA, H: genH };
   function item(kind, seed, i) {
     const r = mulberry32(seed * 7919 + i * 104729 + 13);
     const it = KINDS[kind](r);
-    it.id = `G:${kind}:${seed}:${i}`; it.gen = kind; it.section = kind === 'A' ? 'abstract' : 'numerical';
+    it.id = `G:${kind}:${seed}:${i}`; it.gen = kind; it.section = kind === 'A' || kind === 'H' ? 'abstract' : 'numerical';
     return it;
   }
   function batch(kind, count, seed) { const out = []; for (let i = 0; i < count; i++) out.push(item(kind, seed, i)); return out; }

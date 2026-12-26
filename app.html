@@ -147,6 +147,7 @@ svg.fig .fq{font:800 34px Archivo,sans-serif;fill:var(--mute)}
 .frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
 .fsep{color:var(--mute);font-size:14px}
 .fgrid{display:grid;grid-template-columns:repeat(3,64px);gap:6px;margin-bottom:16px}
+.fgroups{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:16px}.fgroups>div{border:1.5px solid var(--line);border-radius:10px;padding:8px 10px}.fgroups b{display:block;font-size:14px;margin-bottom:6px}.fg4{display:grid;grid-template-columns:repeat(2,60px);gap:6px}
 .intro{max-width:720px;margin:30px auto;background:var(--card);border-radius:16px;padding:24px}
 .intro h2{font-size:28px;margin-bottom:8px}
 .intro ul{padding-left:20px}
@@ -230,8 +231,8 @@ const load = (k, d) => { try { const v = localStorage.getItem(KEY + k); return v
 const save = (k, v) => { try { localStorage.setItem(KEY + k, JSON.stringify(v)); } catch (e) { } };
 const SECNAME = { english: 'English', reading: 'Reading', math: 'Mathematics', numerical: 'Numerical ability', logic: 'Logical reasoning', abstract: 'Abstract reasoning', gk: 'General knowledge' };
 const SECPACE = { english: 30, reading: 60, math: 60, numerical: 25, logic: 50, abstract: 40, gk: 20 };
-const GENPACE = { N: 25, S: 30, A: 40 };
-const GENNAME = { N: 'Speed math', S: 'Number and letter series', A: 'Abstract figures' };
+const GENPACE = { N: 25, S: 30, A: 40, H: 60 };
+const GENNAME = { N: 'Speed math', S: 'Number and letter series', A: 'Abstract figures', H: 'Harder abstract figures' };
 const TEST_DATE = new Date(2027, 0, 16);
 
 // ---------- essays ----------
@@ -418,18 +419,18 @@ function home(practice) {
 
   <section class="sec"><h2>Paper tests: enter your answers</h2><p class="lead">Took a test on paper? Type in only the letters you shaded. The site checks them, saves your score and shows your statistics by section. Your answers are kept as you go, so you can finish later.</p>
   <div class="grid">${ENTRY.map(c => { const t = BANK.tests[c]; const n = entryIds(c).flat().length; const d = Object.keys(load('entry.' + c, {})).length; return tile('enter:' + c, [c, t.title], lastScore(c) || (d ? `${d}/${n} entered, not yet checked` : `${n} answers to enter`)); }).join('')}</div>
-  <p class="note" style="margin-top:8px"><b>Download the questions first:</b></p><ul class="plinks">${Object.keys(PAPERS).map(c => `<li>${paperLink(c)}</li>`).join('')}</ul></section>
+  <p class="note" style="margin-top:8px"><b>Download the questions first:</b></p><ul class="plinks">${Object.keys(PAPERS).map(c => `<li>${paperLink(c)}</li>`).join('')}<li>AR4: the abstract reasoning test 4 paper from your tutor (25 items, 20 minutes)</li></ul></section>
 
   <section class="sec"><h2>Drills by question type</h2><p class="lead">Each drill opens with the method. Choose timed (ACET pace) or practice (answers shown as you go).</p>
   <div class="grp"><h3>English</h3><div class="grid">${setTiles(SPRINT.english)}</div></div>
   <div class="grp"><h3>Reading comprehension</h3><div class="grid">${setTiles(['R1', 'R2', 'R3'])}</div></div>
   <div class="grp"><h3>Mathematics</h3><div class="grid">${setTiles(SPRINT.math)}</div></div>
-  <div class="grp"><h3>Logical and abstract reasoning</h3><div class="grid">${setTiles(['L1', 'L2', 'A1', 'A2'])}</div></div>
+  <div class="grp"><h3>Logical and abstract reasoning</h3><div class="grid">${setTiles(['L1', 'L2', 'A1', 'A2', 'A3', 'A4'])}</div></div>
   <div class="grp"><h3>General knowledge</h3><div class="grid">${setTiles(SPRINT.gk)}</div></div>
   </section>
 
   <section class="sec"><h2>Unlimited practice</h2><p class="lead">These make fresh items every time, so speed drills never run out.</p>
-  <div class="row"><select id="gk" aria-label="Generator"><option value="N">Speed math (N)</option><option value="S">Number and letter series (S)</option><option value="A">Abstract figures (A-gen)</option></select>
+  <div class="row"><select id="gk" aria-label="Generator"><option value="N">Speed math (N)</option><option value="S">Number and letter series (S)</option><option value="A">Abstract figures (A-gen)</option><option value="H">Harder abstract figures (H-gen)</option></select>
   <select id="gn" aria-label="Number of items"><option>10</option><option selected>15</option><option>20</option><option>30</option></select><button class="btn" id="gstart">Start</button></div>
   <div class="grp"><h3>Sprint from the drill banks</h3><div class="row"><select id="sk" aria-label="Section"><option value="english">English</option><option value="math">Mathematics</option><option value="logic">Logical reasoning</option><option value="gk">General knowledge</option><option value="mixed">Mixed</option></select>
   <select id="sn" aria-label="Number of items"><option>16</option><option selected>20</option><option>25</option><option>30</option><option>40</option><option>60</option></select><button class="btn" id="sstart">Start sprint</button></div></div>
@@ -571,7 +572,7 @@ function results() {
 }
 
 // ---------- answer entry for paper tests ----------
-const ENTRY = ['M4', 'M2', 'PX2', 'PX1', 'M1', 'M3', 'DX'];
+const ENTRY = ['M4', 'AR4', 'M2', 'PX2', 'PX1', 'M1', 'M3', 'DX'];
 // printable PDFs to download before entering answers
 const PAPERS = { M4: ['2026-12-26_Mock_exam_4_test_booklet.pdf', 'Mock exam 4: full test booklet and answer sheet', 'PDF, 45 pages, about 3 hours 40 minutes with the essay'],
   M2: ['2026-12-26_Mock_exam_2_test_booklet.pdf', 'Mock exam 2: full test booklet and answer sheet', 'PDF, 43 pages, about 4 hours with the essay'],
@@ -758,7 +759,7 @@ async function syncStudent(first) {
 const SETTYPE = { E1: 'Error identification', E2: 'Error identification', E3: 'Sentence improvement', E4: 'Verbal analogies', E5: 'Verbal analogies', E6: 'Synonyms and antonyms', E7: 'Sentence completion', E8: 'Paragraph organization', E9: 'Idioms and confused words', R1: 'Reading comprehension', R2: 'Reading comprehension', R3: 'Reading comprehension', Q1: 'Arithmetic without calculator', Q2: 'Algebra', Q3: 'Word problems', Q4: 'Geometry', Q5: 'Statistics and probability', Q6: 'Ratios, percents, operations (UPCAT level)', Q7: 'Algebra (UPCAT level)', Q8: 'Rates, work and motion (UPCAT level)', L1: 'Syllogisms and conditionals', L2: 'Arrangement, relations, coding', A1: 'Abstract figures', A2: 'Abstract figures', G1: 'Philippine history to 1898', G2: 'Philippine history since 1898', G3: 'Government and geography', G4: 'World history and geography', G5: 'Science, arts, current events' };
 function qtype(it) {
   if (!it) return 'Other';
-  if (it.gen) return { N: 'Speed math', S: 'Number and letter series', A: 'Abstract figures' }[it.gen];
+  if (it.gen) return { N: 'Speed math', S: 'Number and letter series', A: 'Abstract figures', H: 'Harder abstract figures' }[it.gen];
   if (SETTYPE[it.set]) return SETTYPE[it.set];
   const s = it.stem || '';
   if (it.section === 'english') { if (it.type === 'err') return 'Error identification'; if (/::/.test(s)) return 'Verbal analogies'; if (/closest in meaning|OPPOSITE in meaning/.test(s)) return 'Synonyms and antonyms'; if (/<u>/.test(s)) return 'Sentence improvement'; if (/Arrange|does not belong|topic sentence|combines|supports the claim|^.*\. ____,/.test(s)) return 'Paragraph organization'; return 'Sentence completion'; }
@@ -770,7 +771,7 @@ function qtype(it) {
 let dashStudent = null;
 function checklistHTML(A) {
   const by = {}; A.forEach(a => (by[a.code] = by[a.code] || []).push(a));
-  const groups = [['English', SPRINT.english], ['Reading comprehension', ['R1', 'R2', 'R3']], ['Mathematics', SPRINT.math], ['Logical and abstract reasoning', ['L1', 'L2', 'A1', 'A2']], ['General knowledge', SPRINT.gk], ['Full tests and paper tests', Object.keys(BANK.tests)]]
+  const groups = [['English', SPRINT.english], ['Reading comprehension', ['R1', 'R2', 'R3']], ['Mathematics', SPRINT.math], ['Logical and abstract reasoning', ['L1', 'L2', 'A1', 'A2', 'A3', 'A4']], ['General knowledge', SPRINT.gk], ['Full tests and paper tests', Object.keys(BANK.tests)]]
     .map(([g, codes]) => [g, (codes || []).filter(c => BANK.sets[c] || BANK.tests[c])]).filter(([, codes]) => codes.length);
   const all = groups.flatMap(([, c]) => c); const done = all.filter(c => by[c]).length;
   const day = t => new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
