@@ -144,14 +144,16 @@ def check(sets, tests):
     return errs
 
 if __name__ == '__main__':
-    files = sorted(glob.glob('content/*.txt'))
+    CDIR = sys.argv[1] if len(sys.argv) > 1 else 'content'
+    OUT = sys.argv[2] if len(sys.argv) > 2 else 'build/bank.json'
+    files = sorted(glob.glob(CDIR + '/*.txt'))
     sets, tests, passages = parse(files)
     for t in tests.values():
         if t.get('order') == 'fixed':
             for sec in t['sections']:
                 for it in sec['items']: it['fixed'] = True
     import base64, os
-    figs = {os.path.basename(f)[:-4]: 'data:image/png;base64,' + base64.b64encode(open(f, 'rb').read()).decode() for f in sorted(glob.glob('content/figs/*.png'))}
+    figs = {os.path.basename(f)[:-4]: 'data:image/png;base64,' + base64.b64encode(open(f, 'rb').read()).decode() for f in sorted(glob.glob(CDIR + '/figs/*.png'))}
     errs = check(sets, tests)
     for e in errs: print('ERR', e)
     total = sum(len(s['items']) for s in sets.values()) + sum(len(sec['items']) for t in tests.values() for sec in t['sections'])
@@ -167,5 +169,5 @@ if __name__ == '__main__':
         for it in s['items']:
             if it['type'] == 'mc': cnt[it['ans']] += 1
     print('mc answer positions', dict(cnt))
-    json.dump({'sets': sets, 'tests': tests, 'passages': passages, 'figs': figs}, open('build/bank.json', 'w'), ensure_ascii=False)
+    json.dump({'sets': sets, 'tests': tests, 'passages': passages, 'figs': figs}, open(OUT, 'w'), ensure_ascii=False)
     if errs: sys.exit(1)

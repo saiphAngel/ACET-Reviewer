@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PSHS-NCE Practice Center</title>
+<meta name="claude:search" content="A practice center for the Philippine Science High School National Competitive Examination (PSHS-NCE): diagnostic answer entry, a full timed mock, and progress tracking for tutors and parents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1424);--ink:light-dark(#101828,#eef2fb);--mute:light-dark(#566176,#a3aec4);--line:light-dark(#dfe4ee,#26324a);--card:light-dark(#f4f6fb,#131e33);--blue:#0038a8;--blue2:light-dark(#0038a8,#5b8cff);--band:light-dark(#0038a8,#0a2a78);--red:light-dark(#ce1126,#ff5a6a);--sun:#fcd116;--ok:light-dark(#0b7a3b,#4ade80);--okb:light-dark(#e3f5ea,#10301f);--nob:light-dark(#fde7ea,#3a1219)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Public Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,4vw)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--band);color:#fff;padding:28px 0 26px}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+.top h1{font-size:clamp(30px,5vw,46px)}
+.top p{margin:8px 0 0;color:#dbe5ff;max-width:60ch}
+.count{text-align:right}
+.count b{display:block;font:800 clamp(44px,8vw,72px)/0.95 Archivo,sans-serif;color:var(--sun)}
+.count span{color:#dbe5ff;font-size:15px}
+@media(max-width:560px){.top .wrap{grid-template-columns:1fr}.count{text-align:left}}
+body.running .top{display:none}
+.acct{margin-top:12px;font-size:15px;color:#dbe5ff;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.acct button{min-height:36px;border-radius:9px;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;padding:2px 12px;font-weight:600}
+.acct b{color:#fff}
+</style>
+<header class="top"><div class="wrap">
+<div><h1>PSHS-NCE Practice Center</h1><p>Philippine Science High School National Competitive Examination · Saturday, January 30, 2027</p><div class="acct" id="acct"></div></div>
+<div class="count"><b id="days">--</b><span id="daysl">days to the test</span></div>
+</div></header>
+
+<style>
+main{padding:26px 0 60px}
+.btn{border:0;border-radius:10px;background:var(--blue2);color:light-dark(#fff,#08122a);font-weight:700;padding:10px 16px;min-height:44px}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.ghost{background:transparent;color:var(--blue2);border:2px solid var(--blue2)}
+.btn.red{background:var(--red);color:#fff}
+.btn.sm{min-height:36px;padding:6px 12px;font-size:14px}
+.sec{margin-top:38px}
+.sec>h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:6px}
+.sec>p.lead{margin:0 0 16px;color:var(--mute);max-width:70ch}
+.today{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;align-items:start}
+@media(max-width:820px){.today{grid-template-columns:1fr}}
+.daycard{background:var(--card);border-radius:16px;padding:20px 20px 12px}
+.dayhead{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.dayhead h2{font-size:clamp(24px,3.6vw,34px)}
+.dayhead small{display:block;color:var(--mute);font-size:15px;font-family:"Public Sans",sans-serif;font-weight:500;margin-top:4px}
+.navd{display:flex;gap:6px}
+.navd button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-size:20px}
+.tasks{list-style:none;margin:14px 0 0;padding:0}
+.tasks li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.tasks li input{width:22px;height:22px;accent-color:var(--blue2)}
+.tasks li.done span{color:var(--mute);text-decoration:line-through}
+.tasks .last{font-size:13px;color:var(--mute);margin-left:6px}
+.facts{display:grid;gap:12px}
+.fact{border-left:5px solid var(--red);padding:4px 0 4px 14px}
+.fact b{font-family:Archivo,sans-serif;font-size:19px;display:block}
+.fact span{color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.tile{display:flex;flex-direction:column;gap:6px;text-align:left;background:var(--card);border:1px solid transparent;border-radius:14px;padding:14px 16px;min-height:96px}
+.tile:hover{border-color:var(--blue2)}
+.tile .code{font:800 15px Archivo,sans-serif;color:var(--blue2)}
+.tile .t{font-weight:600;line-height:1.3}
+.tile .s{font-size:14px;color:var(--mute);margin-top:auto}
+.tile.big{min-height:130px}
+.tile.big .t{font:700 20px/1.2 Archivo,sans-serif}
+.grp{margin-top:20px}
+.grp h3{font-size:19px;margin:0 0 10px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.row select,.row input[type=number]{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:0 10px;font-size:16px}
+.misscount{font:800 28px Archivo,sans-serif;color:var(--red)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:700;color:var(--mute);font-size:14px}
+.note{font-size:14px;color:var(--mute)}
+.plinks{margin:6px 0 0 20px;font-size:15px}.plinks li{margin:4px 0}
+.banner.warn{border:2px solid #000;font-weight:600}.sent{font-weight:700;margin:12px 0 0}
+</style>
+<main id="app" class="wrap"></main>
+
+<style>
+.run{padding:0}
+.rbar{position:sticky;top:0;z-index:5;background:var(--band);color:#fff;margin:0 calc(-1*max(16px,4vw));padding:10px max(16px,4vw);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.rbar .ti{font:700 17px Archivo,sans-serif}
+.rbar .st{color:#dbe5ff;font-size:14px}
+.rbar .sp{flex:1}
+.clock{font:800 26px Archivo,sans-serif;font-variant-numeric:tabular-nums;color:var(--sun);min-width:84px;text-align:right}
+.clock.low{color:#ff8a95}
+.rbar button{min-height:40px;border-radius:9px;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;padding:4px 12px;font-weight:600}
+.qwrap{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:22px}
+.qwrap.wp{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+@media(max-width:860px){.qwrap.wp{grid-template-columns:1fr}}
+.passage{background:var(--card);border-radius:14px;padding:18px 20px;max-height:70vh;overflow:auto}
+.passage h3{font-size:19px;margin-bottom:8px}
+.passage p{margin:0 0 12px;max-width:68ch}
+.passage h4{font-size:17px;margin:16px 0 8px}.passage .verse{line-height:1.7}.passage .pnote,.pp .pnote{font-style:italic;color:var(--mut,#667)}
+.ln{display:inline-block;min-width:2.2em;font-size:12px;color:#8a93a6;font-variant-numeric:tabular-nums;user-select:none}
+.qfig{display:block;max-width:min(100%,380px);max-height:320px;margin:10px 0;border-radius:6px;background:#fff}
+.egrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 18px;margin:8px 0 18px}.erow{display:flex;align-items:center;gap:6px}.erow b{width:2.4em;text-align:right;font-variant-numeric:tabular-nums}.erow button{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line,#c8cfdc);background:var(--card,#fff);font:700 14px Archivo,sans-serif;color:inherit;cursor:pointer}.erow button.on{background:var(--blue2);border-color:var(--blue2);color:light-dark(#fff,#08122a)}.esec h3{font-size:18px;margin:16px 0 4px}.cnt{font:700 16px Archivo,sans-serif}.hist td,.hist th{white-space:nowrap}
+.mat{display:grid;gap:12px}.mat .day{background:var(--card);border-radius:14px;padding:14px 18px}.mat .day h3{font-size:17px;margin:0 0 6px}.mat ul{margin:0;padding-left:20px}.mat li{margin:4px 0}.mat a{color:var(--blue2,#2563eb)}
+.qnum{font:700 14px "Public Sans",sans-serif;color:var(--mute)}
+.stem{font-size:19px;line-height:1.55;margin:6px 0 16px;white-space:pre-line}
+.stem u,.u{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.u sub{font-size:12px;font-weight:700;color:var(--blue2);margin-left:1px}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:center;text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 12px;min-height:50px}
+.opt .L{width:30px;height:30px;border-radius:50%;border:2px solid var(--blue2);display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--blue2)}
+.opt.sel{border-color:var(--blue2);background:light-dark(#eaf0ff,#14244a)}
+.opt.sel .L{background:var(--blue2);color:light-dark(#fff,#08122a)}
+.opt.right{border-color:var(--ok);background:var(--okb)}
+.opt.wrong{border-color:var(--red);background:var(--nob)}
+.opts.err{grid-template-columns:repeat(5,minmax(0,1fr))}
+.opts.err .opt{grid-template-columns:1fr;justify-items:center;text-align:center;padding:8px 4px}
+.opts.figs{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
+.opts.figs .opt{grid-template-columns:1fr;justify-items:center;padding:8px}
+.exp{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--card);border-left:5px solid var(--blue2)}
+.exp b{display:block;margin-bottom:2px}
+.qnav{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.pal{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.pal button{width:38px;height:38px;border-radius:8px;border:1px solid var(--line);background:var(--bg);font-size:14px;font-weight:600}
+.pal button.a{background:light-dark(#dbe5ff,#1c2f5c)}
+.pal button.f{box-shadow:inset 0 -4px 0 var(--sun)}
+.pal button.c{outline:2px solid var(--blue2)}
+.pal button.ok{background:var(--okb);border-color:var(--ok)}
+.pal button.no{background:var(--nob);border-color:var(--red)}
+svg.fig{color:var(--ink);display:block}
+svg.fig .fb{fill:var(--bg);stroke:var(--line);stroke-width:1.5}
+svg.fig .fs{stroke:currentColor;stroke-width:2.5;fill:none}
+svg.fig .fn{fill:none}svg.fig .fg{fill:currentColor;fill-opacity:.3}svg.fig .fk{fill:currentColor;stroke:none}
+svg.fig polygon.fs.fk,svg.fig circle.fs.fk{fill:currentColor}
+svg.fig .fq{font:800 34px Archivo,sans-serif;fill:var(--mute)}
+.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.fsep{color:var(--mute);font-size:14px}
+.fgrid{display:grid;grid-template-columns:repeat(3,64px);gap:6px;margin-bottom:16px}
+.intro{max-width:720px;margin:30px auto;background:var(--card);border-radius:16px;padding:24px}
+.intro h2{font-size:28px;margin-bottom:8px}
+.intro ul{padding-left:20px}
+.mode{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.mode label{display:flex;gap:8px;align-items:center;border:2px solid var(--line);border-radius:12px;padding:10px 14px;min-height:44px}
+.mode input{accent-color:var(--blue2);width:18px;height:18px}
+.overlay{position:fixed;inset:0;background:rgba(5,10,25,.82);display:grid;place-items:center;z-index:20;color:#fff;text-align:center;padding:20px}
+.overlay h2{font-size:34px;margin-bottom:12px}
+.res{margin-top:24px}
+.score{display:flex;gap:28px;flex-wrap:wrap;align-items:end}
+.score b{font:800 clamp(52px,10vw,84px)/0.9 Archivo,sans-serif;color:var(--blue2)}
+.bars{display:grid;gap:8px;margin-top:18px;max-width:760px}
+.bar{display:grid;grid-template-columns:150px minmax(0,1fr) 80px;gap:10px;align-items:center;font-size:15px}
+.bar i{display:block;height:14px;border-radius:7px;background:var(--blue2)}
+.bar .tr{background:var(--card);border-radius:7px}
+.bar i.lo{background:var(--red)}
+@media(max-width:520px){.bar{grid-template-columns:96px minmax(0,1fr) 64px}}
+.rev{margin-top:26px}
+.rev details{border-top:1px solid var(--line);padding:10px 0}
+.rev summary{cursor:pointer;display:flex;gap:10px;align-items:baseline}
+.rev summary .m{font-weight:800;width:20px}
+.ok{color:var(--ok)}.no{color:var(--red)}
+.essay textarea{width:100%;min-height:46vh;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:14px;font-size:17px;line-height:1.6}
+.rub td:first-child{font-weight:600;white-space:nowrap}
+.conf{display:inline-flex;gap:8px;align-items:center}
+.conf select{min-height:40px;border-radius:9px;border:1px solid var(--line);background:var(--bg);padding:0 8px}
+.form label{display:block;font-weight:600;margin:12px 0 4px}
+.form input,.form select{width:100%;min-height:46px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px}
+.form .row{margin-top:16px}
+.ferr{color:var(--red);min-height:1.2em;margin:10px 0 0}
+.banner{background:var(--card);border-left:5px solid var(--sun);border-radius:12px;padding:12px 16px;margin-bottom:18px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:18px}
+.kpis div{background:var(--card);border-radius:14px;padding:14px 16px}
+.kpis b{display:block;font:800 clamp(30px,5vw,42px)/1 Archivo,sans-serif;color:var(--blue2)}
+.kpis span{color:var(--mute);font-size:14px}
+.days{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:6px;max-width:640px}
+.dsq{aspect-ratio:1;border-radius:8px;border:1px solid var(--line);background:color-mix(in srgb,var(--blue2) calc(var(--f)*100%),var(--card));color:var(--ink);font-size:13px;font-weight:700;min-height:36px;padding:0}
+.dsq.now{outline:3px solid var(--sun)}
+.ess{border-top:1px solid var(--line);padding:10px 0}
+.ess summary{cursor:pointer}
+.etext{white-space:pre-wrap;max-width:70ch;margin-top:8px}
+@media(max-width:520px){.days{grid-template-columns:repeat(7,minmax(0,1fr))}}
+</style>
+<style>
+@media print{.top,.rbar,.qnav,.pal{display:none}}
+.pb{max-width:820px;margin:0 auto;padding:10px 0 40px;font-size:14px}
+.pb h1{font-size:26px;margin:10px 0 4px}.pb h2{font-size:19px;margin:22px 0 6px;border-bottom:2px solid currentColor;padding-bottom:4px}
+.pq{break-inside:avoid;margin:10px 0 12px}
+.pq .stem{font-size:15px;margin:0 0 6px}
+.po{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 18px;padding-left:22px}
+.po.figs{grid-template-columns:repeat(5,auto);justify-content:start}
+.pp{break-inside:avoid;border:1px solid var(--line);padding:10px 14px;border-radius:8px;margin:8px 0}
+.pp p{margin:0 0 8px}
+.pq .qfig,.pb .qfig{max-width:240px;max-height:200px;margin:6px 0}
+.sheet{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 18px;font-size:13px}
+.sheet div{white-space:nowrap}
+.sheet i{display:inline-block;width:16px;height:16px;border:1.5px solid currentColor;border-radius:50%;margin-left:5px;font-style:normal;font-size:9px;text-align:center;line-height:13px}
+</style>
+
+<script>
+const BANK = /*BANK*/null;
+</script>
+<script>
+/*GEN*/
+</script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const app = $('#app');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const FIGS = BANK.figs || {};
+const richStem = s => esc(s).replace(/&lt;(\/?)(u|sup|sub|i|b)&gt;/g, '<$1$2>').replace(/&lt;br&gt;/g, '<br>').replace(/\[\[fig:([\w-]+)\]\]/g, (_, k) => FIGS[k] ? `<img class="qfig" src="${FIGS[k]}" alt="Figure for this item">` : '');
+const passHTML = t => { const out = []; let verse = []; const ln = x => richStem(x).replace(/\[(\d+)\]/g, '<span class="ln">$1</span>');
+  const flush = () => { if (verse.length) { out.push(`<p class="verse">${verse.join('<br>')}</p>`); verse = []; } };
+  t.split(/\n+/).forEach(l => { if (l.startsWith('| ')) { verse.push(ln(l.slice(2))); return; } flush(); if (l.startsWith('## ')) out.push(`<h4>${richStem(l.slice(3))}</h4>`); else if (l.startsWith('> ')) out.push(`<p class="pnote">${richStem(l.slice(2))}</p>`); else out.push(`<p>${ln(l)}</p>`); });
+  flush(); return out.join(''); };
+const errStem = s => esc(s).replace(/\{([A-D])\|([^}]*)\}/g, (_, L, t) => `<span class="u">${t}<sub>${L}</sub></span>`);
+const LET = 'ABCDE';
+const KEY = 'pshs.v1.';
+const load = (k, d) => { try { const v = localStorage.getItem(KEY + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
+const save = (k, v) => { try { localStorage.setItem(KEY + k, JSON.stringify(v)); } catch (e) { } };
+const SECNAME = { science: 'Scientific ability', english: 'Verbal aptitude', reading: 'Reading', math: 'Quantitative ability', numerical: 'Numerical ability', logic: 'Logical reasoning', abstract: 'Abstract reasoning', gk: 'General knowledge' };
+const SECPACE = { science: 75, english: 60, reading: 60, math: 60, numerical: 25, logic: 50, abstract: 40, gk: 20 };
+const GENPACE = { N: 25, S: 30, A: 40 };
+const GENNAME = { N: 'Speed math', S: 'Number and letter series', A: 'Abstract figures' };
+const TEST_DATE = new Date(2027, 0, 30);
+
+// ---------- essays ----------
+const ESSAYS = {};
+for (const [c, t] of Object.entries(BANK.tests)) if (t.essay) ESSAYS[c] = t.essay.replace(/\s*\(25 minutes\)\s*$/, '');
+
+// ---------- plan ----------
+const P = (d, h, ...t) => ({ d, h, t });
+const PLAN = [];
+
+// ---------- session materials (PDFs in /materials of the repo) ----------
+const MATBASE = 'https://saiphangel.github.io/ACET-Reviewer/pshs/materials/';
+const MATERIALS = [];
+
+// ---------- helpers ----------
+const todayStr = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+const parseD = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const fmtD = s => parseD(s).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+const hash = s => { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+const KEEPLAST = /^(None of these|Nothing can be concluded|It cannot be determined|Neither B nor C|Both|It is correct as written|There is no error|It cannot be improved)/;
+function view(it) { // display order of options
+  const n = it.opts.length; const idx = [...Array(n).keys()];
+  if (it.fixed || it.type === 'err' || it.gen || it.type === 'fig' || it.opts.every(o => /^Sentence \d/.test(o))) return idx;
+  const fixedFirst = /<u>/.test(it.stem) ? [0] : [];
+  const last = idx.filter(i => KEEPLAST.test(it.opts[i]));
+  const mid = idx.filter(i => !fixedFirst.includes(i) && !last.includes(i));
+  const r = GEN.mulberry32(hash(it.id));
+  for (let i = mid.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [mid[i], mid[j]] = [mid[j], mid[i]]; }
+  return [...fixedFirst, ...mid, ...last];
+}
+const ALL = {}; // id -> item (hand-written)
+const SETSEC = {};
+for (const [c, s] of Object.entries(BANK.sets)) { s.items.forEach(it => { it.section = s.section; it.set = c; ALL[it.id] = it; }); SETSEC[c] = s.section; }
+for (const [c, t] of Object.entries(BANK.tests)) for (const sec of t.sections) sec.items.forEach(it => { it.section = sec.key; it.set = c; ALL[it.id] = it; });
+function getItem(id) { if (id.startsWith('G:')) { const [, k, s, i] = id.split(':'); return GEN.item(k, +s, +i); } return ALL[id]; }
+const genItems = (g, offset = 0) => GEN.batch(g.kind, g.count, g.seed);
+const freshSeed = () => (Date.now() % 1e6) + Math.floor(Math.random() * 1000);
+
+// ---------- session building ----------
+function sessionFromSet(code) {
+  const s = BANK.sets[code];
+  const items = [...s.items, ...s.gen.flatMap(g => genItems(g))];
+  return { code, title: `${code} · ${s.title}`, intro: s.intro, kind: 'set', sections: [{ key: s.section, title: SECNAME[s.section], time: items.length * (+s.secs || SECPACE[s.section]), items: items.map(i => i.id) }] };
+}
+function sessionFromTest(code) {
+  const t = BANK.tests[code];
+  return { code, title: t.title, intro: t.intro, kind: 'test', essay: t.essay ? code : null, sections: t.sections.map(sec => ({ key: sec.key, title: sec.title, time: sec.time, items: [...sec.items.map(i => i.id), ...sec.gen.flatMap(g => genItems(g).map(i => i.id))] })) };
+}
+function sessionFromGen(kind, count) {
+  const seed = freshSeed(); const ids = GEN.batch(kind, count, seed).map(i => i.id);
+  return { code: 'gen-' + kind, title: `${GENNAME[kind]} · ${count} fresh items`, intro: kind === 'A' ? BANK.sets.A1.intro : kind === 'N' ? 'Work in your head or on scratch paper, never a calculator. Aim for 20 to 25 seconds an item; if an item is slow, guess and move on.' : 'Find the rule between neighbouring terms: differences, ratios, squares, two series taking turns, or letters skipping a fixed or growing number of places.', kind: 'gen', sections: [{ key: kind === 'A' ? 'abstract' : 'numerical', title: GENNAME[kind], time: count * GENPACE[kind], items: ids }] };
+}
+const SPRINT = {};
+function sessionSprint(sec, n) {
+  let pool = [];
+  const add = codes => codes.forEach(c => BANK.sets[c].items.forEach(it => { if (!it.passage) pool.push(it.id); }));
+  if (sec === 'mixed') { add(Object.values(SPRINT).flat()); const s = freshSeed(); ['N', 'S', 'A'].forEach((k, j) => pool.push(...GEN.batch(k, 8, s + j).map(i => i.id))); }
+  else { add(SPRINT[sec]); if (sec === 'logic') pool.push(...GEN.batch('S', 8, freshSeed()).map(i => i.id)); }
+  for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+  pool = pool.slice(0, n);
+  const pace = sec === 'mixed' ? 30 : SECPACE[sec];
+  return { code: 'sprint-' + sec, title: `${sec === 'mixed' ? 'Mixed' : SECNAME[sec]} sprint · ${pool.length} items`, intro: 'Random items from the drill banks at ACET pace. Two passes: answer the quick ones first, flag the rest, come back.', kind: 'sprint', sections: [{ key: sec === 'mixed' ? 'mixed' : sec, title: 'Sprint', time: pool.length * pace, items: pool }] };
+}
+const MISSGROUP = { science: ['science'], english: ['english'], math: ['math'], abstract: ['abstract'] };
+function missIds(group) {
+  const m = load('miss', {}); const secs = group === 'all' ? null : MISSGROUP[group];
+  return Object.keys(m).filter(id => { const it = getItem(id); return it && (!secs || secs.includes(it.section)); });
+}
+function sessionMiss(group) {
+  const ids = missIds(group);
+  return { code: 'miss-' + group, title: `Retry my misses · ${group === 'all' ? 'all sections' : SECNAME[group] || group} · ${ids.length} items`, intro: 'Every item you missed or left blank, until you get it right. An item leaves this list once you answer it correctly. Practice mode shows the explanation right away.', kind: 'miss', practiceDefault: true, sections: [{ key: 'miss', title: 'Misses', time: Math.max(60, ids.length * 40), items: ids }] };
+}
+
+// ---------- state ----------
+let S = null; // running session
+let timer = null;
+let dayIdx = null;
+
+function startAction(a) {
+  if (!a) return;
+  const [k, x, y] = a.split(':');
+  if (k === 'set') return openIntro(sessionFromSet(x));
+  if (k === 'test') return openIntro(sessionFromTest(x));
+  if (k === 'gen') return openIntro(sessionFromGen(x, +y));
+  if (k === 'sprint') return openIntro(sessionSprint(x, +y));
+  if (k === 'miss') { const s = sessionMiss(x); if (!s.sections[0].items.length) { flash('No missed items in that group yet. Take a drill first.'); return; } return openIntro(s); }
+  if (k === 'essay') return openEssay(x);
+  if (k === 'enter') return openEntry(x);
+}
+function ask(msg, yes) { const d = document.createElement('div'); d.className = 'overlay'; d.innerHTML = `<div><h2>${esc(msg)}</h2><div class="row" style="justify-content:center"><button class="btn" id="aky">Yes</button><button class="btn ghost" style="color:#fff;border-color:#fff" id="akn">Cancel</button></div></div>`; document.body.appendChild(d); d.querySelector('#aky').onclick = () => { d.remove(); yes(); }; d.querySelector('#akn').onclick = () => d.remove(); d.querySelector('#aky').focus(); }
+function flash(msg) { const d = document.createElement('div'); d.className = 'overlay'; d.innerHTML = `<div><h2>${esc(msg)}</h2><button class="btn" id="okf">OK</button></div>`; document.body.appendChild(d); d.querySelector('#okf').onclick = () => d.remove(); d.querySelector('#okf').focus(); }
+
+// ---------- home ----------
+function lastScore(code) { const log = load('log', []); const e = [...log].reverse().find(x => x.code === code); return e ? `Last: ${e.c}/${e.n}` : ''; }
+let viewPractice = false;
+function home(practice) {
+  document.body.classList.remove('running');
+  stopTimer(); S = null; persist();
+  const me = user(); if (practice === true) viewPractice = true;
+  if (API && me && !viewPractice && me.role !== 'student') return dashboard();
+  const today = todayStr();
+  const days = Math.round((TEST_DATE - parseD(today)) / 864e5);
+  $('#days').textContent = days > 0 ? days : (days === 0 ? 'Today' : 'Done');
+  $('#daysl').textContent = days > 1 ? 'days to the test' : days === 1 ? 'day to the test' : days === 0 ? 'Good luck' : 'Test day has passed';
+  const miss = load('miss', {}); const mc = g => missIds(g).length;
+  const tile = (code, t, s, cls = '') => `<button class="tile ${cls}" data-a="${code}"><span class="code">${esc(t[0])}</span><span class="t">${esc(t[1])}</span><span class="s">${esc(s)}</span></button>`;
+  const setTiles0 = codes => codes.map(c => { const s = BANK.sets[c]; return tile('set:' + c, [c, s.title], (lastScore(c) || (s.items.length + s.gen.reduce((a, g) => a + g.count, 0)) + ' items')); }).join('');
+  const banner = !API ? '' : !me ? `<div class="banner ${load('log', []).length ? 'warn' : ''}"><span>${load('log', []).length ? `You have ${load('log', []).length} result${load('log', []).length > 1 ? 's' : ''} on this device that your tutor cannot see. Sign in to send them.` : 'Students: sign in so your tutor and parent can follow your progress.'}</span><button class="btn sm" id="bin">Sign in</button></div>` : me.role !== 'student' ? `<div class="banner"><span>You are looking at the practice center as ${esc(me.role)}. Your own answers here are not tracked.</span><button class="btn sm" id="bdash">Back to the dashboard</button></div>` : '';
+  app.innerHTML = `${banner}
+  <section class="today">
+    <div class="facts">
+      <div class="fact"><b>Four tests</b><span>Quantitative ability, verbal aptitude, scientific ability and abstract reasoning.</span></div>
+      <div class="fact"><b>Never leave a blank</b><span>Shade an answer for every item. If one takes too long, guess, circle it and move on.</span></div>
+      <div class="fact"><b>Sections lock</b><span>On the timed mock, each test locks when its time is up.</span></div>
+      <div class="fact"><b>Missed items: ${Object.keys(miss).length}</b><span>Retry them under "Retry my misses" below.</span></div>
+    </div>
+  </section>
+
+  <section class="sec"><h2>Paper tests: enter your answers</h2><p class="lead">Took a test on paper? Sign in, then type in only the letters you shaded. The site checks them, saves your score and shows your results by test. Your answers are kept as you go, so you can finish later.</p>
+  <div class="grid">${ENTRY.map(c => { const t = BANK.tests[c]; const n = entryIds(c).flat().length; const d = Object.keys(load('entry.' + c, {})).length; return tile('enter:' + c, [c, t.title], lastScore(c) || (d ? `${d}/${n} entered, not yet checked` : `${n} answers to enter`)); }).join('')}</div>
+  <p class="note" style="margin-top:8px"><b>Where the questions are:</b></p><ul class="plinks"><li>PD: the sample test in the official PSHS reviewer for the NCE (2024), on paper</li>${Object.keys(PAPERS).map(c => `<li>${paperLink(c)}</li>`).join('')}</ul></section>
+
+  <section class="sec"><h2>Full mock on screen</h2><p class="lead">The same mock, timed on screen: each test locks when its time is up. Take it in one sitting, in the morning if you can.</p>
+  <div class="grid">${['PM1'].map(c => { const t = BANK.tests[c]; const n = t.sections.reduce((a, s) => a + s.items.length + s.gen.reduce((b, g) => b + g.count, 0), 0); const m = Math.round(t.sections.reduce((a, s) => a + s.time, 0) / 60); return tile('test:' + c, [c, t.title], (lastScore(c) || `${n} items · about ${m} min`), 'big'); }).join('')}</div></section>
+
+  <section class="sec"><h2>Retry my misses</h2><p class="lead">Every missed or blank answer from the mock lands here until you get it right.</p>
+  <div class="grid">${[['all', 'All tests']].map(([g, l]) => `<button class="tile" data-a="miss:${g}"><span class="misscount">${mc(g)}</span><span class="t">${l}</span><span class="s">items to retry</span></button>`).join('')}</div></section>
+
+  <section class="sec"><h2>Score history</h2>${historyHTML()}</section>
+  <p class="note" style="margin-top:30px">Scores and misses are saved in this browser, and sent to your tutor when you are signed in. The diagnostic uses the sample test from the official PSHS reviewer; its questions are not on this site. The mock questions are original practice items modeled on the four NCE tests.</p>`;
+  app.querySelectorAll('[data-a]').forEach(b => b.onclick = () => startAction(b.dataset.a));
+  { const b1 = $('#bin'); if (b1) b1.onclick = loginView; const b2 = $('#bdash'); if (b2) b2.onclick = dashboard; }
+  const hc = $('#hclear'); if (hc) hc.onclick = () => { const d = document.createElement('div'); d.className = 'overlay'; d.innerHTML = `<div><h2>Clear all scores and misses?</h2><p>This cannot be undone.</p><div class="row" style="justify-content:center"><button class="btn red" id="y">Clear</button><button class="btn ghost" style="color:#fff;border-color:#fff" id="n">Cancel</button></div></div>`; document.body.appendChild(d); d.querySelector('#n').onclick = () => d.remove(); d.querySelector('#y').onclick = () => { save('log', []); save('miss', {}); d.remove(); home(); }; };
+  const hcp = $('#hcopy'); if (hcp) hcp.onclick = async () => { const log = load('log', []); const txt = log.map(e => `${new Date(e.t).toLocaleString()}\t${e.title}\t${e.mode}\t${e.c}/${e.n}\t${Object.entries(e.by || {}).map(([k, v]) => k + ' ' + v[0] + '/' + v[1]).join(', ')}`).join('\n'); try { await navigator.clipboard.writeText(txt); hcp.textContent = 'Copied'; } catch (e) { hcp.textContent = 'Copy failed'; } };
+}
+function historyHTML() {
+  const log = load('log', []);
+  if (!log.length) return '<p class="lead">No scores yet. Your first entry will be the diagnostic.</p>';
+  return `<div class="scroll"><table><thead><tr><th>When</th><th>Set</th><th>Mode</th><th>Score</th><th>By section</th></tr></thead><tbody>${[...log].reverse().slice(0, 60).map(e => `<tr><td>${esc(new Date(e.t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }))} ${esc(new Date(e.t).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }))}</td><td>${esc(e.title)}</td><td>${esc(e.mode)}</td><td><b>${e.c}/${e.n}</b> (${Math.round(100 * e.c / Math.max(1, e.n))}%)</td><td class="note">${esc(Object.entries(e.by || {}).map(([k, v]) => (SECNAME[k] || k) + ' ' + v[0] + '/' + v[1]).join(' · '))}</td></tr>`).join('')}</tbody></table></div>
+  <div class="row" style="margin-top:12px"><button class="btn ghost sm" id="hcopy">Copy history</button><button class="btn ghost sm" id="hclear">Clear history</button></div>`;
+}
+
+// ---------- intro ----------
+function openIntro(sess) {
+  stopTimer();
+  const n = sess.sections.reduce((a, s) => a + s.items.length, 0); const secs = sess.sections.reduce((a, s) => a + s.time, 0);
+  const multi = sess.sections.length > 1;
+  app.innerHTML = `<div class="intro"><h2>${esc(sess.title)}</h2><p>${esc(sess.intro || '')}</p>
+  <ul>${multi ? sess.sections.map(s => `<li>${esc(s.title)}: ${s.items.length} items, ${Math.round(s.time / 60)} min</li>`).join('') + (sess.essay ? '<li>Essay: 25 min</li>' : '') : `<li>${n} items, ${Math.round(secs / 60)} min</li>`}</ul>
+  <div class="mode"><label><input type="radio" name="m" value="timed" ${sess.practiceDefault ? '' : 'checked'}> Timed (answers at the end)</label><label><input type="radio" name="m" value="practice" ${sess.practiceDefault ? 'checked' : ''}> Practice (answers as I go, no clock)</label></div>
+  <div class="row"><button class="btn" id="go">Start</button><button class="btn ghost" id="back">Back</button></div></div>`;
+  $('#go').onclick = () => { sess.mode = app.querySelector('input[name=m]:checked').value; begin(sess); };
+  $('#back').onclick = home; $('#go').focus();
+  window.scrollTo(0, 0);
+}
+function begin(sess) {
+  S = { ...sess, si: 0, qi: 0, ans: {}, flag: {}, checked: {}, left: sess.sections[0].time, started: Date.now(), secStart: true };
+  sectionStart();
+}
+function sectionStart() {
+  document.body.classList.add('running');
+  const sec = S.sections[S.si];
+  if (S.sections.length > 1) {
+    stopTimer();
+    app.innerHTML = `<div class="intro"><h2>Section ${S.si + 1} of ${S.sections.length}: ${esc(sec.title)}</h2><p>${sec.items.length} items · ${Math.round(sec.time / 60)} minutes${S.mode === 'timed' ? '. When time is up, this section closes and you move on.' : '.'}</p><button class="btn" id="go">Start section</button></div>`;
+    $('#go').onclick = () => { S.left = sec.time; S.qi = 0; drawQ(); startTimer(); }; $('#go').focus();
+    window.scrollTo(0, 0); persist();
+  } else { S.left = sec.time; drawQ(); startTimer(); }
+}
+function startTimer() { stopTimer(); if (S.mode !== 'timed') return; timer = setInterval(() => { S.left--; const c = $('#clock'); if (c) { c.textContent = mmss(S.left); c.classList.toggle('low', S.left <= 60); } if (S.left <= 0) { stopTimer(); endSection(true); } else if (S.left % 10 === 0) persist(); }, 1000); }
+function stopTimer() { if (timer) clearInterval(timer); timer = null; }
+const mmss = s => { s = Math.max(0, s); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+
+// ---------- question view ----------
+function drawQ() {
+  document.body.classList.add('running');
+  const sec = S.sections[S.si]; const id = sec.items[S.qi]; const it = getItem(id); const order = view(it);
+  const chosen = S.ans[id]; const checked = S.mode === 'practice' && S.checked[id];
+  const pas = it.passage ? BANK.passages[it.passage] : null;
+  const isErr = it.type === 'err'; const isFig = it.type === 'fig';
+  const noE = it.opts.length - 1;
+  const stem = isErr ? `<p class="qnum">Choose the underlined part that contains an error, or ${LET[noE]} if there is none.</p><div class="stem">${errStem(it.stem)}</div>` : `<div class="stem">${richStem(it.stem)}</div>`;
+  const opts = order.map((oi, pos) => {
+    let cls = 'opt'; if (chosen === oi) cls += ' sel';
+    if (checked) { if (oi === it.ans) cls += ' right'; else if (chosen === oi) cls += ' wrong'; }
+    const body = isFig ? GEN.svgPanel(it.optFigs[oi], 84) : isErr ? (oi === noE ? 'No error' : '') : richStem(it.opts[oi]);
+    return `<button class="${cls}" data-o="${oi}" aria-label="Choice ${LET[pos]}"><span class="L">${LET[pos]}</span>${isErr ? (oi === noE ? '<span>No error</span>' : '') : `<span>${body}</span>`}</button>`;
+  }).join('');
+  const pal = sec.items.map((x, i) => { let c = ''; if (S.ans[x] !== undefined) c += ' a'; if (S.flag[x]) c += ' f'; if (i === S.qi) c += ' c'; if (S.mode === 'practice' && S.checked[x]) c += getItem(x).ans === S.ans[x] ? ' ok' : ' no'; return `<button class="${c}" data-q="${i}" aria-label="Question ${i + 1}">${i + 1}</button>`; }).join('');
+  app.innerHTML = `<div class="run"><div class="rbar"><div><div class="ti">${esc(S.title)}</div><div class="st">${S.sections.length > 1 ? esc(sec.title) + ' · ' : ''}Question ${S.qi + 1} of ${sec.items.length}</div></div><span class="sp"></span>${S.mode === 'timed' ? `<span class="clock ${S.left <= 60 ? 'low' : ''}" id="clock">${mmss(S.left)}</span><button id="pause">Pause</button>` : ''}<button id="end">${S.sections.length > 1 && S.si < S.sections.length - 1 ? 'End section' : 'Finish'}</button></div>
+  <div class="qwrap ${pas ? 'wp' : ''}">${pas ? `<div class="passage"><h3>${esc(pas.title)}</h3>${passHTML(pas.text)}</div>` : ''}
+  <div><div class="qnum">${esc(SECNAME[it.section] || '')}</div>${stem}${isFig ? GEN.figHTML(it.fig) : ''}<div class="opts ${isErr ? 'err' : ''} ${isFig ? 'figs' : ''}">${opts}</div>
+  ${checked ? `<div class="exp"><b class="${chosen === it.ans ? 'ok' : 'no'}">${chosen === it.ans ? 'Correct.' : 'Not quite. The answer is ' + LET[order.indexOf(it.ans)] + '.'}</b>${richStem(it.exp || '')}</div>` : ''}
+  <div class="qnav"><button class="btn ghost" id="prev" ${S.qi === 0 ? 'disabled' : ''}>Previous</button>${S.mode === 'practice' && !checked ? `<button class="btn" id="check" ${chosen === undefined ? 'disabled' : ''}>Check</button>` : `<button class="btn" id="next">${S.qi < sec.items.length - 1 ? 'Next' : (S.si < S.sections.length - 1 ? 'End section' : 'Finish')}</button>`}<button class="btn ghost" id="flag">${S.flag[id] ? 'Unflag' : 'Flag for second pass'}</button></div>
+  <div class="pal">${pal}</div></div></div></div>`;
+  app.querySelectorAll('.opt').forEach(b => b.onclick = () => { if (checked) return; S.ans[id] = +b.dataset.o; drawQ(); });
+  app.querySelectorAll('.pal button').forEach(b => b.onclick = () => { S.qi = +b.dataset.q; drawQ(); });
+  const nx = $('#next'); if (nx) nx.onclick = next;
+  const ck = $('#check'); if (ck) ck.onclick = () => { S.checked[id] = 1; drawQ(); };
+  $('#prev').onclick = () => { if (S.qi > 0) { S.qi--; drawQ(); } };
+  $('#flag').onclick = () => { S.flag[id] = !S.flag[id]; drawQ(); };
+  $('#end').onclick = () => confirmEnd();
+  const pz = $('#pause'); if (pz) pz.onclick = pause;
+  persist();
+}
+function next() { const sec = S.sections[S.si]; if (S.qi < sec.items.length - 1) { S.qi++; drawQ(); window.scrollTo(0, 0); } else confirmEnd(); }
+function confirmEnd() {
+  const sec = S.sections[S.si]; const blank = sec.items.filter(x => S.ans[x] === undefined).length;
+  const d = document.createElement('div'); d.className = 'overlay';
+  d.innerHTML = `<div><h2>${S.si < S.sections.length - 1 ? 'End this section?' : 'Finish?'}</h2><p>${blank ? `${blank} item${blank > 1 ? 's are' : ' is'} still blank. With no penalty, shade a guess first.` : 'Every item has an answer.'}${S.si < S.sections.length - 1 ? ' You cannot return to this section.' : ''}</p><div class="row" style="justify-content:center"><button class="btn" id="y">${S.si < S.sections.length - 1 ? 'End section' : 'Finish'}</button><button class="btn ghost" style="color:#fff;border-color:#fff" id="n">Keep working</button></div></div>`;
+  document.body.appendChild(d); d.querySelector('#n').onclick = () => d.remove(); d.querySelector('#y').onclick = () => { d.remove(); endSection(false); }; d.querySelector('#y').focus();
+}
+function pause() { stopTimer(); const d = document.createElement('div'); d.className = 'overlay'; d.innerHTML = `<div><h2>Paused</h2><p>${mmss(S.left)} left in this section.</p><button class="btn" id="r">Resume</button></div>`; document.body.appendChild(d); d.querySelector('#r').onclick = () => { d.remove(); startTimer(); }; d.querySelector('#r').focus(); }
+function endSection(timeUp) {
+  stopTimer();
+  if (S.si < S.sections.length - 1) {
+    S.si++; S.qi = 0;
+    if (timeUp) { const d = document.createElement('div'); d.className = 'overlay'; d.innerHTML = `<div><h2>Time is up</h2><p>That section is closed.</p><button class="btn" id="r">Continue</button></div>`; document.body.appendChild(d); d.querySelector('#r').onclick = () => { d.remove(); sectionStart(); }; d.querySelector('#r').focus(); }
+    else sectionStart();
+    return;
+  }
+  results();
+}
+
+// ---------- results ----------
+function results() {
+  document.body.classList.remove('running');
+  const by = {}; let c = 0, n = 0; const miss = load('miss', {});
+  for (const sec of S.sections) for (const id of sec.items) {
+    const it = getItem(id); const k = it.section; by[k] = by[k] || [0, 0]; by[k][1]++; n++;
+    if (S.ans[id] === it.ans) { by[k][0]++; c++; delete miss[id]; } else miss[id] = { t: Date.now() };
+  }
+  save('miss', miss);
+  const entry = { id: 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), t: Date.now(), code: S.code, title: S.title, mode: S.mode, c, n, by, items: S.sections.flatMap(sec => sec.items.map(id => [id, S.ans[id] === getItem(id).ans ? 1 : 0])) };
+  const log = load('log', []); log.push(entry); save('log', log);
+  queue('saveAttempt', { attempt: entry });
+  const essay = S.essay; const sess = S; S = null; persist();
+  app.innerHTML = `<div class="res"><h2 style="font-size:clamp(26px,4vw,38px)">${esc(sess.title)}</h2>
+  <div class="score" style="margin-top:14px"><div><b>${c}/${n}</b></div><div><div style="font:700 24px Archivo,sans-serif">${Math.round(100 * c / Math.max(1, n))}%</div><div class="note">${sess.mode === 'timed' ? 'Timed' : sess.mode === 'paper' ? 'Paper test, answers entered' : 'Practice'} · missed items saved to "Retry my misses"</div></div></div>${sendNote(true)}
+  <div class="bars">${Object.entries(by).map(([k, v]) => { const p = Math.round(100 * v[0] / v[1]); return `<div class="bar"><span>${esc(SECNAME[k] || k)}</span><span class="tr"><i class="${p < 60 ? 'lo' : ''}" style="width:${Math.max(2, p)}%"></i></span><span>${v[0]}/${v[1]}</span></div>`; }).join('')}</div>
+  <div class="row" style="margin-top:20px">${essay ? `<button class="btn" id="ess">${sess.mode === 'paper' ? 'Type your essay (25 min)' : 'Go to the essay (25 min)'}</button>` : ''}<button class="btn ${essay ? 'ghost' : ''}" id="home">Back to the plan</button></div>
+  <div class="rev"><h3 style="font-size:22px">Review every item</h3>${sess.sections.map(sec => `${sess.sections.length > 1 ? `<h3 style="margin-top:18px">${esc(sec.title)}</h3>` : ''}${sec.items.map((id, i) => { const it = getItem(id); const order = view(it); const yours = sess.ans[id]; const ok = yours === it.ans; const L = x => x === undefined ? 'blank' : LET[order.indexOf(x)];
+    const pas = it.passage ? BANK.passages[it.passage] : null;
+    const st = it.type === 'err' ? errStem(it.stem) : richStem(it.stem);
+    const ops = it.type === 'fig' ? `<div class="opts figs" style="max-width:600px">${order.map((oi, p) => `<div class="opt ${oi === it.ans ? 'right' : (oi === yours ? 'wrong' : '')}"><span class="L">${LET[p]}</span>${GEN.svgPanel(it.optFigs[oi], 70)}</div>`).join('')}</div>` : it.type === 'err' ? '' : `<ol type="A" style="margin:6px 0">${order.map(oi => `<li class="${oi === it.ans ? 'ok' : (oi === yours ? 'no' : '')}">${richStem(it.opts[oi])}</li>`).join('')}</ol>`;
+    return `<details ${ok ? '' : ''}><summary><span class="m ${ok ? 'ok' : 'no'}">${ok ? '✓' : '✗'}</span><span>${i + 1}. ${esc((it.type === 'err' ? it.stem.replace(/\{[A-D]\|([^}]*)\}/g, '$1') : it.stem.replace(/<\/?(u|sup|sub|i|b)>|\[\[fig:[^\]]*\]\]/g, '')).slice(0, 110))}</span></summary>
+    <div style="padding:8px 0 4px 30px">${pas ? `<p class="note">Passage: ${esc(pas.title)}</p>` : ''}<div class="stem" style="font-size:16px">${st}</div>${it.type === 'fig' ? GEN.figHTML(it.fig) : ''}${ops}<p><b>Your answer:</b> ${L(yours)} · <b>Correct:</b> ${L(it.ans)}</p><div class="exp">${richStem(it.exp || '')}</div></div></details>`; }).join('')}`).join('')}</div></div>`;
+  $('#home').onclick = home; const e = $('#ess'); if (e) e.onclick = () => openEssay(essay); bindSignin();
+  window.scrollTo(0, 0);
+}
+
+// ---------- answer entry for paper tests ----------
+const ENTRY = ['PD', 'PM1'];
+// printable PDFs to download before entering answers
+const PAPERS = { PM1: ['2026-12-26_PSHS_NCE_Mock_1_test_booklet.pdf', 'PM1: PSHS-NCE mock exam 1, test booklet and answer sheet', 'PDF, about 3 hours 20 minutes'] };
+const paperLink = c => PAPERS[c] ? `<a href="${MATBASE}${PAPERS[c][0]}" target="_blank" rel="noopener">${esc(PAPERS[c][1])}</a> <span class="note">(${esc(PAPERS[c][2])})</span>` : '';
+function entryIds(code) { const t = BANK.tests[code]; return t.sections.map(sec => [...sec.items.map(i => i.id), ...sec.gen.flatMap(g => genItems(g).map(i => i.id))]); }
+function openEntry(code) {
+  stopTimer(); document.body.classList.remove('running');
+  const t = BANK.tests[code]; const ids = entryIds(code); const total = ids.flat().length;
+  const ent = load('entry.' + code, {}); let n = 0;
+  const past = load('log', []).filter(e => e.code === code).slice(-6).reverse();
+  app.innerHTML = `<div class="entry" style="margin-top:24px"><div class="row" style="justify-content:space-between;align-items:flex-end"><div><p class="note" style="margin:0">${esc(code)} · answer entry</p><h2 style="font-size:clamp(24px,3.6vw,32px);margin:4px 0 0">${esc(t.title)}</h2></div><div class="row"><span class="cnt" id="cnt"></span></div></div>
+  ${sendNote(false)}${PAPERS[code] ? `<p class="lead" style="margin-top:10px"><b>Questions:</b> ${paperLink(code)}. Answer on paper first.</p>` : ''}<p class="lead" style="margin-top:10px">Tap the letter you shaded for each number. Tap it again to clear it. Leave an item blank if you left it blank on paper.</p>
+  ${t.sections.map((sec, si) => `<div class="esec"><h3>${esc(sec.title)} <span class="note">${ids[si].length} items</span></h3><div class="egrid">${ids[si].map(id => { n++; const it = getItem(id); return `<div class="erow" data-id="${id}"><b>${n}</b>${[...Array(it.opts.length)].map((_, j) => `<button type="button" data-j="${j}" class="${ent[id] === j ? 'on' : ''}" aria-label="Item ${n}, ${LET[j]}">${LET[j]}</button>`).join('')}</div>`; }).join('')}</div></div>`).join('')}
+  <div class="row" style="margin-top:22px"><button class="btn" id="chk">Check my answers</button><button class="btn ghost" id="clr">Clear all</button><button class="btn ghost" id="bk">Back to the plan</button></div>
+  ${past.length ? `<h3 style="margin-top:28px;font-size:20px">Past results for this test</h3><div class="scroll"><table class="rub hist"><thead><tr><th>Date</th><th>Score</th>${t.sections.map(s => s.key).filter((k, i, a) => a.indexOf(k) === i).map(k => `<th>${esc(SECNAME[k] || k)}</th>`).join('')}</tr></thead><tbody>${past.map(e => `<tr><td>${esc(new Date(e.t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }))}</td><td><b>${e.c}/${e.n}</b> (${Math.round(100 * e.c / e.n)}%)</td>${t.sections.map(s => s.key).filter((k, i, a) => a.indexOf(k) === i).map(k => { const v = (e.by || {})[k]; return `<td>${v ? `${v[0]}/${v[1]}` : ''}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>` : ''}</div>`;
+  const cnt = () => { $('#cnt').textContent = `${Object.keys(ent).length} of ${total} entered`; };
+  cnt();
+  app.querySelectorAll('.erow button').forEach(b => b.onclick = () => {
+    const row = b.parentElement; const id = row.dataset.id; const j = +b.dataset.j;
+    if (ent[id] === j) delete ent[id]; else ent[id] = j;
+    row.querySelectorAll('button').forEach(x => x.classList.toggle('on', ent[id] === +x.dataset.j));
+    save('entry.' + code, ent); cnt();
+  });
+  $('#bk').onclick = home; bindSignin();
+  $('#clr').onclick = () => { const go = () => { save('entry.' + code, {}); openEntry(code); }; Object.keys(ent).length ? ask('Clear every answer you entered for this test?', go) : go(); };
+  $('#chk').onclick = () => {
+    const blanks = total - Object.keys(ent).length;
+    const go = () => {
+    const ans = {}; ids.flat().forEach(id => { if (ent[id] !== undefined) ans[id] = view(getItem(id))[ent[id]]; });
+    S = { code, title: t.title, kind: 'paper', mode: 'paper', essay: t.essay ? code : null, sections: t.sections.map((sec, si) => ({ key: sec.key, title: sec.title, time: sec.time, items: ids[si] })), ans, flags: {}, checked: {} };
+    save('entry.' + code, {});
+    results(); };
+    blanks ? ask(`${blanks} item${blanks > 1 ? 's are' : ' is'} still blank. Blank items count as wrong. Check anyway?`, go) : go();
+  };
+  window.scrollTo(0, 0);
+}
+
+// ---------- essay ----------
+let etimer = null;
+function openEssay(code) {
+  stopTimer(); if (etimer) clearInterval(etimer);
+  const st = load('essay.' + code, { text: '', left: 1500 });
+  let left = st.left ?? 1500; let running = false;
+  app.innerHTML = `<div class="essay" style="margin-top:24px"><div class="row" style="justify-content:space-between"><h2 style="font-size:clamp(24px,3.6vw,32px)">Essay ${esc(code)}</h2><div class="row"><span class="clock" id="eclock" style="color:var(--blue2)">${mmss(left)}</span><button class="btn" id="est">Start timer</button></div></div>
+  <p class="stem">${esc(ESSAYS[code])}</p><p class="note">Plan 3 min · write 18 min · reread 4 min. One clear point, one specific story, an ending that ties back to the prompt.</p>
+  <textarea id="et" aria-label="Your essay" placeholder="Write here...">${esc(st.text)}</textarea>
+  <div class="row" style="margin-top:10px;justify-content:space-between"><span class="note" id="wc"></span><div class="row"><button class="btn ghost sm" id="ecopy">Copy essay</button><button class="btn ghost sm" id="ereset">Reset timer</button><button class="btn sm" id="eback">Back to the plan</button></div></div>
+  <h3 style="margin-top:24px;font-size:20px">Tutor's scoring guide (out of 20)</h3><div class="scroll"><table class="rub"><tbody><tr><td>Answers the prompt (5)</td><td>Every paragraph serves one clear main point that answers the question.</td></tr><tr><td>Specific evidence (5)</td><td>A concrete story, scene or example, not general statements.</td></tr><tr><td>Organization (5)</td><td>Clear opening, a body that develops the point, an ending that ties back.</td></tr><tr><td>Language (5)</td><td>Correct grammar, varied sentences, precise words, no spelling slips.</td></tr></tbody></table></div></div>`;
+  const ta = $('#et'); const wc = () => { $('#wc').textContent = (ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0) + ' words'; };
+  let et2 = null;
+  const keep = () => { save('essay.' + code, { text: ta.value, left }); clearTimeout(et2); et2 = setTimeout(() => queue('saveEssay', { code, text: ta.value, words: ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0 }), 4000); };
+  wc(); ta.oninput = () => { wc(); keep(); };
+  $('#est').onclick = () => { running = !running; $('#est').textContent = running ? 'Pause timer' : 'Start timer'; if (running) { etimer = setInterval(() => { left--; $('#eclock').textContent = mmss(left); $('#eclock').style.color = left <= 240 ? 'var(--red)' : 'var(--blue2)'; if (left % 5 === 0) keep(); if (left <= 0) { clearInterval(etimer); running = false; keep(); flash('Time is up. Put your pencil down.'); } }, 1000); } else { clearInterval(etimer); keep(); } };
+  $('#ereset').onclick = () => { clearInterval(etimer); running = false; left = 1500; $('#eclock').textContent = mmss(left); $('#est').textContent = 'Start timer'; keep(); };
+  $('#ecopy').onclick = async () => { try { await navigator.clipboard.writeText(ESSAYS[code] + '\n\n' + ta.value); $('#ecopy').textContent = 'Copied'; } catch (e) { $('#ecopy').textContent = 'Copy failed'; } };
+  $('#eback').onclick = () => { clearInterval(etimer); keep(); clearTimeout(et2); queue('saveEssay', { code, text: ta.value, words: ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0 }); home(); };
+  window.scrollTo(0, 0);
+}
+
+// ---------- printable booklet, key and answer sheet (used to make the PDFs) ----------
+function printView(kind, code) {
+  const t = BANK.tests[code]; document.querySelector('.top').style.display = 'none';
+  let n = 0; const rows = [];
+  const secs = t.sections.map(sec => ({ ...sec, ids: [...sec.items.map(i => i.id), ...sec.gen.flatMap(g => genItems(g).map(i => i.id))] }));
+  if (kind === 'sheet') {
+    app.innerHTML = `<div class="pb"><h1>${esc(t.title)}: answer sheet</h1><p>Name: ______________________ Date: ____________ Shade one circle per item.</p>${secs.map(sec => { const s0 = n; return `<h2>${esc(sec.title)} (${Math.round(sec.time / 60)} min)</h2><div class="sheet">${sec.ids.map(id => { n++; const it = getItem(id); return `<div>${n}.${[...Array(it.opts.length)].map((_, j) => `<i>${LET[j]}</i>`).join('')}</div>`; }).join('')}</div>`; }).join('')}</div>`;
+    return;
+  }
+  if (kind === 'key') {
+    app.innerHTML = `<div class="pb"><h1>${esc(t.title)}: answer key</h1>${secs.map(sec => `<h2>${esc(sec.title)}</h2>${sec.ids.map(id => { n++; const it = getItem(id); const order = view(it); return `<p style="margin:4px 0"><b>${n}. ${LET[order.indexOf(it.ans)]}</b> ${esc(it.exp || '')}</p>`; }).join('')}`).join('')}</div>`;
+    return;
+  }
+  let lastP = null;
+  app.innerHTML = `<div class="pb"><h1>${esc(t.title)}</h1><p>${esc(t.intro)} Shade answers on the answer sheet.</p>${secs.map(sec => `<h2>${esc(sec.title)} · ${sec.ids.length} items · ${Math.round(sec.time / 60)} minutes</h2>${sec.ids.map(id => { n++; const it = getItem(id); const order = view(it); let pre = '';
+    if (it.passage && it.passage !== lastP) { const p = BANK.passages[it.passage]; pre = `<div class="pp"><b>${esc(p.title)}</b>${passHTML(p.text)}</div>`; } lastP = it.passage;
+    const st = it.type === 'err' ? errStem(it.stem) + `<br><span class="note">${it.opts.map((_, j) => `(${LET[j]})`).join(' ')} No error</span>` : richStem(it.stem);
+    const ops = it.type === 'err' ? '' : it.type === 'fig' ? `<div class="po figs">${order.map((oi, p) => `<div><b>${LET[p]}</b> ${GEN.svgPanel(it.optFigs[oi], 64)}</div>`).join('')}</div>` : `<div class="po">${order.map((oi, p) => `<div>(${LET[p]}) ${richStem(it.opts[oi])}</div>`).join('')}</div>`;
+    return `${pre}<div class="pq"><div class="stem"><b>${n}.</b> ${st}</div>${it.type === 'fig' ? GEN.figHTML(it.fig) : ''}${ops}</div>`; }).join('')}`).join('')}${t.essay ? `<h2>Essay · 25 minutes</h2><p class="stem">${esc(t.essay)}</p><p class="note">Write it on paper, or type it on the website: after you enter your answers and press Check, choose "Type your essay."</p>` : ''}</div>`;
+}
+
+// ---------- accounts and tracking (Google Sheets through Apps Script) ----------
+const API = ''; // Apps Script web app URL (Deploy > Web app); empty = tracking off
+const user = () => (load('auth', null) || {}).user || null;
+async function api(action, data = {}) {
+  if (!API) throw new Error('Tracking is not connected yet.');
+  const a = load('auth', null);
+  let r;
+  try { r = await fetch(API, { method: 'POST', body: JSON.stringify({ action, token: a && a.token, ...data }) }); }
+  catch (e) { throw new Error('Could not reach the tracker. Check the internet connection.'); }
+  let j; try { j = await r.json(); } catch (e) { throw new Error('The tracker sent an unexpected reply.'); }
+  if (!j.ok) { if (/sign in/i.test(j.error || '')) { save('auth', null); acctBar(); } throw new Error(j.error || 'Request failed.'); }
+  return j;
+}
+// where a finished result goes: 'off' (this copy has no tracker), 'out' (not signed in as the student), 'on'
+function sendState() { if (!API) return 'off'; const me = user(); return me && me.role === 'student' ? 'on' : 'out'; }
+const SITE = 'https://saiphangel.github.io/ACET-Reviewer/pshs/';
+function sendNote(after) {
+  const st = sendState();
+  if (st === 'on') return after ? `<p class="sent ok">Saved and sent to your tutor's dashboard.</p>` : '';
+  if (st === 'off') return `<div class="banner warn"><span>This copy of the Practice Center does not send results to your tutor. To have your scores tracked, use <b>${SITE}</b> and sign in.</span></div>`;
+  return `<div class="banner warn"><span>${after ? 'Not sent to your tutor yet: you are not signed in. Sign in on this device and this result will be sent.' : 'You are not signed in, so your tutor will not see this result. Sign in first.'}</span>${user() ? '' : '<button class="btn sm" data-signin>Sign in</button>'}</div>`;
+}
+function bindSignin() { app.querySelectorAll('[data-signin]').forEach(b => b.onclick = loginView); }
+// student writes go through an outbox so nothing is lost offline
+let flushing = false;
+function queue(action, data) {
+  const me = user(); if (!API || !me || me.role !== 'student') return;
+  let box = load('outbox', []);
+  if (action === 'saveEssay') box = box.filter(x => !(x.action === 'saveEssay' && x.data.code === data.code));
+  if (action === 'saveProgress') box = box.filter(x => !(x.action === 'saveProgress' && x.data.task === data.task));
+  box.push({ action, data }); save('outbox', box); flush();
+}
+async function flush() {
+  if (flushing || !API || !user()) return; flushing = true;
+  try {
+    while (true) {
+      const box = load('outbox', []); if (!box.length) break;
+      const job = box[0];
+      try { await api(job.action, job.data); } catch (e) { if (/cannot do that|no longer exists|Unknown action|Missing/i.test(e.message)) { save('outbox', load('outbox', []).slice(1)); continue; } break; }
+      save('outbox', load('outbox', []).slice(1));
+    }
+  } finally { flushing = false; syncNote(); }
+}
+function syncNote() { const el = $('#syncn'); if (!el) return; const n = load('outbox', []).length; el.textContent = n ? `${n} change${n > 1 ? 's' : ''} waiting to sync` : 'All progress synced'; }
+setInterval(flush, 60000);
+window.addEventListener('online', flush);
+
+function acctBar() {
+  const el = $('#acct'); if (!el) return;
+  if (!API) { el.innerHTML = ''; return; }
+  const me = user();
+  el.innerHTML = me ? `<span>Signed in as <b>${esc(me.name)}</b> (${esc(me.role)})</span>${me.role === 'student' ? ' · <span id="syncn"></span>' : ''} · <button id="pwb">Change password</button> <button id="outb">Sign out</button>` : `<button id="inb">Sign in</button>`;
+  const ob = $('#outb'); if (ob) ob.onclick = () => { save('auth', null); save('outbox', []); viewPractice = false; acctBar(); home(); };
+  const ib = $('#inb'); if (ib) ib.onclick = loginView;
+  const pb = $('#pwb'); if (pb) pb.onclick = pwView;
+  syncNote();
+}
+function formView(title, lead, fields, submit, onSubmit, extra = '') {
+  stopTimer(); document.body.classList.remove('running');
+  app.innerHTML = `<form class="intro form" id="f" autocomplete="on"><h2>${esc(title)}</h2><p>${esc(lead)}</p>${fields.map(f => `<label for="${f.id}">${esc(f.label)}</label>${f.type === 'select' ? `<select id="${f.id}">${f.options.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('')}</select>` : `<input id="${f.id}" type="${f.type || 'text'}" ${f.ac ? `autocomplete="${f.ac}"` : ''} ${f.req === false ? '' : 'required'}>`}`).join('')}
+  <p class="ferr" id="ferr" role="alert"></p><div class="row"><button class="btn" type="submit" id="fs">${esc(submit)}</button><button class="btn ghost" type="button" id="fc">Cancel</button></div>${extra}</form>`;
+  $('#fc').onclick = home;
+  $('#f').onsubmit = async ev => { ev.preventDefault(); const v = {}; fields.forEach(f => v[f.id] = $('#' + f.id).value); $('#fs').disabled = true; $('#ferr').textContent = ''; try { await onSubmit(v); } catch (e) { $('#ferr').textContent = e.message; $('#fs').disabled = false; } };
+  const first = app.querySelector('input'); if (first) first.focus();
+  window.scrollTo(0, 0);
+}
+async function loginView() {
+  let setup = false;
+  try { setup = (await api('status')).needsSetup; } catch (e) { flash(e.message); return; }
+  if (setup) return formView('Create the admin account', 'No accounts exist yet. The first account is the admin (the tutor), who then creates the parent and student accounts.', [
+    { id: 'n', label: 'Your name', ac: 'name' }, { id: 'u', label: 'Username', ac: 'username' }, { id: 'p', label: 'Password (at least 8 characters)', type: 'password', ac: 'new-password' }, { id: 'p2', label: 'Repeat password', type: 'password', ac: 'new-password' }],
+    'Create admin account', async v => { if (v.p !== v.p2) throw new Error('The passwords do not match.'); const j = await api('setup', { name: v.n, username: v.u, password: v.p }); signedIn(j); });
+  formView('Sign in', 'Use the username and password your tutor gave you.', [{ id: 'u', label: 'Username', ac: 'username' }, { id: 'p', label: 'Password', type: 'password', ac: 'current-password' }], 'Sign in', async v => signedIn(await api('login', { username: v.u, password: v.p })));
+}
+function pwView() {
+  formView('Change password', 'Choose a new password of at least 8 characters.', [{ id: 'o', label: 'Current password', type: 'password', ac: 'current-password' }, { id: 'p', label: 'New password', type: 'password', ac: 'new-password' }, { id: 'p2', label: 'Repeat new password', type: 'password', ac: 'new-password' }],
+    'Change password', async v => { if (v.p !== v.p2) throw new Error('The passwords do not match.'); await api('changePassword', { old: v.o, password: v.p }); flash('Password changed.'); home(); });
+}
+async function signedIn(j) {
+  save('auth', { token: j.token, user: j.user }); acctBar();
+  if (j.user.role === 'student') await syncStudent(true);
+  home();
+}
+// pull the student's saved progress so any device shows the same plan and scores; push old local scores once
+async function syncStudent(first) {
+  try {
+    const d = await api('myData');
+    const done = {}; d.progress.forEach(k => done[k] = 1);
+    const localDone = load('done', {});
+    if (first) Object.keys(localDone).forEach(k => { if (!done[k]) { done[k] = 1; queue('saveProgress', { task: k, done: true }); } });
+    save('done', done);
+    const log = load('log', []); const have = new Set(d.attempts.map(a => a.id));
+    const queued = new Set(load('outbox', []).filter(x => x.action === 'saveAttempt').map(x => x.data.attempt.id));
+    log.forEach(e => { e.id = e.id || 'L' + e.t; if (!have.has(e.id) && !queued.has(e.id)) queue('saveAttempt', { attempt: { id: e.id, t: e.t, code: e.code, title: e.title, mode: e.mode, c: e.c, n: e.n, by: e.by, items: e.items || [] } }); });
+    const merged = new Map(); d.attempts.forEach(a => merged.set(a.id, a)); log.forEach(e => { if (!merged.has(e.id || 'L' + e.t)) merged.set(e.id || 'L' + e.t, e); });
+    save('log', [...merged.values()].sort((a, b) => a.t - b.t));
+    d.essays.forEach(e => { const cur = load('essay.' + e.code, null); if (!cur || !(cur.text || '').trim()) save('essay.' + e.code, { text: e.text, left: 1500 }); });
+  } catch (e) { /* offline: keep local data */ }
+}
+
+// question types for the weak-areas view
+const SETTYPE = { E1: 'Error identification', E2: 'Error identification', E3: 'Sentence improvement', E4: 'Verbal analogies', E5: 'Verbal analogies', E6: 'Synonyms and antonyms', E7: 'Sentence completion', E8: 'Paragraph organization', E9: 'Idioms and confused words', R1: 'Reading comprehension', R2: 'Reading comprehension', R3: 'Reading comprehension', Q1: 'Arithmetic without calculator', Q2: 'Algebra', Q3: 'Word problems', Q4: 'Geometry', Q5: 'Statistics and probability', L1: 'Syllogisms and conditionals', L2: 'Arrangement, relations, coding', A1: 'Abstract figures', A2: 'Abstract figures', G1: 'Philippine history to 1898', G2: 'Philippine history since 1898', G3: 'Government and geography', G4: 'World history and geography', G5: 'Science, arts, current events' };
+function qtype(it) {
+  if (!it) return 'Other';
+  if (it.gen) return { N: 'Speed math', S: 'Number and letter series', A: 'Abstract figures' }[it.gen];
+  if (SETTYPE[it.set]) return SETTYPE[it.set];
+  const s = it.stem || '';
+  if (it.section === 'english') { if (it.type === 'err') return 'Error identification'; if (/::/.test(s)) return 'Verbal analogies'; if (/closest in meaning|OPPOSITE in meaning/.test(s)) return 'Synonyms and antonyms'; if (/<u>/.test(s)) return 'Sentence improvement'; if (/Arrange|does not belong|topic sentence|combines|supports the claim|^.*\. ____,/.test(s)) return 'Paragraph organization'; return 'Sentence completion'; }
+  if (it.section === 'logic') return /must be true|equivalent|contrapositive|negation|opposite/i.test(s) ? 'Syllogisms and conditionals' : 'Arrangement, relations, coding';
+  return { reading: 'Reading comprehension', math: 'Mathematics (mocks)', gk: 'General knowledge (mocks)', abstract: 'Abstract figures', numerical: 'Speed math' }[it.section] || 'Other';
+}
+
+// ---------- parent and admin dashboard ----------
+let dashStudent = null;
+async function dashboard() {
+  viewPractice = false; stopTimer(); document.body.classList.remove('running'); S = null;
+  app.innerHTML = `<p class="lead" style="margin-top:30px">Loading progress...</p>`;
+  let d; try { d = await api('dashboard', { student: dashStudent }); } catch (e) { app.innerHTML = `<div class="intro"><h2>Could not load progress</h2><p>${esc(e.message)}</p><button class="btn" id="rt">Try again</button></div>`; $('#rt').onclick = dashboard; return; }
+  const me = user();
+  const pickS = me.role === 'admin' && d.students.length ? `<label class="conf">Student <select id="dss">${d.students.map(s => `<option value="${esc(s.username)}" ${d.student && s.username === d.student.username ? 'selected' : ''}>${esc(s.name)}</option>`).join('')}</select></label>` : '';
+  const adminBtns = me.role === 'admin' ? `<button class="btn ghost sm" id="acc">Manage accounts</button><button class="btn ghost sm" id="prc">Practice center</button>` : `<button class="btn ghost sm" id="prc">Look at the practice center</button>`;
+  if (!d.student) { app.innerHTML = `<div class="intro"><h2>No student yet</h2><p>${me.role === 'admin' ? 'Create a student account first, then a parent account linked to it.' : 'Your account is not linked to a student yet. Ask the tutor to link it.'}</p><div class="row">${adminBtns}</div></div>`; bindDash(); return; }
+  const A = d.attempts.slice().sort((a, b) => b.t - a.t);
+  const tests = A.filter(a => /^(PD|PM\d+)$/.test(a.code));
+  const wk = A.filter(a => Date.now() - a.t < 7 * 864e5);
+  const pct = a => Math.round(100 * a.c / Math.max(1, a.n));
+  const avg = list => list.length ? Math.round(100 * list.reduce((s, a) => s + a.c, 0) / Math.max(1, list.reduce((s, a) => s + a.n, 0))) : null;
+  const doneSet = new Set(d.progress);
+  const dayStats = PLAN.map(p => ({ d: p.d, n: p.t.length, k: p.t.filter((_, i) => doneSet.has(p.d + ':' + i)).length }));
+  const daysDone = dayStats.filter(x => x.k === x.n).length;
+  const today = todayStr();
+  // section and type accuracy
+  const sec = {}; A.forEach(a => Object.entries(a.by || {}).forEach(([k, v]) => { sec[k] = sec[k] || [0, 0]; sec[k][0] += v[0]; sec[k][1] += v[1]; }));
+  const typ = {}; A.forEach(a => (a.items || []).forEach(([id, ok]) => { const t = qtype(getItem(id)); typ[t] = typ[t] || [0, 0]; typ[t][0] += ok ? 1 : 0; typ[t][1]++; }));
+  const typList = Object.entries(typ).filter(([, v]) => v[1] >= 3).sort((x, y) => x[1][0] / x[1][1] - y[1][0] / y[1][1]);
+  const bar = (label, c, n) => { const p = Math.round(100 * c / Math.max(1, n)); return `<div class="bar"><span>${esc(label)}</span><span class="tr"><i class="${p < 60 ? 'lo' : ''}" style="width:${Math.max(2, p)}%"></i></span><span>${p}% <small class="note">(${c}/${n})</small></span></div>`; };
+  app.innerHTML = `<section class="dash">
+  <div class="row" style="justify-content:space-between;margin-top:24px"><h2 style="font-size:clamp(28px,4.4vw,40px)">${esc(d.student.name)}'s progress</h2><div class="row">${pickS}<button class="btn ghost sm" id="rf">Refresh</button>${adminBtns}</div></div>
+  <div class="kpis">
+    <div><b>${A.length}</b><span>sets finished</span></div>
+    <div><b>${A.filter(a => a.mode === 'paper').length}</b><span>paper tests entered</span></div>
+    <div><b>${avg(wk) === null ? '-' : avg(wk) + '%'}</b><span>accuracy, last 7 days</span></div>
+    <div><b>${tests.length ? pct(tests[0]) + '%' : '-'}</b><span>${tests.length ? 'latest: ' + esc(tests[0].title) : 'no full test yet'}</span></div>
+  </div>
+
+  <div class="sec"><h2>Full tests</h2>${tests.length ? `<div class="bars">${tests.slice().reverse().map(a => bar(`${a.code} · ${new Date(a.t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`, a.c, a.n)).join('')}</div>` : '<p class="lead">The diagnostic and the three mocks will appear here.</p>'}</div>
+
+  <div class="sec"><h2>By section</h2>${Object.keys(sec).length ? `<div class="bars">${Object.entries(sec).map(([k, v]) => bar(SECNAME[k] || k, v[0], v[1])).join('')}</div>` : '<p class="lead">No results yet.</p>'}</div>
+
+  <div class="sec"><h2>Weak areas</h2><p class="lead">Question types from weakest to strongest, counting every answered item (types with at least 3 items).</p>${typList.length ? `<div class="bars">${typList.map(([t, v]) => bar(t, v[0], v[1])).join('')}</div>` : '<p class="lead">Not enough answers yet.</p>'}</div>
+
+  <div class="sec"><h2>Every result</h2>${A.length ? `<div class="scroll"><table><thead><tr><th>When</th><th>Set</th><th>Mode</th><th>Score</th></tr></thead><tbody>${A.slice(0, 100).map(a => `<tr><td>${esc(new Date(a.t).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }))}</td><td>${esc(a.title)}</td><td>${esc(a.mode)}</td><td><b>${a.c}/${a.n}</b> (${pct(a)}%)</td></tr>`).join('')}</tbody></table></div>` : '<p class="lead">No results yet.</p>'}</div>
+
+  <div class="sec"><h2>Essays</h2>${d.essays.length ? d.essays.sort((a, b) => b.updated - a.updated).map(e => `<details class="ess"><summary><b>${esc(e.code)}</b> · ${e.words} words · ${esc(new Date(e.updated).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }))}</summary><p class="note">${esc(ESSAYS[e.code] || '')}</p><div class="etext"></div></details>`).join('') : '<p class="lead">No essays written yet.</p>'}</div>
+  </section>`;
+  // essay text goes in as text, never markup
+  app.querySelectorAll('.ess .etext').forEach((el, i) => { el.textContent = d.essays[i].text; });
+  app.querySelectorAll('.dsq-none').forEach(b => b.onclick = () => { const p = PLAN[+b.dataset.i]; $('#dayd').innerHTML = `<b>Day ${+b.dataset.i + 1}, ${esc(fmtD(p.d))}</b><ul style="list-style:none;padding-left:4px">${p.t.map(([l], i) => `<li>${doneSet.has(p.d + ':' + i) ? '✓' : '○'} ${esc(l)}</li>`).join('')}</ul>`; });
+  const sel = $('#dss'); if (sel) sel.onchange = () => { dashStudent = sel.value; dashboard(); };
+  $('#rf').onclick = dashboard; bindDash();
+}
+function bindDash() { const a = $('#acc'); if (a) a.onclick = accounts; const p = $('#prc'); if (p) p.onclick = () => home(true); }
+
+async function accounts() {
+  stopTimer(); app.innerHTML = `<p class="lead" style="margin-top:30px">Loading accounts...</p>`;
+  let list; try { list = (await api('listAccounts')).accounts; } catch (e) { flash(e.message); return home(); }
+  const students = list.filter(a => a.role === 'student');
+  const me = user();
+  app.innerHTML = `<section class="sec" style="margin-top:24px"><div class="row" style="justify-content:space-between"><h2>Accounts</h2><div class="row"><button class="btn ghost sm" id="tod">Dashboard</button><button class="btn ghost sm" id="prc">Practice center</button></div></div>
+  <div class="scroll"><table><thead><tr><th>Name</th><th>Username</th><th>Role</th><th>Follows</th><th></th></tr></thead><tbody>${list.map(a => `<tr><td>${esc(a.name)}</td><td>${esc(a.username)}</td><td>${esc(a.role)}</td><td>${a.role === 'parent' ? esc((students.find(s => s.username === a.student) || {}).name || a.student) : ''}</td><td class="row" style="gap:6px"><button class="btn ghost sm" data-pw="${esc(a.username)}">New password</button>${a.username !== me.username ? `<button class="btn ghost sm" data-del="${esc(a.username)}">Delete</button>` : ''}</td></tr>`).join('')}</tbody></table></div>
+  <form id="na" class="intro form" style="margin:24px 0 0;max-width:560px"><h2 style="font-size:22px">Add an account</h2>
+  <label for="nr">Role</label><select id="nr"><option value="student">Student</option><option value="parent">Parent</option><option value="admin">Admin (another tutor)</option></select>
+  <label for="nn">Name</label><input id="nn" required autocomplete="off">
+  <label for="nu">Username</label><input id="nu" required autocomplete="off">
+  <label for="np">Password (at least 8 characters; share it with them privately)</label><input id="np" type="password" required autocomplete="new-password">
+  <div id="nsw"><label for="ns">Student this parent follows</label><select id="ns">${students.map(s => `<option value="${esc(s.username)}">${esc(s.name)}</option>`).join('') || '<option value="">Create the student first</option>'}</select></div>
+  <p class="ferr" id="ferr" role="alert"></p><button class="btn" type="submit" id="nb">Create account</button></form></section>`;
+  const sw = () => { $('#nsw').style.display = $('#nr').value === 'parent' ? '' : 'none'; }; sw(); $('#nr').onchange = sw;
+  $('#na').onsubmit = async ev => { ev.preventDefault(); $('#nb').disabled = true; $('#ferr').textContent = ''; try { await api('createAccount', { role: $('#nr').value, name: $('#nn').value, username: $('#nu').value, password: $('#np').value, student: $('#ns').value }); accounts(); } catch (e) { $('#ferr').textContent = e.message; $('#nb').disabled = false; } };
+  app.querySelectorAll('[data-pw]').forEach(b => b.onclick = () => formView('Set a new password', `For ${b.dataset.pw}. Share it with them privately.`, [{ id: 'p', label: 'New password (at least 8 characters)', type: 'password', ac: 'new-password' }], 'Save password', async v => { await api('updateAccount', { username: b.dataset.pw, password: v.p }); accounts(); }));
+  app.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { const d = document.createElement('div'); d.className = 'overlay'; d.innerHTML = `<div><h2>Delete ${esc(b.dataset.del)}?</h2><p>They will no longer be able to sign in. Their saved results stay in the Sheet.</p><div class="row" style="justify-content:center"><button class="btn red" id="y">Delete</button><button class="btn ghost" style="color:#fff;border-color:#fff" id="n">Cancel</button></div></div>`; document.body.appendChild(d); d.querySelector('#n').onclick = () => d.remove(); d.querySelector('#y').onclick = async () => { d.remove(); try { await api('deleteAccount', { username: b.dataset.del }); } catch (e) { flash(e.message); } accounts(); }; });
+  $('#tod').onclick = dashboard; bindDash();
+}
+
+// ---------- keep a test in progress across reloads ----------
+function persist() { try { window.claude?.hot?.snapshot?.(() => S ? { S } : {}); } catch (e) { } save('cur', S); }
+document.addEventListener('keydown', e => {
+  if (!S || document.querySelector('.overlay') || /TEXTAREA|INPUT|SELECT/.test(document.activeElement.tagName)) return;
+  const k = e.key.toUpperCase(); const btns = [...app.querySelectorAll('.opt')];
+  const i = LET.indexOf(k); if (i >= 0 && btns[i]) { btns[i].click(); return; }
+  if (e.key === 'ArrowRight') { const b = $('#next') || $('#check'); if (b && !b.disabled) b.click(); }
+  if (e.key === 'ArrowLeft') { const b = $('#prev'); if (b && !b.disabled) b.click(); }
+});
+
+function start(data) {
+  acctBar(); if (user() && user().role === 'student') { flush(); syncStudent(false).then(() => { if (!S && app.querySelector('.today') && !document.querySelector('.overlay')) home(); }); }
+  const h = location.hash.slice(1); const m = h.match(/^(print|key|sheet)-(\w+)$/);
+  if (m && BANK.tests[m[2]]) return printView(m[1], m[2]);
+  const cur = (data && data.S) || load('cur', null);
+  if (cur && cur.sections) {
+    home(); S = cur; save('cur', S);
+    const d = document.createElement('div'); d.className = 'overlay';
+    d.innerHTML = `<div><h2>Resume ${esc(S.title)}?</h2><p>Your answers so far were saved.</p><div class="row" style="justify-content:center"><button class="btn" id="y">Resume</button><button class="btn ghost" style="color:#fff;border-color:#fff" id="n">Discard</button></div></div>`;
+    document.body.appendChild(d);
+    d.querySelector('#y').onclick = () => { d.remove(); drawQ(); startTimer(); };
+    d.querySelector('#n').onclick = () => { d.remove(); S = null; save('cur', null); home(); };
+    return;
+  }
+  home();
+}
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1116 @@
+@test PM1
+title: PSHS-NCE mock exam 1
+intro: A full mock patterned on the four tests of the PSHS National Competitive Examination: quantitative ability, verbal aptitude, scientific ability and abstract reasoning. All questions are new. Shade an answer for every item: never leave a blank. If an item takes too long, shade your best guess, circle the number and move on.
+order: fixed
+
+# ===================== Test I: Quantitative ability =====================
+@section math | Test I: Quantitative ability | 3600
+? If a red chip stands for −3 and a blue chip stands for +5, what is the total value of 7 red chips and 4 blue chips?
+a) −41
+b) −1
+c) 1
+d) 41
+e) 11
+!b
+= 7 × (−3) + 4 × 5 = −21 + 20 = −1.
+
+? 4³ means 4 × 4 × 4. Which is equal to 2⁶ + 2⁶?
+a) 2¹²
+b) 4⁶
+c) 2⁷
+d) 4¹²
+e) 2³⁶
+!c
+= 2⁶ + 2⁶ = 2 × 2⁶ = 2⁷ = 128.
+
+? What is the last digit of 3⁴⁰?
+a) 1
+b) 3
+c) 7
+d) 9
+e) 0
+!a
+= The last digits of powers of 3 repeat 3, 9, 7, 1. Since 40 is a multiple of 4, the last digit is 1.
+
+? How many different prime numbers divide 180?
+a) 2
+b) 4
+c) 5
+d) 6
+e) 3
+!e
+= 180 = 2² × 3² × 5, so the primes are 2, 3 and 5.
+
+? A bookstore gave Lia a ₱36 discount on a notebook marked 15% off. What was the notebook's original price?
+a) ₱180
+b) ₱210
+c) ₱270
+d) ₱240
+e) ₱300
+!d
+= 15% of the price is ₱36, so the price is 36 ÷ 0.15 = ₱240.
+
+? Jar A has red and white beads in the ratio 3 : 2, 60 beads in all. Jar B has white and black beads in the ratio 1 : 4, 50 beads in all. All the white beads are put into Jar C. How many beads are in Jar C?
+a) 24
+b) 30
+c) 34
+d) 40
+e) 44
+!c
+= Jar A has 24 white beads and Jar B has 10, so Jar C has 34.
+
+? Two buses leave a terminal at 6:00 AM. One leaves every 12 minutes, the other every 18 minutes. How many times do they leave together from 7:00 AM to 10:00 AM, counting both ends?
+a) 3
+b) 4
+c) 6
+d) 7
+e) 5
+!e
+= They leave together every 36 minutes from 6:00: 6:36, 7:12, 7:48, 8:24, 9:00, 9:36, 10:12. Between 7:00 and 10:00 that is 7:12, 7:48, 8:24, 9:00 and 9:36: five times.
+
+? A square has the same area as a rectangle that measures 18 cm by 8 cm. What is the perimeter of the square?
+a) 24 cm
+b) 36 cm
+c) 52 cm
+d) 48 cm
+e) 144 cm
+!d
+= The area is 144 cm², so each side is 12 cm and the perimeter is 48 cm.
+
+? How many squares of any size are there in a 4-by-4 grid of unit squares?
+a) 30
+b) 16
+c) 20
+d) 25
+e) 36
+!a
+= 16 + 9 + 4 + 1 = 30.
+
+? A cube has a volume of 125 cm³. What is its total surface area?
+a) 25 cm²
+b) 150 cm²
+c) 100 cm²
+d) 125 cm²
+e) 625 cm²
+!b
+= Each edge is 5 cm, so the surface area is 6 × 25 = 150 cm².
+
+? Floor tiles measure 40 cm by 40 cm. How many are needed to cover a floor 6 m by 4 m?
+a) 60
+b) 96
+c) 150
+d) 240
+e) 600
+!c
+= 600 ÷ 40 = 15 tiles along one side and 400 ÷ 40 = 10 along the other: 150 tiles.
+
+? A sheet of colored paper is 30 cm by 20 cm. How many 6 cm by 5 cm cards can be cut from it?
+a) 10
+b) 15
+c) 24
+d) 30
+e) 20
+!e
+= 30 ÷ 6 = 5 and 20 ÷ 5 = 4, so 20 cards, with no paper left over.
+
+? Two cyclists start at the same place at the same time and ride in opposite directions at 18 km/h and 22 km/h. How far apart are they after 45 minutes?
+a) 3 km
+b) 20 km
+c) 40 km
+d) 30 km
+e) 60 km
+!d
+= They separate at 40 km/h; in ¾ hour that is 30 km.
+
+? The hour hand of a clock is 6 cm long. How far does its tip travel from 12:00 noon to 12:00 midnight?
+a) 6π cm
+b) 12π cm
+c) 24π cm
+d) 36π cm
+e) 72π cm
+!b
+= The hour hand goes around once in 12 hours: 2π × 6 = 12π cm.
+
+? A movie started at 1:45 PM and ended at 4:20 PM. How long was it?
+a) 2 hours 35 minutes
+b) 2 hours 25 minutes
+c) 2 hours 45 minutes
+d) 3 hours 25 minutes
+e) 3 hours 35 minutes
+!a
+= From 1:45 to 4:20 is 2 hours 35 minutes.
+
+? A photo 6 in by 8 in is placed in a frame that adds a 1-inch border all around. What is the area of the border?
+a) 14 in²
+b) 28 in²
+c) 30 in²
+d) 32 in²
+e) 80 in²
+!d
+= Outer area 8 × 10 = 80; photo 48; border 80 − 48 = 32 in².
+
+? Points are placed on a circle, and every pair of points is joined by a segment. With 3 points there are 3 segments; with 4 points, 6 segments. How many segments are there with 10 points?
+a) 45
+b) 20
+c) 36
+d) 40
+e) 90
+!a
+= 10 × 9 ÷ 2 = 45.
+
+? Figure 1 has 4 matchsticks forming one square. Figure 2 has 7 matchsticks forming two squares in a row. Figure 3 has 10. How many matchsticks are in Figure 15?
+a) 45
+b) 46
+c) 48
+d) 60
+e) 61
+!b
+= Each new square adds 3 matchsticks: 4 + 14 × 3 = 46.
+
+? What is the 20th number in the pattern 3, 7, 11, 15, …?
+a) 75
+b) 77
+c) 79
+d) 80
+e) 83
+!c
+= 3 + 19 × 4 = 79.
+
+? The product of two consecutive whole numbers is 156. What is their sum?
+a) 23
+b) 27
+c) 29
+d) 31
+e) 25
+!e
+= 12 × 13 = 156, and 12 + 13 = 25.
+
+? If 3 pencils and 2 erasers cost ₱54, and 1 pencil and 2 erasers cost ₱30, how much is one pencil?
+a) ₱8
+b) ₱10
+c) ₱12
+d) ₱14
+e) ₱16
+!c
+= Subtracting, 2 pencils cost ₱24, so one pencil costs ₱12.
+
+? The average of five numbers is 16. When one number is removed, the average of the other four is 15. What number was removed?
+a) 15
+b) 16
+c) 18
+d) 20
+e) 24
+!d
+= 5 × 16 − 4 × 15 = 80 − 60 = 20.
+
+? A class of 40 students took a test. The 25 girls averaged 84 and the 15 boys averaged 80. What was the class average?
+a) 81.5
+b) 82.5
+c) 82
+d) 83
+e) 83.5
+!b
+= (25 × 84 + 15 × 80) ÷ 40 = (2,100 + 1,200) ÷ 40 = 82.5.
+
+? A water tank is 1/3 full. After 45 liters are added, it is 5/6 full. How many liters does the full tank hold?
+a) 90
+b) 54
+c) 72
+d) 108
+e) 135
+!a
+= 5/6 − 1/3 = 1/2 of the tank is 45 liters, so the tank holds 90 liters.
+
+? Mang Jose sold 3/5 of his mangoes in the morning and 1/4 of the rest in the afternoon. He had 30 mangoes left. How many did he start with?
+a) 80
+b) 90
+c) 120
+d) 150
+e) 100
+!e
+= After the morning, 2/5 remain; he sold 1/4 of that, leaving 3/4 × 2/5 = 3/10 of the total. 3/10 of the total is 30, so the total is 100.
+
+? Faucet A fills a pail in 6 minutes, and faucet B fills it in 3 minutes. How long do they take together?
+a) 1.5 minutes
+b) 2 minutes
+c) 2.5 minutes
+d) 4.5 minutes
+e) 9 minutes
+!b
+= 1/6 + 1/3 = 1/2 pail per minute, so 2 minutes.
+
+? A map has a scale of 1 cm : 25 km. Two towns are 7.2 cm apart on the map. How far apart are they?
+a) 72 km
+b) 144 km
+c) 172 km
+d) 180 km
+e) 250 km
+!d
+= 7.2 × 25 = 180 km.
+
+? A rectangle's length is doubled and its width is halved. What happens to its area?
+a) It stays the same.
+b) It doubles.
+c) It is halved.
+d) It becomes 4 times as large.
+e) It becomes one-fourth as large.
+!a
+= 2L × W/2 = L × W.
+
+? A circle is drawn inside a square so that it touches all four sides. The square's sides are 10 cm. What is the area outside the circle but inside the square?
+a) 100 − 100π cm²
+b) 25π cm²
+c) 100 − 25π cm²
+d) 100 − 10π cm²
+e) 75 cm²
+!c
+= Square 100 cm²; circle of radius 5 has area 25π.
+
+? Three friends share ₱1,200 in the ratio 2 : 3 : 5. How much more does the one with the largest share get than the one with the smallest?
+a) ₱240
+b) ₱300
+c) ₱480
+d) ₱600
+e) ₱360
+!e
+= Each part is ₱120: 5 parts − 2 parts = 3 parts = ₱360.
+
+? In a survey of 60 students, 35 like math, 28 like science and 10 like both. How many like neither?
+a) 3
+b) 5
+c) 7
+d) 10
+e) 17
+!c
+= 35 + 28 − 10 = 53 like at least one, so 7 like neither.
+
+? A shirt's price rose by 20%, then fell by 20%. Compared with the first price, the final price is ______.
+a) the same
+b) 4% lower
+c) 4% higher
+d) 2% lower
+e) 20% lower
+!b
+= 1.2 × 0.8 = 0.96.
+
+? What is the smallest number that leaves a remainder of 1 when divided by 2, 3, 4 or 5?
+a) 31
+b) 41
+c) 59
+d) 61
+e) 121
+!d
+= The LCM of 2, 3, 4 and 5 is 60; 60 + 1 = 61.
+
+? How many three-digit numbers can be made from the digits 1, 2, 3 and 4 if no digit is repeated?
+a) 12
+b) 16
+c) 48
+d) 64
+e) 24
+!e
+= 4 × 3 × 2 = 24.
+
+? A bag has 4 red, 6 blue and 10 green marbles. One marble is drawn. What is the probability that it is NOT blue?
+a) 7/10
+b) 3/10
+c) 1/2
+d) 3/5
+e) 4/5
+!a
+= 14 of the 20 marbles are not blue.
+
+? A jeepney fare is ₱13 for the first 4 km and ₱1.80 for each additional km. How much is the fare for a 12-km ride?
+a) ₱21.60
+b) ₱27.40
+c) ₱34.60
+d) ₱14.80
+e) ₱29.20
+!b
+= ₱13 + 8 × ₱1.80 = ₱13 + ₱14.40 = ₱27.40.
+
+? A car uses 8 liters of gasoline for every 100 km. How many liters does it need for a 350-km trip?
+a) 20
+b) 24
+c) 28
+d) 30
+e) 35
+!c
+= 350 ÷ 100 × 8 = 28 liters.
+
+? The sum of the angles of a triangle is 180°. In triangle ABC, angle A is twice angle B, and angle C is 3 times angle B. What is angle C?
+a) 30°
+b) 60°
+c) 120°
+d) 45°
+e) 90°
+!e
+= B + 2B + 3B = 180°, so B = 30° and C = 90°.
+
+? In a pattern of square tiles, Figure 1 is a 3-by-3 square with its center tile white and the other 8 tiles shaded. Figure 2 is a 4-by-4 square with its 4 center tiles white and the border shaded. If the pattern continues, how many tiles are shaded in Figure 8?
+a) 36
+b) 32
+c) 40
+d) 81
+e) 100
+!a
+= Figure n is an (n + 2)-by-(n + 2) square with only the border shaded. Figure 8 is 10 by 10, and its border has 4 × 10 − 4 = 36 tiles.
+
+? A number is multiplied by 4, then 9 is subtracted. The result is 3 more than twice the number. What is the number?
+a) 3
+b) 4
+c) 5
+d) 6
+e) 12
+!d
+= 4n − 9 = 2n + 3, so 2n = 12 and n = 6.
+
+# ===================== Test II: Verbal aptitude =====================
+@section english | Test II: Verbal aptitude | 2700
+? Choose the word that is spelled CORRECTLY.
+a) occassion
+b) ocasion
+c) occasion
+d) ocassion
+e) occation
+!c
+= The correct spelling is "occasion": two c's, one s.
+
+? Choose the word that is spelled CORRECTLY.
+a) neccessary
+b) necessary
+c) necesary
+d) neccesary
+e) nessecary
+!b
+= "Necessary" has one c and two s's.
+
+? After failing the quiz, Paolo felt ______; he did not want to talk to anyone.
+a) elated
+b) amused
+c) restless
+d) proud
+e) dejected
+!e
+= Not wanting to talk after failing shows he felt dejected (sad).
+
+? The scientist's explanation was so ______ that even the youngest visitors understood it.
+a) lucid
+b) vague
+c) lengthy
+d) technical
+e) dull
+!a
+= Lucid means clear and easy to understand.
+
+? Despite the long delay, the passengers remained ______ and waited quietly.
+a) furious
+b) impatient
+c) noisy
+d) composed
+e) anxious
+!d
+= Waiting quietly despite a delay shows they were calm, or composed.
+
+? The underlined word is CLOSEST in meaning to: The old fisherman was <u>frugal</u>, never spending a peso he did not need to.
+a) thrifty
+b) wealthy
+c) generous
+d) careless
+e) humble
+!a
+= Frugal means careful with money.
+
+? The underlined word is CLOSEST in meaning to: The heavy rains caused the river to overflow its banks, <u>inundating</u> the rice fields.
+a) drying
+b) flooding
+c) planting
+d) fencing
+e) clearing
+!b
+= To inundate is to flood.
+
+? The underlined word is OPPOSITE in meaning to: The new student was <u>timid</u> on her first day.
+a) shy
+b) quiet
+c) bold
+d) nervous
+e) polite
+!c
+= Timid means shy; bold is the opposite.
+
+? Sun : star :: Earth : _____
+a) moon
+b) galaxy
+c) comet
+d) planet
+e) orbit
+!d
+= The Sun is a star; Earth is a planet.
+
+? Pen : write :: knife : _____
+a) cook
+b) sharp
+c) kitchen
+d) fork
+e) cut
+!e
+= A pen is used to write; a knife is used to cut.
+
+? Caterpillar : butterfly :: tadpole : _____
+a) fish
+b) frog
+c) pond
+d) egg
+e) lizard
+!b
+= A caterpillar grows into a butterfly; a tadpole grows into a frog.
+
+? Thermometer : temperature :: ruler : _____
+a) weight
+b) time
+c) length
+d) speed
+e) volume
+!c
+= A thermometer measures temperature; a ruler measures length.
+
+? Choose the sentence that uses punctuation correctly.
+a) "Are you coming with us?" asked Lina.
+b) "Are you coming with us," asked Lina?
+c) "Are you coming with us"? asked Lina.
+d) "Are you coming with us?," asked Lina.
+e) Are you coming with us? "asked Lina."
+!a
+= The question mark belongs inside the quotation marks, and the sentence ends with a period.
+
+? Choose the sentence that uses punctuation correctly.
+a) We need, eggs, flour, and sugar for the cake.
+b) We need eggs flour, and sugar for the cake.
+c) We need: eggs, flour, and, sugar for the cake.
+d) We need eggs, flour, and sugar for the cake.
+e) We need eggs; flour; and sugar, for the cake.
+!d
+= Commas separate items in a series; no comma comes after "need."
+
+? Choose the sentence that uses capital letters correctly.
+a) We visited mount Apo last Summer.
+b) we visited Mount apo last summer.
+c) We Visited Mount Apo Last Summer.
+d) We visited mount apo last Summer.
+e) We visited Mount Apo last summer.
+!e
+= "Mount Apo" is a proper noun; seasons are not capitalized.
+
+? The museum has been closed ______ 2023 for repairs.
+a) for
+b) since
+c) from
+d) at
+e) during
+!b
+= "Since" is used with a starting point in time.
+
+? Mia waited at the gate ______ her mother, ______ they walked home together.
+a) for, and
+b) to, but
+c) with, so
+d) by, because
+e) at, or
+!a
+= You wait for someone; "and" joins the two actions.
+
+? The children were curious ______ the strange noise and afraid ______ the dark.
+a) of, about
+b) in, with
+c) for, at
+d) about, of
+e) at, for
+!d
+= The idioms are "curious about" and "afraid of."
+
+? Choose the letter of the underlined part that contains an error. If there is no error, choose E. <u>Neither</u> (A) the teacher <u>nor</u> (B) the students <u>was</u> (C) <u>ready</u> (D) for the surprise drill. No error (E)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= With "neither ... nor," the verb agrees with the nearer subject, "students": "were."
+
+? Choose the letter of the underlined part that contains an error. If there is no error, choose E. My brother <u>has finished</u> (A) his homework <u>before</u> (B) dinner <u>and</u> (C) then <u>played</u> (D) outside. No error (E)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The sentence is in the past, so "finished," not "has finished."
+
+? Choose the letter of the underlined part that contains an error. If there is no error, choose E. <u>Each</u> (A) of the puppies <u>has</u> (B) <u>its</u> (C) own basket <u>near</u> (D) the window. No error (E)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= "Each ... has its" is correct. No error.
+
+? Choose the letter of the underlined part that contains an error. If there is no error, choose E. The flowers <u>in</u> (A) the vase <u>smells</u> (B) <u>sweet</u> (C) <u>this</u> (D) morning. No error (E)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= "Flowers" is plural, so "smell."
+
+? The new mayor promised to <u>turn over a new leaf</u> in running the town. The underlined idiom means to ______.
+a) plant more trees
+b) read more books
+c) start fresh and do better
+d) leave the job
+e) hide the truth
+!c
+= To turn over a new leaf is to make a fresh, better start.
+
+? Lito always puts things off until the last minute. His teacher told him to stop <u>dragging his feet</u>. The idiom means ______.
+a) delaying on purpose
+b) walking slowly
+c) dancing badly
+d) getting hurt
+e) complaining loudly
+!a
+= Dragging one's feet means delaying or doing something slowly on purpose.
+
+? Winning the regional quiz bee was <u>a feather in her cap</u>. The idiom means ______.
+a) a reason to be ashamed
+b) a funny costume
+c) a small mistake
+d) an achievement to be proud of
+e) a heavy burden
+!d
+= A feather in one's cap is an achievement to be proud of.
+
+? Arrange the sentences to form a coherent paragraph. 1 Finally, she served the soup hot with a slice of bread. 2 Ana wanted to cook soup for her sick grandmother. 3 Then she added the vegetables and let them simmer. 4 First, she boiled water with chicken and ginger. 5 She was happy to see her grandmother smile.
+a) 2–4–3–1–5
+b) 2–3–4–1–5
+c) 4–3–1–2–5
+d) 2–1–4–3–5
+e) 5–2–4–3–1
+!a
+= The topic comes first, then "First," "Then," "Finally," and the result.
+
+? Arrange the sentences to form a coherent paragraph. 1 As a result, the town now has cleaner streets. 2 Last year, our barangay started a waste segregation program. 3 Each family was given three bins. 4 Residents sort their garbage into biodegradable, recyclable and residual waste.
+a) 1–2–3–4
+b) 2–1–3–4
+c) 3–4–2–1
+d) 2–3–4–1
+e) 4–3–2–1
+!d
+= The program is introduced, then explained, then its result.
+
+@passage P-PM1-v1 Passage A
+[1] In a small town in Bohol, a boy named Rico kept a notebook of every bird he saw. He drew each one carefully and wrote down where and when he spotted it.
+[2] At first his classmates laughed at him. "Why waste time on birds?" they asked. But Rico kept drawing.
+[3] One summer, scientists from Manila came to count the birds of the province. They had little time and few helpers. When Rico's teacher showed them his notebook, they were amazed. It held three years of careful records, including a rare owl that had not been seen in the area for decades.
+[4] The scientists invited Rico to join their survey. By the end of the summer, his classmates were asking him to teach them how to draw birds.
+@endpassage
+
+? What is the passage mainly about?
+a) how scientists count birds
+b) a boy whose careful hobby turned out to be valuable
+c) why classmates should not tease each other
+d) the rare owls of Bohol
+e) how to draw birds
+!b
+= Rico's bird records, once laughed at, helped the scientists.
+
+? Why were the scientists amazed by Rico's notebook?
+a) It had beautiful colors.
+b) It was written in English.
+c) It was very old.
+d) It belonged to his teacher.
+e) It held years of careful records, including a rare bird.
+!e
+= Paragraph 3 says it held three years of records, including a rare owl.
+
+? How did the classmates' attitude change?
+a) from admiration to jealousy
+b) from interest to boredom
+c) from mockery to respect
+d) from fear to anger
+e) It did not change.
+!c
+= They laughed at first, then asked him to teach them.
+
+? The word "survey" in paragraph 4 most nearly means ______.
+a) a careful count or study
+b) a vacation
+c) a contest
+d) a lesson
+e) a map
+!a
+= The scientists came to count the birds: a survey is a careful count or study.
+
+? Which saying best fits the passage?
+a) Birds of a feather flock together.
+b) Patience and hard work bring rewards.
+c) Do not count your chickens before they hatch.
+d) Too many cooks spoil the broth.
+e) Haste makes waste.
+!b
+= Rico's years of patient work were finally rewarded.
+
+@passage P-PM1-v2 Passage B: The Arrow and the Song, by Henry Wadsworth Longfellow (1845)
+| [1] I shot an arrow into the air,
+| [2] It fell to earth, I knew not where;
+| [3] For, so swiftly it flew, the sight
+| [4] Could not follow it in its flight.
+| [5] I breathed a song into the air,
+| [6] It fell to earth, I knew not where;
+| [7] For who has sight so keen and strong,
+| [8] That it can follow the flight of song?
+| [9] Long, long afterward, in an oak
+| [10] I found the arrow, still unbroke;
+| [11] And the song, from beginning to end,
+| [12] I found again in the heart of a friend.
+@endpassage
+
+? What did the speaker find "in an oak"?
+a) the song
+b) a friend
+c) a bird
+d) the arrow
+e) a letter
+!d
+= Lines 9 and 10: "in an oak / I found the arrow."
+
+? Where did the speaker find the song again?
+a) in a book
+b) in the forest
+c) in the air
+d) in a church
+e) in the heart of a friend
+!e
+= Line 12.
+
+? Why could the speaker not follow the arrow?
+a) It was too dark.
+b) It was too small.
+c) It flew too swiftly.
+d) He closed his eyes.
+e) It went into the sea.
+!c
+= Lines 3 and 4: it flew so swiftly that the eye could not follow.
+
+? What does the poem suggest about the things we give to others?
+a) They are always lost.
+b) Their effects may last and return to us later.
+c) They should be kept secret.
+d) They are only valuable if paid for.
+e) They are quickly forgotten.
+!b
+= The song, sent out without knowing where it went, was found years later in a friend's heart.
+
+? How are the first two stanzas alike?
+a) Both describe sending something out without knowing where it landed.
+b) Both describe a friend.
+c) Both take place in a forest.
+d) Both are about winning a contest.
+e) Both are sad.
+!a
+= Each stanza says "It fell to earth, I knew not where."
+
+? Choose the word that does NOT belong with the others.
+a) Mercury
+b) Venus
+c) Mars
+d) Moon
+e) Saturn
+!d
+= The Moon is a natural satellite; the others are planets.
+
+? Choose the word that does NOT belong with the others.
+a) whisper
+b) murmur
+c) shout
+d) mumble
+e) mutter
+!c
+= Shout is loud; the others are ways of speaking softly or unclearly.
+
+? Choose the correct sentence.
+a) There is many reasons to study science.
+b) There are many reason to study science.
+c) There is many reason to study science.
+d) There be many reasons to study science.
+e) There are many reasons to study science.
+!e
+= "Reasons" is plural, so "There are many reasons."
+
+# ===================== Test III: Scientific ability =====================
+@section science | Test III: Scientific ability | 3600
+? A student records the rainfall in her town for five months: June 280 mm, July 410 mm, August 520 mm, September 390 mm, October 210 mm. Between which two months did rainfall INCREASE the most?
+a) June to July
+b) July to August
+c) August to September
+d) September to October
+e) It increased by the same amount each month.
+!a
+= June to July rose by 130 mm; July to August rose by 110 mm.
+
+? Students want to know whether the color of light affects how fast bean plants grow. They grow identical plants under red, blue and green light with the same soil, water and temperature. What is the independent variable?
+a) the kind of soil
+b) the amount of water
+c) the height of the plants
+d) the color of light
+e) the temperature of the room
+!d
+= The color of light is the one factor the students change on purpose.
+
+? In the same experiment, what is the dependent variable?
+a) the color of light
+b) the growth of the plants
+c) the amount of water
+d) the kind of bean
+e) the size of the pots
+!b
+= Plant growth is what the students measure as a result.
+
+? Material P conducts heat and electricity and is attracted to a magnet. Material Q conducts heat and electricity but is NOT attracted to a magnet. Which pair could P and Q be?
+a) P is copper; Q is iron.
+b) P is rubber; Q is iron.
+c) P is iron; Q is copper.
+d) P is glass; Q is aluminum.
+e) P is wood; Q is steel.
+!c
+= Iron is magnetic; copper conducts but is not magnetic.
+
+? Lea wants to find out whether the height of a ramp affects how far a toy car rolls. Which plan will answer her question?
+a) Use different cars on ramps of different heights and measure the distance.
+b) Keep the ramp at one height and use different cars.
+c) Change the ramp's height and the floor surface at the same time.
+d) Roll the car once from the highest ramp.
+e) Use the same car and ramp, change only the ramp's height, and measure the distance each time.
+!e
+= Only the ramp height should change; everything else stays the same.
+
+? Mushrooms grow on a fallen log in the forest. What is their most likely role in the ecosystem?
+a) producers
+b) predators
+c) decomposers
+d) pollinators
+e) parasites of animals
+!c
+= Mushrooms break down dead wood and return nutrients to the soil.
+
+? A 2,000 g sample of seawater was evaporated and 70 g of salt remained. How much of the same seawater must be evaporated to get 21 g of salt?
+a) 600 g
+b) 300 g
+c) 420 g
+d) 700 g
+e) 1,400 g
+!a
+= 21 is 3/10 of 70, so 3/10 of 2,000 g = 600 g.
+
+? Carlo wants to test whether the temperature of water affects how fast salt dissolves. Which setup will answer the question?
+a) Put different amounts of salt in hot, warm and cold water.
+b) Put the same amount of salt in equal amounts of hot, warm and cold water, stir the same way, and time how long each takes to dissolve.
+c) Stir each cup for a different length of time.
+d) Use salt in one cup, sugar in another and baking soda in the third.
+e) Heat all three cups to the same temperature.
+!b
+= Only the water temperature changes; the salt, water and stirring stay the same.
+
+? Mineral samples are scratched with a fingernail, a copper coin and a steel nail. Sample W is scratched by all three; Sample X by none; Sample Y only by the steel nail; Sample Z by the coin and the nail. Which statement is valid?
+a) Sample W is the hardest.
+b) Sample Y is softer than Sample Z.
+c) Sample Z is the hardest.
+d) Sample X is the hardest.
+e) Sample W is harder than Sample Y.
+!d
+= The fewer materials that can scratch a sample, the harder it is; nothing scratched X.
+
+? A graph of distance from home against time shows Ben's walk to school. The line is steepest between 7:10 and 7:15, flat between 7:15 and 7:20, and gently rising between 7:20 and 7:40. When was Ben moving fastest?
+a) 7:15 to 7:20
+b) 7:20 to 7:40
+c) He moved at the same speed throughout.
+d) The graph does not show speed.
+e) 7:10 to 7:15
+!e
+= A steeper distance-time line means greater speed; a flat line means he stopped.
+
+? Which tool would make a seesaw-type lever with the fulcrum between the effort and the load?
+a) scissors
+b) wheelbarrow
+c) broom
+d) fishing rod
+e) tweezers
+!a
+= Scissors are a class 1 lever: the pivot is between the effort and the load.
+
+? Which of the following is an example of a class 2 lever, where the load is between the fulcrum and the effort?
+a) seesaw
+b) wheelbarrow
+c) tweezers
+d) broom
+e) fishing rod
+!b
+= In a wheelbarrow, the wheel is the fulcrum and the load sits between it and your hands.
+
+? A person's heart rate is recorded: at rest 72 beats per minute; after walking 95; after running 140; five minutes after resting again 80. What does the data show?
+a) The heart rate never changes.
+b) Walking raises the heart rate more than running.
+c) The heart beats faster during exercise and slows down after rest.
+d) The heart stops beating after running.
+e) Resting raises the heart rate.
+!c
+= The rate rises with harder activity and falls back with rest.
+
+? A toy car's distance increases by 5 m every second. Which best describes its motion?
+a) It is at rest.
+b) It is speeding up.
+c) It is slowing down.
+d) It is moving backward.
+e) It moves at a constant speed.
+!e
+= Equal distances in equal times mean constant speed.
+
+? Seagrass beds lie between mangroves and coral reefs. Which is a way they help reefs?
+a) They make the water warmer.
+b) They eat the corals.
+c) They block all sunlight from the reef.
+d) They trap sediment and keep the water clear for the corals.
+e) They produce oil that feeds the corals.
+!d
+= Seagrass traps mud and sand, keeping water clear so reef corals get light.
+
+? After a large volcanic eruption, ash spreads high in the atmosphere. What short-term effect does this usually have on global temperatures?
+a) slight cooling, because the ash reflects sunlight
+b) strong warming, because the ash traps heat
+c) no effect at all
+d) melting of all glaciers
+e) a permanent ice age
+!a
+= Fine ash and gases reflect sunlight, cooling the Earth for a year or two.
+
+? The Moon is seen as a full moon tonight. About how many days later will it again be a full moon?
+a) 7 days
+b) 14 days
+c) 21 days
+d) 29.5 days
+e) 365 days
+!d
+= The Moon goes through all its phases in about 29.5 days.
+
+? Tonight the Moon is at first quarter. About one week later, what phase will it be?
+a) new moon
+b) full moon
+c) last quarter
+d) first quarter
+e) waning crescent
+!b
+= Each quarter of the cycle takes about a week: first quarter is followed by full moon.
+
+? A ball is dropped from a high shelf. As it falls, what happens to its energy?
+a) Potential energy changes into kinetic energy.
+b) Kinetic energy changes into potential energy.
+c) Both potential and kinetic energy increase.
+d) Its energy disappears.
+e) Its potential energy stays the same.
+!a
+= As it loses height it loses potential energy and gains speed, so kinetic energy.
+
+? Five liquids are poured into a tube and do not mix: honey (density 1.4 g/mL), water (1.0), vegetable oil (0.9), corn syrup (1.3) and rubbing alcohol (0.8). Which liquid forms the TOP layer?
+a) honey
+b) water
+c) vegetable oil
+d) corn syrup
+e) rubbing alcohol
+!e
+= The least dense liquid floats on top.
+
+? In the same tube, which liquid is the second layer from the bottom?
+a) honey
+b) water
+c) corn syrup
+d) vegetable oil
+e) rubbing alcohol
+!c
+= From the bottom: honey (1.4), corn syrup (1.3), water, oil, alcohol.
+
+? Which two places are likely to have the most similar climates?
+a) a city near the equator and a city near the North Pole
+b) two cities near the equator at low elevation
+c) a mountain top and a beach at the same latitude
+d) a desert and a rainforest
+e) a city in Antarctica and a city in the Philippines
+!b
+= Places at similar latitudes and elevations tend to have similar climates.
+
+? A table shows a person's body temperature: 6 AM 36.4 °C, 12 NN 36.9 °C, 6 PM 37.0 °C, 12 MN 36.6 °C. What does it show?
+a) Body temperature stays exactly the same all day.
+b) The person has a high fever.
+c) Body temperature is highest at midnight.
+d) Body temperature drops below 35 °C at night.
+e) Body temperature changes slightly during the day but stays within a narrow range.
+!e
+= The readings vary by less than one degree.
+
+? Which change is a CHEMICAL change?
+a) ice melting
+b) paper being cut
+c) iron rusting
+d) salt dissolving in water
+e) water boiling
+!c
+= Rusting forms a new substance, iron oxide.
+
+? Which method is best for separating sand from a mixture of sand and water?
+a) evaporation
+b) using a magnet
+c) sorting by hand
+d) filtration
+e) freezing
+!d
+= A filter paper lets water pass but traps the sand.
+
+? Which method is best for getting salt back from salt water?
+a) filtration
+b) evaporation
+c) using a magnet
+d) decanting
+e) sifting
+!b
+= Evaporating the water leaves the salt behind.
+
+? Which organ system breaks down food into nutrients the body can use?
+a) respiratory system
+b) circulatory system
+c) digestive system
+d) nervous system
+e) skeletal system
+!c
+= The digestive system breaks food down.
+
+? Which body system controls the actions of all other systems?
+a) nervous system
+b) muscular system
+c) digestive system
+d) integumentary system
+e) excretory system
+!a
+= The brain and nerves send signals that control the body.
+
+? Which is the correct order of the stages of a frog's life cycle?
+a) tadpole → egg → froglet → adult frog
+b) egg → froglet → tadpole → adult frog
+c) adult frog → tadpole → egg → froglet
+d) egg → tadpole → froglet → adult frog
+e) froglet → egg → tadpole → adult frog
+!d
+= Frogs hatch from eggs as tadpoles, grow legs as froglets, then become adults.
+
+? Which of these animals is a mammal?
+a) shark
+b) penguin
+c) sea turtle
+d) octopus
+e) dolphin
+!e
+= Dolphins breathe air, are warm-blooded and nurse their young.
+
+? A circuit has a battery, a switch and two bulbs connected one after another in a single loop. If one bulb burns out, what happens?
+a) The other bulb also goes out.
+b) The other bulb gets brighter.
+c) The other bulb stays the same.
+d) The battery explodes.
+e) The switch turns off by itself.
+!a
+= In a series circuit, a break anywhere stops the current through the whole loop.
+
+? Why do metal spoons feel colder than wooden spoons in the same room?
+a) Metal is actually much colder than wood.
+b) Wood produces its own heat.
+c) Metal absorbs light.
+d) Wood is heavier.
+e) Metal conducts heat away from your hand faster.
+!e
+= Both are at room temperature, but metal draws heat from your skin faster.
+
+? During which season is the Philippines most likely to experience typhoons?
+a) the cool dry season, December to February
+b) the hot dry season, March to May
+c) all year equally
+d) the rainy season, from about June to November
+e) never
+!d
+= Most typhoons enter the country during the rainy season.
+
+? A plant is placed in a dark closet for a week. Its leaves turn yellow. What is the most likely reason?
+a) It received too much water.
+b) The closet was too cold.
+c) It could not make food through photosynthesis without light.
+d) It was attacked by insects.
+e) It grew too fast.
+!c
+= Without light, the plant cannot make chlorophyll and food.
+
+? Which layer of the atmosphere do we live in, where weather happens?
+a) stratosphere
+b) troposphere
+c) mesosphere
+d) thermosphere
+e) exosphere
+!b
+= Weather happens in the troposphere, the lowest layer.
+
+? A rock layer containing fish fossils is found on top of a mountain. What can scientists infer?
+a) The area was once under water.
+b) Fish once lived on mountains.
+c) The fossils are fake.
+d) The mountain is made of ice.
+e) Birds carried the fish there.
+!a
+= Fish fossils show the rock formed under water and was later uplifted.
+
+? Which of these is a renewable source of energy?
+a) coal
+b) natural gas
+c) solar energy
+d) petroleum
+e) diesel
+!c
+= Sunlight is constantly replaced; fossil fuels are not.
+
+? In a food chain, rice plant → rat → snake → eagle, what would most likely happen if all the snakes were removed?
+a) The number of rats would decrease.
+b) The number of rats would increase.
+c) The number of eagles would increase.
+d) The rice plants would increase.
+e) Nothing would change.
+!b
+= With fewer predators eating them, rats would multiply.
+
+? Which of these animals is an invertebrate?
+a) frog
+b) starfish
+c) bat
+d) snake
+e) shark
+!b
+= A starfish has no backbone.
+
+? Which property of matter describes how much space an object takes up?
+a) mass
+b) density
+c) weight
+d) volume
+e) temperature
+!d
+= Volume is the amount of space an object occupies.
+
+# ===================== Test IV: Abstract reasoning =====================
+@section abstract | Test IV: Abstract reasoning | 2100
+@gen A 30 6202

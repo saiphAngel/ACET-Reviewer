@@ -1,0 +1,818 @@
+@test PD
+title: Diagnostic: PSHS NCE sample test (2024 reviewer)
+intro: Answer entry for the sample test in the official PSHS reviewer for the NCE (2024). The questions are in the printed reviewer, not on this site. Enter the letter you shaded for each item to see your score by test.
+order: fixed
+
+@section math | Test 1: Quantitative ability | 3600
+? Quantitative ability, item 1 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Quantitative ability, item 2 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Quantitative ability, item 3 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Quantitative ability, item 4 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Quantitative ability, item 5 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E. Check the worked solution with your tutor.
+
+? Quantitative ability, item 6 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Quantitative ability, item 7 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E. Check the worked solution with your tutor.
+
+? Quantitative ability, item 8 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Quantitative ability, item 9 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A. Check the worked solution with your tutor.
+
+? Quantitative ability, item 10 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Quantitative ability, item 11 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Quantitative ability, item 12 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E. Check the worked solution with your tutor.
+
+? Quantitative ability, item 13 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Quantitative ability, item 14 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Quantitative ability, item 15 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Quantitative ability, item 16 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Quantitative ability, item 17 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Quantitative ability, item 18 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A. Check the worked solution with your tutor.
+
+? Quantitative ability, item 19 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Quantitative ability, item 20 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+@section english | Test 2: Verbal aptitude | 3600
+? Verbal aptitude, item 1 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 2 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 3 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 4 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 5 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 6 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 7 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 8 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 9 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 10 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 11 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 12 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 13 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 14 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 15 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 16 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 17 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 18 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 19 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 20 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 21 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 22 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 23 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 24 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 25 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 26 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 27 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 28 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 29 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Verbal aptitude, item 30 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+@section science | Test 3: Scientific ability | 3600
+? Scientific ability, item 1 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Scientific ability, item 2 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A. Check the worked solution with your tutor.
+
+? Scientific ability, item 3 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Scientific ability, item 4 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Scientific ability, item 5 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E. Check the worked solution with your tutor.
+
+? Scientific ability, item 6 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Scientific ability, item 7 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E. Check the worked solution with your tutor.
+
+? Scientific ability, item 8 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E. Check the worked solution with your tutor.
+
+? Scientific ability, item 9 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Scientific ability, item 10 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Scientific ability, item 11 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Scientific ability, item 12 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Scientific ability, item 13 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E. Check the worked solution with your tutor.
+
+? Scientific ability, item 14 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Scientific ability, item 15 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Scientific ability, item 16 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Scientific ability, item 17 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Scientific ability, item 18 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Scientific ability, item 19 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Scientific ability, item 20 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+@section abstract | Test 4: Abstract reasoning | 2400
+? Abstract reasoning, item 1 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 2 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 3 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 4 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 5 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 6 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 7 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!e
+= The answer is E. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 8 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 9 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 10 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 11 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 12 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 13 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 14 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 15 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!d
+= The answer is D. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 16 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 17 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 18 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 19 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C. Check the worked solution with your tutor.
+
+? Abstract reasoning, item 20 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!b
+= The answer is B. Check the worked solution with your tutor.
