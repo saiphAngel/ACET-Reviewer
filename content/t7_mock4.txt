@@ -1,7 +1,8 @@
 @test M4
 title: Mock exam 4 (ACET simulation pattern)
-intro: A full mock in the eight-section format of the ACET 2027 simulation: English proficiency, mathematics, abstract reasoning, reading comprehension, vocabulary, verbal analogy, logical reasoning and numerical ability. 325 items in 3 hours 15 minutes, with no essay. All questions are new. Shade an answer for every item: never leave a blank. If an item takes too long, shade your best guess, circle the number and move on.
+intro: A full mock in the eight-section format of the ACET 2027 simulation: English proficiency, mathematics, abstract reasoning, reading comprehension, vocabulary, verbal analogy, logical reasoning and numerical ability. 325 items in 3 hours 15 minutes, then a 25-minute essay. All questions are new. Shade an answer for every item: never leave a blank. If an item takes too long, shade your best guess, circle the number and move on.
 order: fixed
+essay: "It is not that we have a short time to live, but that we waste a lot of it." (Seneca, On the Shortness of Life, about 49 AD) Is Seneca right? In what ways do young people today waste their time, and how should a student spend the time she has? Use examples from your own life or what you have observed. (25 minutes)
 
 # ===================== Section 1: English proficiency =====================
 @section english | English proficiency | 2700
