@@ -279,7 +279,7 @@ const PLAN = [
   P('2027-01-06', 4, ['English sprint, 30 items in 15 min', 'sprint:english:30'], ['Math sprint, 25 items in 25 min', 'sprint:math:25'], ['Logic sprint', 'sprint:logic:16'], ['GK sprint', 'sprint:gk:25']),
   P('2027-01-07', 4, ['R1, R2, R3 back to back (stamina)', 'set:R1'], ['Math misses', 'miss:math'], ['A1 retake, timed', 'set:A1'], ['A2 retake, timed', 'set:A2'], ['Essay W6', 'essay:W6']),
   P('2027-01-08', 3, ['English sprint', 'sprint:english:30'], ['Math sprint', 'sprint:math:20'], ['N speed math, 20 items', 'gen:N:20'], ['S series, 15 items', 'gen:S:15'], ['G5 current events retake', 'set:G5']),
-  P('2027-01-09', 4, ['Mock 3, dress rehearsal at 8:00 AM, pencil and printed answer sheet', 'test:M3'], ['Review every miss', 'miss:all'], ['Final weak-types list', '']),
+  P('2027-01-09', 4, ['Mock 5, dress rehearsal at 8:00 AM, pencil and printed answer sheet', 'test:M5'], ['Review every miss', 'miss:all'], ['Final weak-types list', '']),
   P('2027-01-10', 4, ['Misses in Mock 3\'s two weakest sections', 'miss:all'], ['Math misses', 'miss:math'], ['A-gen, 20 items', 'gen:A:20'], ['Essay W7', 'essay:W7'], ['GK misses', 'miss:gk']),
   P('2027-01-11', 3, ['Mixed sprint, 40 items', 'sprint:mixed:40'], ['Math misses', 'miss:math'], ['A-gen, 15 items', 'gen:A:15'], ['GK sprint', 'sprint:gk:25']),
   P('2027-01-12', 3, ['English misses', 'miss:english'], ['Math sprint', 'sprint:math:20'], ['Logic misses', 'miss:logic'], ['GK sprint', 'sprint:gk:25']),
@@ -417,11 +417,11 @@ function home(practice) {
   <div class="mat">${MATERIALS.map(d => `<div class="day"><h3>${esc(d.date)} · ${esc(d.title)}</h3><ul>${d.files.map(f => `<li><a href="${MATBASE + f[1]}" target="_blank" rel="noopener">${esc(f[0])}</a> <span class="note">${esc(f[2])}</span></li>`).join('')}</ul></div>`).join('')}</div></section>
 
   <section class="sec"><h2>Full tests</h2><p class="lead">Timed like the real ACET: each section locks when its time is up, then the essay. Take them in the morning, in one sitting.</p>
-  <div class="grid">${['DX', 'M1', 'M2', 'M3', 'M4'].map(c => { const t = BANK.tests[c]; const n = t.sections.reduce((a, s) => a + s.items.length + s.gen.reduce((b, g) => b + g.count, 0), 0); const m = Math.round((t.sections.reduce((a, s) => a + s.time, 0) + (t.essay ? 1500 : 0)) / 60); return tile('test:' + c, [c, t.title], (lastScore(c) || `${n} items · about ${m} min${t.essay ? ' with essay' : ''}`), 'big'); }).join('')}</div></section>
+  <div class="grid">${['DX', 'M1', 'M2', 'M4', 'M5'].map(c => { const t = BANK.tests[c]; const n = t.sections.reduce((a, s) => a + s.items.length + s.gen.reduce((b, g) => b + g.count, 0), 0); const m = Math.round((t.sections.reduce((a, s) => a + s.time, 0) + (t.essay ? 1500 : 0)) / 60); return tile('test:' + c, [c, t.title], (lastScore(c) || `${n} items · about ${m} min${t.essay ? ' with essay' : ''}`), 'big'); }).join('')}</div></section>
 
   <section class="sec"><h2>Paper tests: enter your answers</h2><p class="lead">Took a test on paper? Type in only the letters you shaded. The site checks them, saves your score and shows your statistics by section. Your answers are kept as you go, so you can finish later.</p>
   <div class="grid">${ENTRY.map(c => { const t = BANK.tests[c]; const n = entryIds(c).flat().length; const d = Object.keys(load('entry.' + c, {})).length; return tile('enter:' + c, [c, t.title], lastScore(c) || (d ? `${d}/${n} entered, not yet checked` : `${n} answers to enter`)); }).join('')}</div>
-  <p class="note" style="margin-top:8px"><b>Download the questions first:</b></p><ul class="plinks">${Object.keys(PAPERS).map(c => `<li>${paperLink(c)}</li>`).join('')}<li>AR4: the abstract reasoning test 4 paper from your tutor (25 items, 20 minutes)</li></ul></section>
+  <p class="note" style="margin-top:8px"><b>Download the questions first:</b></p><ul class="plinks">${Object.keys(PAPERS).map(c => `<li>${paperLink(c)}</li>`).join('')}<li>M3: the ACET 2027 simulation questionnaire from your tutor (8 sections, 52 pages)</li><li>AR4: the abstract reasoning test 4 paper from your tutor (25 items, 20 minutes)</li></ul></section>
 
   <section class="sec"><h2>Drills by question type</h2><p class="lead">Each drill opens with the method. Choose timed (ACET pace) or practice (answers shown as you go).</p>
   <div class="grp"><h3>English</h3><div class="grid">${setTiles(SPRINT.english)}</div></div>
@@ -574,9 +574,9 @@ function results() {
 }
 
 // ---------- answer entry for paper tests ----------
-const ENTRY = ['M4', 'M3', 'AR4', 'M2', 'PX2', 'PX1', 'M1', 'DX'];
+const ENTRY = ['M3', 'M5', 'M4', 'AR4', 'M2', 'PX2', 'PX1', 'M1', 'DX'];
 // printable PDFs to download before entering answers
-const PAPERS = { M3: ['2026-12-26_Mock_exam_3_test_booklet.pdf', 'Mock exam 3: full test booklet and answer sheet (harder, dress rehearsal)', 'PDF, 53 pages, about 4 hours 20 minutes with the essay'],
+const PAPERS = { M5: ['2026-12-26_Mock_exam_5_test_booklet.pdf', 'Mock exam 5: full test booklet and answer sheet (harder, dress rehearsal)', 'PDF, 53 pages, about 4 hours 20 minutes with the essay'],
   M4: ['2026-12-26_Mock_exam_4_test_booklet.pdf', 'Mock exam 4: full test booklet and answer sheet', 'PDF, 60 pages, about 3 hours 40 minutes with the essay'],
   M2: ['2026-12-26_Mock_exam_2_test_booklet.pdf', 'Mock exam 2: full test booklet and answer sheet', 'PDF, 54 pages, about 4 hours with the essay'],
   PX2: ['2026-12-23_Practice_paper_2_UPCAT_level.pdf', 'Practice paper 2: UPCAT-level English and word problems', 'PDF, 8 pages, 30 minutes'],
@@ -590,7 +590,7 @@ function openEntry(code) {
   const past = load('log', []).filter(e => e.code === code).slice(-6).reverse();
   app.innerHTML = `<div class="entry" style="margin-top:24px"><div class="row" style="justify-content:space-between;align-items:flex-end"><div><p class="note" style="margin:0">${esc(code)} · answer entry</p><h2 style="font-size:clamp(24px,3.6vw,32px);margin:4px 0 0">${esc(t.title)}</h2></div><div class="row"><span class="cnt" id="cnt"></span></div></div>
   ${sendNote(false)}${PAPERS[code] ? `<p class="lead" style="margin-top:10px"><b>Questions:</b> ${paperLink(code)}. Answer on paper first.</p>` : ''}<p class="lead" style="margin-top:10px">Tap the letter you shaded for each number. Tap it again to clear it. Leave an item blank if you left it blank on paper.</p>
-  ${t.sections.map((sec, si) => `<div class="esec"><h3>${esc(sec.title)} <span class="note">${ids[si].length} items</span></h3><div class="egrid">${ids[si].map(id => { n++; const it = getItem(id); return `<div class="erow" data-id="${id}"><b>${n}</b>${[...Array(it.opts.length)].map((_, j) => `<button type="button" data-j="${j}" class="${ent[id] === j ? 'on' : ''}" aria-label="Item ${n}, ${LET[j]}">${LET[j]}</button>`).join('')}</div>`; }).join('')}</div></div>`).join('')}
+  ${t.sections.map((sec, si) => `<div class="esec"><h3>${esc(sec.title)} <span class="note">${ids[si].length} items</span></h3><div class="egrid">${ids[si].map((id, k) => { n++; const it = getItem(id); return `<div class="erow" data-id="${id}"><b>${sec.start != null ? sec.start + k : n}</b>${[...Array(it.opts.length)].map((_, j) => `<button type="button" data-j="${j}" class="${ent[id] === j ? 'on' : ''}" aria-label="Item ${n}, ${LET[j]}">${LET[j]}</button>`).join('')}</div>`; }).join('')}</div></div>`).join('')}
   <div class="row" style="margin-top:22px"><button class="btn" id="chk">Check my answers</button><button class="btn ghost" id="clr">Clear all</button><button class="btn ghost" id="bk">Back to the plan</button></div>
   ${past.length ? `<h3 style="margin-top:28px;font-size:20px">Past results for this test</h3><div class="scroll"><table class="rub hist"><thead><tr><th>Date</th><th>Score</th>${t.sections.map(s => s.key).filter((k, i, a) => a.indexOf(k) === i).map(k => `<th>${esc(SECNAME[k] || k)}</th>`).join('')}</tr></thead><tbody>${past.map(e => `<tr><td>${esc(new Date(e.t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }))}</td><td><b>${e.c}/${e.n}</b> (${Math.round(100 * e.c / e.n)}%)</td>${t.sections.map(s => s.key).filter((k, i, a) => a.indexOf(k) === i).map(k => { const v = (e.by || {})[k]; return `<td>${v ? `${v[0]}/${v[1]}` : ''}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div>` : ''}</div>`;
   const cnt = () => { $('#cnt').textContent = `${Object.keys(ent).length} of ${total} entered`; };
@@ -800,7 +800,7 @@ async function dashboard() {
   const adminBtns = me.role === 'admin' ? `<button class="btn ghost sm" id="acc">Manage accounts</button><button class="btn ghost sm" id="prc">Practice center</button>` : `<button class="btn ghost sm" id="prc">Look at the practice center</button>`;
   if (!d.student) { app.innerHTML = `<div class="intro"><h2>No student yet</h2><p>${me.role === 'admin' ? 'Create a student account first, then a parent account linked to it.' : 'Your account is not linked to a student yet. Ask the tutor to link it.'}</p><div class="row">${adminBtns}</div></div>`; bindDash(); return; }
   const A = d.attempts.slice().sort((a, b) => b.t - a.t);
-  const tests = A.filter(a => /^(DX|M1|M2|M3|M4)$/.test(a.code));
+  const tests = A.filter(a => /^(DX|M1|M2|M3|M4|M5)$/.test(a.code));
   const wk = A.filter(a => Date.now() - a.t < 7 * 864e5);
   const pct = a => Math.round(100 * a.c / Math.max(1, a.n));
   const avg = list => list.length ? Math.round(100 * list.reduce((s, a) => s + a.c, 0) / Math.max(1, list.reduce((s, a) => s + a.n, 0))) : null;

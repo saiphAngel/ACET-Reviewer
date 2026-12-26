@@ -3,7 +3,7 @@
 Format
   @set CODE            start a drill set (key: value header lines follow)
   @test CODE           start a test (diagnostic or mock)
-  @section key | Title | seconds    start a timed section inside a test
+  @section key | Title | seconds [| start N]   start a timed section inside a test (start N: booklet numbering for answer entry)
   @gen KIND COUNT SEED  generated items (N, S, A) inside a section or set
   @passage ID Title ... @endpassage   passage; following items use it until @endgroup
   ? stem / ?e stem with {A|..}..{D|..}
@@ -62,6 +62,7 @@ def parse(paths):
                 flush(); passage = None
                 parts = [p.strip() for p in line[len('@section '):].split('|')]
                 cur = {'key': parts[0], 'title': parts[1], 'time': int(parts[2]), 'items': [], 'gen': []}
+                if len(parts) > 3 and parts[3].startswith('start '): cur['start'] = int(parts[3][6:])
                 curtest['sections'].append(cur)
                 continue
             if line.startswith('@gen '):
