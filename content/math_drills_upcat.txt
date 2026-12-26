@@ -1,0 +1,257 @@
+@set Q6
+title: UPCAT-level arithmetic: ratios, percents, defined operations
+section: math
+secs: 75
+intro: Harder than Q1 to Q5, patterned on UPCAT reviewer sets. Ratio that changes: write each quantity as a multiple (2k and 3k), then set up the new ratio. Percent of a percent: multiply the decimals. Defined operations: work from the innermost parentheses out. "Bark together" and "leave together" problems: use the LCM.
+
+? The ratio of boys to girls at a party was 4 : 5. After 6 more boys arrived, the ratio became 1 : 1. How many girls were at the party?
+a) 24
+b) 30
+c) 36
+d) 20
+!b
+= Boys 4k, girls 5k. 4k + 6 = 5k gives k = 6, so there were 30 girls.
+
+? If a ⊕ b = 2a − b², what is 3 ⊕ (1 ⊕ 2)?
+a) 2
+b) 10
+c) 6
+d) −2
+!a
+= 1 ⊕ 2 = 2 − 4 = −2. Then 3 ⊕ (−2) = 6 − 4 = 2.
+
+? Three bells ring every 8, 12 and 20 minutes. They ring together at 6:00 AM. When do they next ring together?
+a) 7:00 AM
+b) 8:00 AM
+c) 9:00 AM
+d) 10:00 AM
+!b
+= LCM(8, 12, 20) = 120 minutes, so 8:00 AM.
+
+? In a class, 40% of the students are boys. If 75% of the boys and 50% of the girls joined the field trip, what percent of the class joined?
+a) 55%
+b) 60%
+c) 62.5%
+d) 65%
+!b
+= 0.4 × 0.75 + 0.6 × 0.5 = 0.30 + 0.30 = 0.60.
+
+? A mixture is 1/4 cement and 2/5 sand by weight; the remaining 21 kg is gravel. What is the total weight?
+a) 42 kg
+b) 60 kg
+c) 84 kg
+d) 105 kg
+!b
+= Cement and sand make 1/4 + 2/5 = 13/20, so gravel is 7/20 of the total: 21 ÷ 7/20 = 60 kg.
+
+? A group rented a van for ₱3,600. Three members backed out, so each of the others had to pay ₱200 more. How many were in the group at first?
+a) 6
+b) 8
+c) 9
+d) 12
+!c
+= 3,600/(n − 3) − 3,600/n = 200. Testing: n = 9 gives 600 − 400 = 200.
+
+? Which list is in increasing order?
+a) −4/5, −0.7̄, −0.75, −2/3
+b) −0.7̄, −4/5, −0.75, −2/3
+c) −2/3, −0.75, −0.7̄, −4/5
+d) −4/5, −0.75, −0.7̄, −2/3
+!a
+= As decimals: −0.8 < −0.777… < −0.75 < −0.666….
+
+? A price is increased by 25% and then decreased by 20%. A second price is decreased by 20% and then increased by 25%. Compared with the starting prices, ______.
+a) both end where they started
+b) the first is higher and the second is lower
+c) both end 5% higher
+d) both end 5% lower
+!a
+= 1.25 × 0.8 = 1 and 0.8 × 1.25 = 1.
+
+? A bag has 4 red, 6 white and 7 blue marbles. What is the least number you must draw, without looking, to be sure of getting at least one of each color?
+a) 3
+b) 11
+c) 14
+d) 17
+!c
+= In the worst case you draw all 7 blue and all 6 white first (13 marbles); the 14th must be red.
+
+? On a scale, 2 apples balance 3 oranges, and 4 oranges balance 6 plums. How many plums balance 6 apples?
+a) 9
+b) 12
+c) 13.5
+d) 18
+!c
+= 6 apples = 9 oranges, and 1 orange = 1.5 plums, so 9 oranges = 13.5 plums.
+
+@set Q7
+title: UPCAT-level algebra: expressions, exponents, always-true
+section: math
+secs: 75
+intro: Patterned on UPCAT reviewer algebra sets. Complex fractions: multiply top and bottom by the smallest common denominator. Equal powers with the same base: set the exponents equal; flip a fraction by changing the sign of the exponent. "Must be true" items: one counterexample kills a statement.
+
+? Simplify: (1/x − x) / (1 + 1/x), where x ≠ 0 and x ≠ −1.
+a) 1 − x
+b) x − 1
+c) 1 + x
+d) −1
+!a
+= Multiply top and bottom by x: (1 − x²)/(x + 1) = (1 − x)(1 + x)/(x + 1) = 1 − x.
+
+? If (2/3)^(x + 1) = (3/2)^(x − 5), what is x?
+a) 1
+b) 2
+c) 3
+d) −2
+!b
+= (3/2)^(x − 5) = (2/3)^(5 − x), so x + 1 = 5 − x and x = 2.
+
+? If (aˣ)^(1/2) = 1/a³, what is x?
+a) −6
+b) 6
+c) −3/2
+d) −5
+!a
+= a^(x/2) = a^(−3), so x = −6.
+
+? If y > 5, which expression is the SMALLEST?
+a) 5/y
+b) 5/(y − 1)
+c) 5/(y + 1)
+d) (y + 1)/5
+!c
+= The first three have the same numerator, so the largest denominator, y + 1, gives the smallest value. (y + 1)/5 is greater than 1, while the others are less than 1.
+
+? A car travels m kilometers in 40 minutes. At the same speed, how many minutes does it take to travel 15 kilometers?
+a) 600/m
+b) 40m/15
+c) 15m/40
+d) 600m
+!a
+= Speed = m/40 km per minute, so time = 15 ÷ (m/40) = 600/m.
+
+? Set S has 8 consecutive integers. The sum of the 4 smallest is 98. What is the sum of the 4 largest?
+a) 102
+b) 106
+c) 110
+d) 114
+!d
+= Each of the 4 largest is 4 more than its partner among the smallest: 98 + 4 × 4 = 114.
+
+? Lia is one-fourth as old as her mother. In 12 years, Lia will be half as old as her mother. How old is Lia now?
+a) 4
+b) 6
+c) 8
+d) 12
+!b
+= L = M/4 and L + 12 = (M + 12)/2. With M = 4L: 2L + 24 = 4L + 12, so L = 6.
+
+? Simplify: (2a² + 4a − 30)/(a² − 9) · (a² + 3a)/(4a)
+a) (a + 5)/2
+b) (a + 5)/(2a)
+c) a + 5
+d) 2(a + 5)
+!a
+= 2(a + 5)(a − 3)/[(a − 3)(a + 3)] · a(a + 3)/(4a) = 2(a + 5)/4 = (a + 5)/2.
+
+? Which statement must always be true for real numbers?<br>I. If a < b, then a² < b².<br>II. If ab = 0, then a = 0 or b = 0.<br>III. √(a²) = a.
+a) I only
+b) II only
+c) II and III only
+d) I, II and III
+!b
+= I fails for a = −3, b = 1. III fails for a = −2 (√4 = 2). II is always true.
+
+? If x is 2 more than 3 times z and y is 3 less than 4 times z, by how much does 4x exceed 3y when z = 5?
+a) 11
+b) 17
+c) 20
+d) 25
+!b
+= x = 3(5) + 2 = 17 and y = 4(5) − 3 = 17, so 4x − 3y = 68 − 51 = 17.
+
+@set Q8
+title: UPCAT-level word problems: rates, work and motion
+section: math
+secs: 80
+intro: Patterned on UPCAT reviewer word problems. Work: add rates. Catch-up: the head start divided by the difference in speeds. Round trips: average speed = total distance ÷ total time. "Men and boys": turn everyone into the same unit of work first.
+
+? Ten workers can pave 40 meters of road in 4 days. How many workers are needed to pave 120 meters in 6 days?
+a) 15
+b) 18
+c) 20
+d) 24
+!c
+= One worker paves 1 meter a day. 120 meters in 6 days needs 20 meters a day: 20 workers.
+
+? Ana bikes from home to the market at 12 km/h and back at 8 km/h. What is her average speed for the round trip?
+a) 9.6 km/h
+b) 10 km/h
+c) 9 km/h
+d) 10.4 km/h
+!a
+= For a distance d each way: 2d ÷ (d/12 + d/8) = 2 ÷ (5/24) = 9.6 km/h.
+
+? A bus leaves a terminal at 8:00 AM at 50 km/h. A car leaves the same terminal on the same road at 10:00 AM and passes the bus at 1:00 PM. What is the car's average speed?
+a) 75 km/h
+b) 80 km/h
+c) 83⅓ km/h
+d) 100 km/h
+!c
+= By 1:00 PM the bus has gone 5 × 50 = 250 km. The car covers 250 km in 3 hours: 83⅓ km/h.
+
+? Two trains 630 km apart start toward each other at the same time. One is 30 km/h faster than the other, and they meet in 3 hours. What is the speed of the faster train?
+a) 90 km/h
+b) 105 km/h
+c) 120 km/h
+d) 135 km/h
+!c
+= 2s + 30 = 630 ÷ 3 = 210, so s = 90 and the faster train goes 120 km/h.
+
+? Rico rode a bike for 12 km. His bike broke down, and he walked the remaining 3 km at a speed 9 km/h slower than his biking speed. The biking and walking took equal time. What was his biking speed?
+a) 9 km/h
+b) 10 km/h
+c) 12 km/h
+d) 15 km/h
+!c
+= 12/v = 3/(v − 9) gives 12v − 108 = 3v, so v = 12.
+
+? If 2 men and 3 boys finish a job in a day, and so do 1 man and 6 boys, how many boys alone are needed to finish it in a day?
+a) 6
+b) 8
+c) 9
+d) 12
+!c
+= 2M + 3B = M + 6B gives M = 3B. So the job needs 2(3B) + 3B = 9 boys.
+
+? Pipe A fills a tank in 4 hours and pipe B in 6 hours. A drain empties it in 8 hours. With all three open, how long does it take to fill the tank?
+a) 3 3/7 hours
+b) 4 4/5 hours
+c) 2 2/5 hours
+d) 3 hours
+!a
+= 1/4 + 1/6 − 1/8 = (6 + 4 − 3)/24 = 7/24, so 24/7 = 3 3/7 hours.
+
+? On a test where all items have equal value, Joy answered 18 of the first 20 items correctly but only 2/5 of the rest. Her score was 50%. How many items were on the test?
+a) 50
+b) 60
+c) 80
+d) 100
+!d
+= 18 + 0.4(n − 20) = 0.5n gives 10 = 0.1n, so n = 100.
+
+? A father splits a sum equally among his 4 children. One child gives half of her share equally to the other 3. What fraction of the whole does each of the other 3 now have?
+a) 1/3
+b) 7/24
+c) 5/12
+d) 1/6
+!b
+= Each share is 1/4. Half of one share is 1/8, split three ways is 1/24. Each now has 1/4 + 1/24 = 7/24.
+
+? The number of visitors to a museum doubles every hour from 8:00 AM to 11:00 AM, then doubles every two hours. If 5 visitors came between 8:00 and 9:00, how many came between 1:00 PM and 3:00 PM?
+a) 40
+b) 80
+c) 160
+d) 320
+!b
+= 8–9: 5, 9–10: 10, 10–11: 20. Then each two-hour block doubles: 11–1: 40, 1–3: 80.

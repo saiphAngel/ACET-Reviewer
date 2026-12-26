@@ -87,6 +87,8 @@ th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
 th{font-weight:700;color:var(--mute);font-size:14px}
 .note{font-size:14px;color:var(--mute)}
 .plinks{margin:6px 0 0 20px;font-size:15px}.plinks li{margin:4px 0}
+.chk tr.nd td{color:var(--mute)}.chk tr.nd td:nth-child(3){font-weight:700;color:inherit}.chk tr.gh td{font-weight:700;padding-top:14px;border-bottom:2px solid currentColor}
+.tile.todo .s{font-weight:700}
 .banner.warn{border:2px solid #000;font-weight:600}.sent{font-weight:700;margin:12px 0 0}
 </style>
 <main id="app" class="wrap"></main>
@@ -336,7 +338,7 @@ function home(practice) {
   $('#daysl').textContent = days > 1 ? 'days to the test' : days === 1 ? 'day to the test' : days === 0 ? 'Good luck' : 'Test day has passed';
   const miss = load('miss', {}); const mc = g => missIds(g).length;
   const tile = (code, t, s, cls = '') => `<button class="tile ${cls}" data-a="${code}"><span class="code">${esc(t[0])}</span><span class="t">${esc(t[1])}</span><span class="s">${esc(s)}</span></button>`;
-  const setTiles0 = codes => codes.map(c => { const s = BANK.sets[c]; return tile('set:' + c, [c, s.title], (lastScore(c) || (s.items.length + s.gen.reduce((a, g) => a + g.count, 0)) + ' items')); }).join('');
+  const setTiles0 = codes => codes.map(c => { const s = BANK.sets[c]; return tile('set:' + c, [c, s.title], (lastScore(c) || 'Not answered yet · ' + (s.items.length + s.gen.reduce((a, g) => a + g.count, 0)) + ' items'), lastScore(c) ? '' : 'todo'); }).join('');
   const banner = !API ? '' : !me ? `<div class="banner ${load('log', []).length ? 'warn' : ''}"><span>${load('log', []).length ? `You have ${load('log', []).length} result${load('log', []).length > 1 ? 's' : ''} on this device that your tutor cannot see. Sign in to send them.` : 'Students: sign in so your tutor and parent can follow your progress.'}</span><button class="btn sm" id="bin">Sign in</button></div>` : me.role !== 'student' ? `<div class="banner"><span>You are looking at the practice center as ${esc(me.role)}. Your own answers here are not tracked.</span><button class="btn sm" id="bdash">Back to the dashboard</button></div>` : '';
   app.innerHTML = `${banner}
   <section class="today">
@@ -663,7 +665,7 @@ async function syncStudent(first) {
 }
 
 // question types for the weak-areas view
-const SETTYPE = { E1: 'Error identification', E2: 'Error identification', E3: 'Sentence improvement', E4: 'Verbal analogies', E5: 'Verbal analogies', E6: 'Synonyms and antonyms', E7: 'Sentence completion', E8: 'Paragraph organization', E9: 'Idioms and confused words', R1: 'Reading comprehension', R2: 'Reading comprehension', R3: 'Reading comprehension', Q1: 'Arithmetic without calculator', Q2: 'Algebra', Q3: 'Word problems', Q4: 'Geometry', Q5: 'Statistics and probability', L1: 'Syllogisms and conditionals', L2: 'Arrangement, relations, coding', A1: 'Abstract figures', A2: 'Abstract figures', G1: 'Philippine history to 1898', G2: 'Philippine history since 1898', G3: 'Government and geography', G4: 'World history and geography', G5: 'Science, arts, current events' };
+const SETTYPE = { E1: 'Error identification', E2: 'Error identification', E3: 'Sentence improvement', E4: 'Verbal analogies', E5: 'Verbal analogies', E6: 'Synonyms and antonyms', E7: 'Sentence completion', E8: 'Paragraph organization', E9: 'Idioms and confused words', R1: 'Reading comprehension', R2: 'Reading comprehension', R3: 'Reading comprehension', Q1: 'Arithmetic without calculator', Q2: 'Algebra', Q3: 'Word problems', Q4: 'Geometry', Q5: 'Statistics and probability', Q6: 'Ratios, percents, operations (UPCAT level)', Q7: 'Algebra (UPCAT level)', Q8: 'Rates, work and motion (UPCAT level)', L1: 'Syllogisms and conditionals', L2: 'Arrangement, relations, coding', A1: 'Abstract figures', A2: 'Abstract figures', G1: 'Philippine history to 1898', G2: 'Philippine history since 1898', G3: 'Government and geography', G4: 'World history and geography', G5: 'Science, arts, current events' };
 function qtype(it) {
   if (!it) return 'Other';
   if (it.gen) return { N: 'Speed math', S: 'Number and letter series', A: 'Abstract figures' }[it.gen];
@@ -676,6 +678,19 @@ function qtype(it) {
 
 // ---------- parent and admin dashboard ----------
 let dashStudent = null;
+function checklistHTML(A) {
+  const by = {}; A.forEach(a => (by[a.code] = by[a.code] || []).push(a));
+  const groups = [['English', SPRINT.english], ['Reading comprehension', ['R1', 'R2', 'R3']], ['Mathematics', SPRINT.math], ['Logical and abstract reasoning', ['L1', 'L2', 'A1', 'A2']], ['General knowledge', SPRINT.gk], ['Full tests and paper tests', Object.keys(BANK.tests)]]
+    .map(([g, codes]) => [g, (codes || []).filter(c => BANK.sets[c] || BANK.tests[c])]).filter(([, codes]) => codes.length);
+  const all = groups.flatMap(([, c]) => c); const done = all.filter(c => by[c]).length;
+  const day = t => new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  const row = c => { const t = (BANK.sets[c] || BANK.tests[c]).title; const at = by[c] || [];
+    if (!at.length) return `<tr class="nd"><td><b>${esc(c)}</b></td><td>${esc(t)}</td><td>Not answered</td><td></td><td></td></tr>`;
+    const best = at.reduce((x, y) => (y.c / y.n > x.c / x.n ? y : x)); const last = at.reduce((x, y) => (y.t > x.t ? y : x));
+    return `<tr><td><b>${esc(c)}</b></td><td>${esc(t)}</td><td>✓ ${at.length === 1 ? 'Answered once' : 'Answered ' + at.length + ' times'}</td><td>${best.c}/${best.n} (${Math.round(100 * best.c / Math.max(1, best.n))}%)</td><td>${day(last.t)}</td></tr>`; };
+  return `<p class="lead"><b>${done} of ${all.length}</b> answered. A set counts as answered once its score reaches the tracker.</p>
+  <div class="scroll"><table class="chk"><thead><tr><th>Code</th><th>Set</th><th>Status</th><th>Best score</th><th>Last taken</th></tr></thead><tbody>${groups.map(([g, codes]) => `<tr class="gh"><td colspan="5">${esc(g)} · ${codes.filter(c => by[c]).length}/${codes.length}</td></tr>${codes.map(row).join('')}`).join('')}</tbody></table></div>`;
+}
 async function dashboard() {
   viewPractice = false; stopTimer(); document.body.classList.remove('running'); S = null;
   app.innerHTML = `<p class="lead" style="margin-top:30px">Loading progress...</p>`;
@@ -708,6 +723,8 @@ async function dashboard() {
   </div>
 
   <div class="sec"><h2>Full tests</h2>${tests.length ? `<div class="bars">${tests.slice().reverse().map(a => bar(`${a.code} · ${new Date(a.t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}`, a.c, a.n)).join('')}</div>` : '<p class="lead">The diagnostic and the three mocks will appear here.</p>'}</div>
+
+  <div class="sec"><h2>Drills and tests: answered or not</h2>${checklistHTML(A)}</div>
 
   <div class="sec"><h2>By section</h2>${Object.keys(sec).length ? `<div class="bars">${Object.entries(sec).map(([k, v]) => bar(SECNAME[k] || k, v[0], v[1])).join('')}</div>` : '<p class="lead">No results yet.</p>'}</div>
 
