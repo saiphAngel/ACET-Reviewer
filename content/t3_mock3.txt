@@ -1,6 +1,6 @@
 @test M3
 title: Mock exam 3 (ACET 2027 simulation, paper)
-intro: Answer entry for the ACET 2027 simulation questionnaire: English proficiency, mathematics, abstract reasoning, reading comprehension, vocabulary, verbal analogy, logical reasoning and numerical ability. The questions are in the printed booklet from your tutor, not on this site. Answer on paper first, then enter the letter you shaded for each item. The numbers here match the booklet. In abstract reasoning, enter items 161–165 only: the figure items 166–190 are not scored yet.
+intro: Answer entry for the ACET 2027 simulation questionnaire: English proficiency, mathematics, abstract reasoning, reading comprehension, vocabulary, verbal analogy, logical reasoning and numerical ability. The questions are in the printed booklet from your tutor, not on this site. Answer on paper first, then enter the letter you shaded for each item. The numbers here match the booklet. In abstract reasoning, items 171, 172, 175, 177, 182, 183 and 184 are free points: everyone gets them, so there is nothing to enter for those.
 order: fixed
 
 @section english | English proficiency | 2700 | start 1
@@ -1285,7 +1285,7 @@ d) D
 !a
 = The answer is A. Check the worked solution with your tutor.
 
-@section abstract | Abstract reasoning (items 161–165 scored) | 900 | start 161
+@section abstract | Abstract reasoning | 900 | start 161
 ? Abstract reasoning, item 161 (see the printed booklet)
 a) A
 b) B
@@ -1325,6 +1325,206 @@ c) C
 d) D
 !c
 = The answer is C.
+
+? Abstract reasoning, item 166 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 167 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning, item 168 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 169 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 170 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 171 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!*
+= Free point: this figure item counts as correct for everyone.
+
+? Abstract reasoning, item 172 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!*
+= Free point: this figure item counts as correct for everyone.
+
+? Abstract reasoning, item 173 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning, item 174 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning, item 175 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!*
+= Free point: this figure item counts as correct for everyone.
+
+? Abstract reasoning, item 176 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 177 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!*
+= Free point: this figure item counts as correct for everyone.
+
+? Abstract reasoning, item 178 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning, item 179 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 180 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 181 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 182 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!*
+= Free point: this figure item counts as correct for everyone.
+
+? Abstract reasoning, item 183 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!*
+= Free point: this figure item counts as correct for everyone.
+
+? Abstract reasoning, item 184 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!*
+= Free point: this figure item counts as correct for everyone.
+
+? Abstract reasoning, item 185 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 186 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 187 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 188 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning, item 189 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 190 (see the printed booklet)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
 
 @section reading | Reading comprehension | 1800 | start 1
 ? Reading comprehension, item 1 (see the printed booklet)

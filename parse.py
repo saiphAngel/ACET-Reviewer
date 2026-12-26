@@ -7,6 +7,7 @@ Format
   @gen KIND COUNT SEED  generated items (N, S, A) inside a section or set
   @passage ID Title ... @endpassage   passage; following items use it until @endgroup
   ? stem / ?e stem with {A|..}..{D|..}
+  !* marks a free-point (bonus) item: counted correct whatever is answered
   a) .. d) options, !x answer, = explanation
 """
 import json, re, sys, glob
@@ -101,7 +102,9 @@ def parse(paths):
                 continue
             if line.startswith('!') and item is not None:
                 a = line[1:].strip()
-                if item['type'] == 'err':
+                if a == '*':
+                    item['ans'] = 0; item['bonus'] = True
+                elif item['type'] == 'err':
                     item['ans'] = 'ABCDE'.index(a)
                 else:
                     item['ans'] = 'abcde'.index(a)
