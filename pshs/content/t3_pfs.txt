@@ -1,0 +1,405 @@
+@test PFS
+title: PSHS Foundation reviewer: Science (50 items)
+intro: Answer entry for the science test in the PSHS Foundation reviewer for the NCE. The questions are in the printed reviewer, not on this site. Answer on paper, then enter the letter you chose for each item.
+order: fixed
+
+@section science | Science | 3000
+? Science, item 1 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Science, item 2 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 3 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Science, item 4 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Science, item 5 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Science, item 6 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 7 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Science, item 8 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Science, item 9 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Science, item 10 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 11 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 12 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Science, item 13 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Science, item 14 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Science, item 15 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 16 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Science, item 17 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Science, item 18 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Science, item 19 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Science, item 20 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Science, item 21 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Science, item 22 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 23 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Science, item 24 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Science, item 25 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Science, item 26 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Science, item 27 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 28 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Science, item 29 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 30 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 31 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Science, item 32 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Science, item 33 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Science, item 34 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 35 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 36 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Science, item 37 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Science, item 38 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Science, item 39 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Science, item 40 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Science, item 41 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Science, item 42 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Science, item 43 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 44 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Science, item 45 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 46 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Science, item 47 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Science, item 48 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Science, item 49 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Science, item 50 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.

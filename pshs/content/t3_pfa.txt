@@ -1,0 +1,410 @@
+@test PFA
+title: PSHS Foundation reviewer: Abstract reasoning (50 items)
+intro: Answer entry for the abstract reasoning test in the PSHS Foundation reviewer for the NCE. The questions are in the printed reviewer, not on this site. Answer on paper, then enter the letter you chose for each item.
+order: fixed
+
+@section abstract | Abstract reasoning | 2400
+? Abstract reasoning, item 1 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 2 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 3 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 4 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning, item 5 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 6 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning, item 7 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 8 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning, item 9 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 10 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning, item 11 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 12 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 13 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 14 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 15 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning, item 16 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 17 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 18 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 19 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 20 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 21 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 22 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 23 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 24 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 25 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning, item 26 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 27 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 28 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 29 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 30 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning, item 31 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 32 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 33 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 34 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!d
+= The answer is D.
+
+? Abstract reasoning, item 35 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 36 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 37 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 38 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 39 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 40 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 41 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 42 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!b
+= The answer is B.
+
+? Abstract reasoning, item 43 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
+
+? Abstract reasoning, item 44 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 45 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 46 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 47 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!c
+= The answer is C.
+
+? Abstract reasoning, item 48 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+e) E
+!a
+= The answer is A.
+
+? Abstract reasoning, item 49 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!c
+= The answer is C.
+
+? Abstract reasoning, item 50 (see the printed reviewer)
+a) A
+b) B
+c) C
+d) D
+!a
+= The answer is A.
