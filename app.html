@@ -412,7 +412,7 @@ function home(practice) {
   <div class="mat">${MATERIALS.map(d => `<div class="day"><h3>${esc(d.date)} · ${esc(d.title)}</h3><ul>${d.files.map(f => `<li><a href="${MATBASE + f[1]}" target="_blank" rel="noopener">${esc(f[0])}</a> <span class="note">${esc(f[2])}</span></li>`).join('')}</ul></div>`).join('')}</div></section>
 
   <section class="sec"><h2>Full tests</h2><p class="lead">Timed like the real ACET: each section locks when its time is up, then the essay. Take them in the morning, in one sitting.</p>
-  <div class="grid">${['DX', 'M1', 'M2', 'M3'].map(c => { const t = BANK.tests[c]; const n = t.sections.reduce((a, s) => a + s.items.length + s.gen.reduce((b, g) => b + g.count, 0), 0); const m = Math.round((t.sections.reduce((a, s) => a + s.time, 0) + 1500) / 60); return tile('test:' + c, [c, t.title], (lastScore(c) || `${n} items · about ${m} min with essay`), 'big'); }).join('')}</div></section>
+  <div class="grid">${['DX', 'M1', 'M2', 'M3', 'M4'].map(c => { const t = BANK.tests[c]; const n = t.sections.reduce((a, s) => a + s.items.length + s.gen.reduce((b, g) => b + g.count, 0), 0); const m = Math.round((t.sections.reduce((a, s) => a + s.time, 0) + (t.essay ? 1500 : 0)) / 60); return tile('test:' + c, [c, t.title], (lastScore(c) || `${n} items · about ${m} min${t.essay ? ' with essay' : ''}`), 'big'); }).join('')}</div></section>
 
   <section class="sec"><h2>Paper tests: enter your answers</h2><p class="lead">Took a test on paper? Type in only the letters you shaded. The site checks them, saves your score and shows your statistics by section. Your answers are kept as you go, so you can finish later.</p>
   <div class="grid">${ENTRY.map(c => { const t = BANK.tests[c]; const n = entryIds(c).flat().length; const d = Object.keys(load('entry.' + c, {})).length; return tile('enter:' + c, [c, t.title], lastScore(c) || (d ? `${d}/${n} entered, not yet checked` : `${n} answers to enter`)); }).join('')}</div>
@@ -569,9 +569,10 @@ function results() {
 }
 
 // ---------- answer entry for paper tests ----------
-const ENTRY = ['M2', 'PX2', 'PX1', 'M1', 'M3', 'DX'];
+const ENTRY = ['M4', 'M2', 'PX2', 'PX1', 'M1', 'M3', 'DX'];
 // printable PDFs to download before entering answers
-const PAPERS = { M2: ['2026-12-26_Mock_exam_2_test_booklet.pdf', 'Mock exam 2: full test booklet and answer sheet', 'PDF, 43 pages, about 4 hours with the essay'],
+const PAPERS = { M4: ['2026-12-26_Mock_exam_4_test_booklet.pdf', 'Mock exam 4: full test booklet and answer sheet', 'PDF, 3 hours 15 minutes, no essay'],
+  M2: ['2026-12-26_Mock_exam_2_test_booklet.pdf', 'Mock exam 2: full test booklet and answer sheet', 'PDF, 43 pages, about 4 hours with the essay'],
   PX2: ['2026-12-23_Practice_paper_2_UPCAT_level.pdf', 'Practice paper 2: UPCAT-level English and word problems', 'PDF, 5 pages, 30 minutes'],
   PX1: ['2026-12-22_Practice_paper_1_50_items.pdf', 'Practice paper 1: 50 items from Mock 1', 'PDF, 13 pages, about 40 minutes'] };
 const paperLink = c => PAPERS[c] ? `<a href="${MATBASE}${PAPERS[c][0]}" target="_blank" rel="noopener">${esc(PAPERS[c][1])}</a> <span class="note">(${esc(PAPERS[c][2])})</span>` : '';
@@ -774,7 +775,7 @@ async function dashboard() {
   const adminBtns = me.role === 'admin' ? `<button class="btn ghost sm" id="acc">Manage accounts</button><button class="btn ghost sm" id="prc">Practice center</button>` : `<button class="btn ghost sm" id="prc">Look at the practice center</button>`;
   if (!d.student) { app.innerHTML = `<div class="intro"><h2>No student yet</h2><p>${me.role === 'admin' ? 'Create a student account first, then a parent account linked to it.' : 'Your account is not linked to a student yet. Ask the tutor to link it.'}</p><div class="row">${adminBtns}</div></div>`; bindDash(); return; }
   const A = d.attempts.slice().sort((a, b) => b.t - a.t);
-  const tests = A.filter(a => /^(DX|M1|M2|M3)$/.test(a.code));
+  const tests = A.filter(a => /^(DX|M1|M2|M3|M4)$/.test(a.code));
   const wk = A.filter(a => Date.now() - a.t < 7 * 864e5);
   const pct = a => Math.round(100 * a.c / Math.max(1, a.n));
   const avg = list => list.length ? Math.round(100 * list.reduce((s, a) => s + a.c, 0) / Math.max(1, list.reduce((s, a) => s + a.n, 0))) : null;

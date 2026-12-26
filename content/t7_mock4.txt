@@ -1,0 +1,2356 @@
+@test M4
+title: Mock exam 4 (ACET simulation pattern)
+intro: A full mock in the eight-section format of the ACET 2027 simulation: English proficiency, mathematics, abstract reasoning, reading comprehension, vocabulary, verbal analogy, logical reasoning and numerical ability. 325 items in 3 hours 15 minutes, with no essay. All questions are new. Shade an answer for every item: never leave a blank. If an item takes too long, shade your best guess, circle the number and move on.
+order: fixed
+
+# ===================== Section 1: English proficiency =====================
+@section english | English proficiency | 2700
+# I. Sentence completion: one or two blanks
+? By the time the rescuers reached the village, the floodwaters ______ for almost a day.
+a) have risen
+b) had been rising
+c) were rising
+d) are rising
+!b
+= An action continuing up to a past moment takes the past perfect progressive.
+
+? Neither the manager nor the clerks ______ aware that the safe had been left open.
+a) was
+b) is
+c) were
+d) has been
+!c
+= With "neither ... nor," the verb agrees with the nearer subject, "clerks."
+
+? The new library is twice ______ the old one.
+a) as large as
+b) larger as
+c) as larger than
+d) more large than
+!a
+= The pattern is "twice as large as."
+
+? I would rather you ______ the documents yourself than send them by courier.
+a) bring
+b) will bring
+c) have brought
+d) brought
+!d
+= "Would rather" followed by another subject takes the past form for a present wish.
+
+? The coach insisted that every player ______ at practice by six o'clock.
+a) arrives
+b) arrived
+c) arrive
+d) will arrive
+!c
+= After "insisted that," use the base form (subjunctive).
+
+? Scarcely ______ the stage when the audience began to applaud.
+a) she had reached
+b) had she reached
+c) she reached
+d) did she reached
+!b
+= An opening "Scarcely" inverts the helping verb and the subject.
+
+? The scholarship will be given to ______ submits the most original research proposal.
+a) whoever
+b) whomever
+c) whom
+d) who's
+!a
+= The pronoun is the subject of "submits," so "whoever."
+
+? It was not until the results were posted ______ Miguel realized he had passed.
+a) when
+b) then
+c) which
+d) that
+!d
+= The fixed pattern is "It was not until ... that."
+
+? Each of the volunteers ______ given a certificate and a shirt.
+a) were
+b) are
+c) was
+d) have been
+!c
+= "Each" is singular.
+
+? She speaks Japanese so ______ that people assume she grew up in Osaka.
+a) fluent
+b) fluently
+c) fluency
+d) more fluent
+!b
+= An adverb modifies the verb "speaks."
+
+? Had the engineers tested the bridge more carefully, the accident ______.
+a) would not have happened
+b) would not happen
+c) will not have happened
+d) did not happen
+!a
+= A past unreal condition ("Had ... tested") takes "would have" + past participle.
+
+? The jury ______ divided; some members wanted to acquit, while ______ wanted a retrial.
+a) was ... other
+b) were ... another
+c) was ... the other
+d) were ... others
+!d
+= The members act as individuals, so the plural "were"; "others" refers to some of them.
+
+? Not only ______ the exam, but she also topped it.
+a) she passed
+b) did she pass
+c) she did pass
+d) passed she
+!b
+= An opening "Not only" inverts the helping verb and subject.
+
+? The documents ______ on the table since Monday, and no one has touched them.
+a) have lain
+b) have laid
+c) lay
+d) have lied
+!a
+= Lie (to rest) has the past participle "lain."
+
+? This is the house ______ my grandfather was born.
+a) which
+b) whom
+c) where
+d) that's
+!c
+= "Where" introduces a place: he was born in the house.
+
+? The more you practice, ______ you will become.
+a) the most confident
+b) more confident
+c) most confident
+d) the more confident
+!d
+= The paired pattern is "The more ..., the more ...."
+
+? Ten kilometers ______ too far for the children to walk.
+a) are
+b) were
+c) is
+d) have been
+!c
+= A distance taken as one amount is singular.
+
+? He apologized ______ arriving late and promised that it would not happen again.
+a) about
+b) for
+c) of
+d) on
+!b
+= The idiom is "apologize for."
+
+? Mathematics, as well as physics, ______ taught by Mr. Santos this year.
+a) is
+b) are
+c) were
+d) have been
+!a
+= "As well as physics" does not change the subject, "Mathematics," which is singular.
+
+? If I ______ you, I would accept the offer before it expires.
+a) am
+b) was being
+c) had been
+d) were
+!d
+= A present unreal condition uses "were."
+
+? The committee could not agree ______ the date, so the meeting was postponed.
+a) with
+b) on
+c) to
+d) at
+!b
+= You agree on a matter (a date), and with a person.
+
+? Only after the storm had passed ______ to leave the shelter.
+a) were we allowed
+b) we were allowed
+c) we allowed
+d) allowed we were
+!a
+= An opening "Only after ..." clause inverts the helping verb and subject.
+
+? Ana is the ______ of the two sisters, but she is the most outspoken in the family.
+a) quietest
+b) more quiet than
+c) quieter
+d) most quiet
+!c
+= Comparing two people takes the comparative "quieter."
+
+? Hardly anyone ______ the answer, so the teacher explained it again.
+a) know
+b) have known
+c) knowing
+d) knew
+!d
+= "Anyone" is singular, and the sentence is in the past.
+
+? The report ______ by the time the director arrives tomorrow morning.
+a) will finish
+b) will have been finished
+c) has finished
+d) is finishing
+!b
+= An action completed before a future moment, done to the report, takes the future perfect passive.
+
+# II. Sentence completion: clauses and transitions
+? ______; consequently, the flights to Cebu were cancelled.
+a) The airport has a new terminal
+b) Many tourists visit Cebu in summer
+c) A typhoon signal was raised over the Visayas
+d) The airline lowered its fares
+!c
+= "Consequently" needs a cause; only the typhoon signal explains the cancellations.
+
+? The museum is usually crowded on weekends; ______.
+a) therefore, we decided to visit on a Tuesday
+b) however, we decided to visit on a Tuesday
+c) similarly, we decided visiting on a Tuesday
+d) nevertheless, we had decided to visit on a Tuesday
+!a
+= Visiting on a weekday is a result of the crowds, so "therefore."
+
+? ______, the team kept practicing in the rain.
+a) Despite of the coach telling them to go home
+b) Even the coach had told them to go home
+c) Though the coach tells them going home
+d) Although the coach had told them to go home
+!d
+= Only this clause is grammatical and fits the contrast.
+
+? ______; otherwise, the plants would not have survived the dry season.
+a) We forgot to water the garden
+b) Someone must have watered the garden regularly
+c) The garden is far from the house
+d) Plants need sunlight to grow
+!b
+= "Otherwise" means "if not": if no one had watered them, they would have died.
+
+? The new phone is lighter than the old model; ______.
+a) moreover, its battery lasts twice as long
+b) in contrast, its battery lasts twice as long
+c) moreover, its battery last twice as long
+d) instead, it's battery lasts twice as long
+!a
+= A second advantage is added with "moreover," and "battery lasts" agrees.
+
+? ______; nevertheless, thousands of fans lined up for tickets.
+a) The concert was praised by every critic
+b) The band is popular among teenagers
+c) The ticket prices had tripled since last year
+d) The venue has many seats
+!c
+= "Nevertheless" introduces something surprising; tripled prices make the long lines surprising.
+
+? It is generally true that the more a country invests in education, ______.
+a) more prosperous does it become
+b) it becomes the more prosperous
+c) the most prosperous it becomes
+d) the more prosperous it becomes
+!d
+= The paired pattern is "the more ..., the more prosperous it becomes."
+
+? ______. For this reason, the town built a seawall along the coast.
+a) Storm surges have flooded the town several times
+b) The town is famous for its seafood
+c) Many tourists swim along the coast
+d) The coast was beautiful at sunset
+!a
+= "For this reason" needs a cause for building a seawall.
+
+? Jun dislikes crowds; ______.
+a) however, he did his shopping late at night when the mall was nearly empty
+b) in addition, he shops late at night when the mall is nearly empty
+c) thus he did his shopping late at night, when the mall were nearly empty
+d) therefore, he did his shopping late at night when the mall was nearly empty
+!d
+= Shopping when it is empty is a result of disliking crowds, and the sentence is grammatical.
+
+? ______, the scientists repeated the experiment three times.
+a) For making sure the results were reliable
+b) Making sure the results are reliable
+c) To make sure the results were reliable
+d) In order for sure the results were reliable
+!c
+= The infinitive "To make sure" expresses purpose correctly.
+
+? The bridge was closed for repairs; ______.
+a) as a result, commuters have to took a longer route
+b) as a result, commuters had to take a longer route
+c) for example, commuters had to take a longer route
+d) on the contrary, commuters had to take a longer route
+!b
+= The longer route is a result of the closure.
+
+? ______ should take the blame; the accident was caused by faulty brakes.
+a) Neither the driver nor the passenger
+b) Neither the driver or the passenger
+c) Either the driver nor the passenger
+d) Not the driver and the passenger
+!a
+= The correct pair is "neither ... nor."
+
+? Rice is the staple food of most Filipinos; ______.
+a) similarly, potatoes is a staple in many parts of Europe
+b) however, potatoes are a staple in many parts of Europe
+c) therefore, potatoes are a staple in many parts of Europe
+d) similarly, potatoes are a staple in many parts of Europe
+!d
+= The sentences make a parallel comparison, so "similarly," and "potatoes are" agrees.
+
+? ______; however, it will not open to the public until June.
+a) A new science museum is being plan in the city
+b) The new science museum is almost finished
+c) The new science museum will be build next year
+d) The city have finished the new science museum
+!b
+= Only this choice is grammatical and fits the contrast with "not until June."
+
+? I thought everything had been explained in the manual; ______.
+a) otherwise, I will prepare extra notes for the trainees
+b) therefore, I would have prepared extra notes for the trainees
+c) otherwise, I would have prepared extra notes for the trainees
+d) otherwise, I had prepared extra notes for the trainees
+!c
+= "Otherwise" introduces what would have happened if the belief were false: "would have prepared."
+
+? Jennifer bought ______ for her mother's birthday.
+a) a beautiful small round Chinese porcelain vase
+b) a small beautiful Chinese round porcelain vase
+c) a Chinese beautiful round small porcelain vase
+d) a porcelain small round beautiful Chinese vase
+!a
+= Adjectives go in the order opinion, size, shape, origin, material.
+
+? ______. Moreover, it allows students to review the lessons at their own pace.
+a) Online learning reached students in remote areas at relatively lower cost
+b) Students in remote area is reached by online learning cheaply
+c) Learning online, students in remote areas reaching at low cost
+d) Online learning reaches students in remote areas at a relatively low cost
+!d
+= "Moreover" adds a second advantage, and only this first sentence is grammatical.
+
+? The typhoon destroyed most of the crops; ______.
+a) as a result, the price of vegetables have risen sharply
+b) as a result, the price of vegetables rose sharply
+c) nevertheless, the price of vegetables rose sharply
+d) for instance, the price of vegetables rose sharply
+!b
+= Higher prices are a result of the crop loss, and "price ... rose" agrees.
+
+? Many students stayed up all night to study; ______, most of them felt sleepy during the exam.
+a) nevertheless
+b) on the other hand
+c) consequently
+d) for example
+!c
+= Feeling sleepy is a result of staying up all night.
+
+? ______, the students were allowed to go home early.
+a) Because of the teachers had a meeting in the afternoon
+b) Due to the teachers had a meeting in the afternoon
+c) Since of the teachers' meeting in the afternoon
+d) Because the teachers had a meeting in the afternoon
+!d
+= "Because" introduces a full clause; "because of" and "due to" need a noun phrase.
+
+# III. Cloze passages
+@passage P-M4-eagle Passage: The Philippine eagle
+> Choose the word or phrase that best fills each numbered blank.
+The Philippine eagle is one of the largest and most powerful eagles in the world. Found only in the forests of Luzon, Samar, Leyte and Mindanao, it was declared the national bird in 1995, a title __(46)__ it shares with no other species. An adult can measure about a meter from head to tail, and its wings __(47)__ nearly two meters.
+Unlike many birds of prey, the Philippine eagle does not hunt in open country. It hunts __(48)__ the forest canopy, gliding silently between trees in search of flying lemurs, civets and monkeys. __(49)__ its old name, the "monkey-eating eagle," monkeys make up only part of its diet.
+A pair of eagles raises a single chick every two years, and both parents __(50)__ in feeding and protecting it. Because of this slow rate of reproduction, every bird that __(51)__ lost is a serious blow to the population.
+Today, fewer than five hundred pairs are believed to survive in the wild. The greatest threat is the loss of forest, __(52)__ by logging, mining and the clearing of land for farms. Hunting, __(53)__ illegal, also continues in some areas.
+Conservation groups have responded in several ways. The Philippine Eagle Foundation in Davao breeds eagles in captivity and has __(54)__ released some of them into protected forests. It also works with indigenous communities, many of __(55)__ regard the eagle as sacred, to guard nesting sites.
+__(56)__, the survival of the species depends less on breeding programs than on protecting the forests themselves. An eagle needs a territory of thousands of hectares; without it, even a healthy bird is unlikely __(57)__.
+Scientists who study the eagle __(58)__ that saving it means saving an entire ecosystem. If the eagle disappears, the forest __(59)__ lost its top predator, and the balance of life beneath the canopy may be __(60)__ upset.
+@endpassage
+
+? (46)
+a) that
+b) what
+c) whom
+d) whose
+!a
+= "That" introduces the clause describing "a title."
+
+? (47)
+a) spans
+b) span
+c) spanning
+d) is spanning
+!b
+= The subject "its wings" is plural, so "span."
+
+? (48)
+a) beneath
+b) along
+c) across
+d) within
+!d
+= It hunts inside the forest canopy, gliding between trees.
+
+? (49)
+a) Because of
+b) According to
+c) Despite
+d) Due to
+!c
+= The name suggests monkeys are its main food, but they are only part of its diet: a contrast.
+
+? (50)
+a) share
+b) shares
+c) sharing
+d) shared
+!a
+= "Both parents" is plural and the passage is in the present tense.
+
+? (51)
+a) are
+b) were
+c) is
+d) be
+!c
+= "Every bird" is singular: "every bird that is lost."
+
+? (52)
+a) causing
+b) caused
+c) which causes
+d) to cause
+!b
+= The forest loss is caused by logging; the past participle describes it.
+
+? (53)
+a) because
+b) since
+c) unless
+d) although
+!d
+= Hunting continues even though it is illegal: "although illegal."
+
+? (54)
+a) yet
+b) still
+c) successfully
+d) rarely
+!c
+= The positive context (responding to the threat) calls for "successfully."
+
+? (55)
+a) them
+b) which
+c) who
+d) whom
+!d
+= After the preposition "of," the pronoun for people is "whom."
+
+? (56)
+a) For example
+b) Ultimately
+c) Similarly
+d) In addition
+!b
+= The sentence states the overall conclusion, so "Ultimately."
+
+? (57)
+a) to survive
+b) surviving
+c) survive
+d) survived
+!a
+= "Unlikely" is followed by an infinitive: "unlikely to survive."
+
+? (58)
+a) argues
+b) argue
+c) arguing
+d) has argued
+!b
+= The subject "Scientists" is plural.
+
+? (59)
+a) will have
+b) would
+c) had
+d) has
+!a
+= A result that will be complete in the future takes "will have lost."
+
+? (60)
+a) serious
+b) seriousness
+c) more serious
+d) seriously
+!d
+= An adverb modifies the verb "upset."
+
+@passage P-M4-sleep Passage: Why we sleep
+> Choose the word or phrase that best fills each numbered blank.
+For centuries, sleep was thought of as a kind of switching off, a time when the brain simply rested. Over the past few decades, __(61)__, researchers have discovered that the sleeping brain is remarkably busy.
+During deep sleep, the brain __(62)__ the memories of the day, moving important information into long-term storage. Students who sleep well after studying tend to remember more than __(63)__ who stay up all night.
+Sleep also appears to clean the brain. A system of channels opens during sleep and flushes out waste products that build up __(64)__ the day. Some scientists suspect that poor sleep over many years may raise the risk of diseases __(65)__ affect memory.
+Teenagers face a special problem. Their body clocks shift later during adolescence, so they naturally feel sleepy later at night. __(66)__, most schools start early in the morning, leaving many students short of sleep.
+The effects are not __(67)__. Tired students find it harder to concentrate, are more irritable, and are more likely to have accidents. Some schools that moved their starting time later __(68)__ improvements in both attendance and grades.
+The lesson is simple, though not always easy to follow: sleep is not wasted time. It is __(69)__ the brain does some of its most important work, and no amount of coffee can fully __(70)__ for it.
+@endpassage
+
+? (61)
+a) therefore
+b) for instance
+c) however
+d) moreover
+!c
+= The new finding contrasts with the old belief.
+
+? (62)
+a) sorts
+b) sort
+c) sorting
+d) have sorted
+!a
+= "The brain" is singular and the passage is in the present tense.
+
+? (63)
+a) them
+b) those
+c) these
+d) they
+!b
+= "Those who stay up" refers back to students in general.
+
+? (64)
+a) while
+b) along
+c) during
+d) since
+!c
+= "During" is a preposition used before a noun phrase ("the day").
+
+? (65)
+a) who
+b) whom
+c) what
+d) that
+!d
+= "That" introduces a clause describing "diseases."
+
+? (66)
+a) As a result
+b) Similarly
+c) Unfortunately
+d) For example
+!c
+= Early school times are bad news for teenagers whose clocks run late.
+
+? (67)
+a) trivial
+b) serious
+c) harmful
+d) real
+!a
+= The list of harmful effects shows the effects are not trivial.
+
+? (68)
+a) reports
+b) has reported
+c) reporting
+d) have reported
+!d
+= "Some schools" is plural, and the results continue to the present.
+
+? (69)
+a) why
+b) when
+c) how
+d) which
+!b
+= Sleep is the time when the brain does its work.
+
+? (70)
+a) replace
+b) compensate
+c) substitute
+d) make
+!b
+= "Compensate for" is the idiom; "replace" and "substitute" would not take "for it" here, and "make" needs "make up for."
+
+# IV. Error identification
+?e Since the new airport opened, the number of tourists who {A|visit} {B|the} island {C|have increased}.
+!C
+= "The number" is singular, so "has increased."
+
+?e Each of the contestants {A|were asked} to submit {B|a} portfolio {C|before} noon.
+!A
+= "Each" is singular, so "was asked."
+
+?e {A|Frankly}, the new schedule is {B|hardly} an improvement, {C|between you and I}.
+!C
+= "Between" is a preposition, so it takes "me."
+
+?e The committee {A|has finally reached} {B|its} decision {C|after} two months of debate.
+!D
+= "The committee" acting as one body takes "has" and "its." No error.
+
+?e Walking along the shore, {A|a strange shell} {B|caught} my eye, so I {C|picked} it up.
+!A
+= The shell was not walking; the opening phrase must describe "I."
+
+?e The doctor advised him {A|to eat} less salt, {B|exercising} regularly, and {C|to get} more sleep.
+!B
+= Items in a series should be parallel: "to exercise."
+
+?e If she {A|would have} listened to her coach, she {B|might have} {C|won} the final.
+!A
+= A past condition takes "had listened," not "would have listened."
+
+?e My grandmother, {A|whom} everyone says {B|is} the best cook in town, {C|makes} her own noodles.
+!A
+= The pronoun is the subject of "is," so "who" (everyone says she is).
+
+?e The price of the new phones {A|is} {B|higher} than {C|those} of last year's models.
+!C
+= The comparison is with one price, so "that of last year's models."
+
+?e Neither the teachers nor the principal {A|were} {B|informed} about the {C|surprise} inspection.
+!A
+= With "neither ... nor," the verb agrees with the nearer subject, "principal": "was."
+
+?e She {A|has lived} in Tokyo for five years {B|before} she {C|moved} to Manila.
+!A
+= The action ended before another past action, so "had lived."
+
+?e The {A|amount} of students who joined the outreach program {B|exceeded} the {C|organizers'} expectations.
+!A
+= Students can be counted, so "number," not "amount."
+
+?e He is one of those people who {A|always} {B|complains} about the weather {C|no matter} the season.
+!B
+= "Who" refers to "people" (plural), so "complain."
+
+?e The athletes {A|trained} hard, ate {B|careful}, and {C|slept} at least eight hours a night.
+!B
+= An adverb modifies "ate": "carefully."
+
+?e The scissors on the table {A|are} {B|mine}, {C|so} please leave them there.
+!D
+= "Scissors" is plural. No error.
+
+?e Mario {A|felt} {B|badly} about missing his sister's graduation {C|because of} the storm.
+!B
+= "Felt" is a linking verb, so it takes the adjective "bad."
+
+?e The reason he failed the exam {A|is} {B|because} he did not {C|review}.
+!B
+= The correct pattern is "The reason ... is that."
+
+?e The flowers in the garden {A|smell} {B|sweetly} {C|after} the rain.
+!B
+= "Smell" is a linking verb here, so it takes the adjective "sweet."
+
+?e Neither of the answers {A|is} {B|correct}, {C|so} we must solve the problem again.
+!D
+= "Neither" is singular, so "is" is right. No error.
+
+?e Having finished {A|her} homework, the television {B|was turned on} by Lisa {C|after} dinner.
+!B
+= The opening phrase must describe Lisa: "Lisa turned on the television."
+
+?e The lecture was so {A|boring} that {B|several} students fell {C|asleep}.
+!D
+= No error.
+
+?e After the long hike, the children {A|were} so tired that they {B|immediately} {C|laid} down on the grass.
+!C
+= To rest is "lie," whose past tense is "lay."
+
+?e Of all the candidates, she is {A|clearly} {B|qualified} for the position, being {C|the more} experienced.
+!C
+= Comparing more than two takes the superlative "the most experienced."
+
+?e Every one of the windows {A|were} {B|shattered} by the {C|explosion}.
+!A
+= "Every one" is singular, so "was."
+
+?e The professor {A|along with} his students {B|are} attending the conference {C|in} Singapore.
+!B
+= "Along with his students" does not change the subject, "professor": "is attending."
+
+?e I {A|could of} finished the report on time {B|if} the printer {C|had worked}.
+!A
+= "Could of" is a mishearing of "could have."
+
+?e The ancient city, {A|which} was buried by a volcano, {B|was rediscovered} {C|in} the eighteenth century.
+!D
+= No error.
+
+?e Whoever {A|borrowed} my calculator should return {B|it} to {C|myself} by Friday.
+!C
+= "Myself" needs an antecedent in the sentence; use "me."
+
+?e Hardly {A|had} the bell rung {B|than} the students {C|rushed} to the canteen.
+!B
+= The correct pair is "hardly ... when."
+
+?e Although {A|it was} raining hard, {B|but} the game {C|continued} as planned.
+!B
+= "Although" and "but" should not both be used; drop "but."
+
+# ===================== Section 2: Mathematics proficiency =====================
+@section math | Mathematics proficiency | 2700
+? Simplify: 3/4 + 5/6 − 1/3
+a) 5/4
+b) 7/6
+c) 13/12
+d) 3/2
+!a
+= 9/12 + 10/12 − 4/12 = 15/12 = 5/4.
+
+? What is 15% of 240 increased by 20%?
+a) 36
+b) 40.2
+c) 43.2
+d) 45
+!c
+= 15% of 240 = 36, and 36 × 1.2 = 43.2.
+
+? Evaluate: −3² + (−2)³ − |−5|
+a) 4
+b) −22
+c) −8
+d) −12
+!b
+= −9 + (−8) − 5 = −22.
+
+? Which is the largest?
+a) 0.6
+b) 5/8
+c) 0.65
+d) 2/3
+!d
+= 2/3 ≈ 0.667, larger than 0.65, 0.625 and 0.6.
+
+? Simplify: (2x³y²)(−3xy⁴)
+a) −6x⁴y⁶
+b) −6x³y⁸
+c) −x⁴y⁶
+d) 6x⁴y⁶
+!a
+= Multiply the numbers and add the exponents: −6x⁴y⁶.
+
+? Factor completely: 2x² − 18
+a) 2(x − 3)²
+b) 2(x − 3)(x + 3)
+c) (2x − 6)(x + 3)
+d) 2(x² − 9)
+!b
+= 2(x² − 9) = 2(x − 3)(x + 3).
+
+? Solve for x: 5(x − 2) = 3x + 4
+a) 3
+b) 5
+c) −3
+d) 7
+!d
+= 5x − 10 = 3x + 4, so 2x = 14 and x = 7.
+
+? If 3x − 2y = 12 and x + y = 9, what is x?
+a) 5
+b) 4
+c) 6
+d) 3
+!c
+= From x + y = 9, y = 9 − x. Then 3x − 18 + 2x = 12, so x = 6.
+
+? What are the roots of x² − 5x − 14 = 0?
+a) 7 and −2
+b) −7 and 2
+c) 14 and −1
+d) 5 and −14
+!a
+= (x − 7)(x + 2) = 0.
+
+? Simplify: (x² − 9)/(x² + x − 6)
+a) (x − 3)/(x − 2)
+b) (x + 3)/(x − 2)
+c) (x − 3)/(x + 2)
+d) 1
+!a
+= (x − 3)(x + 3) / [(x + 3)(x − 2)] = (x − 3)/(x − 2).
+
+? What is the slope of the line 4x + 2y = 10?
+a) 2
+b) −2
+c) 1/2
+d) −1/2
+!b
+= 2y = −4x + 10, so y = −2x + 5.
+
+? What is the distance between (−2, 3) and (4, −5)?
+a) 8
+b) 14
+c) 10
+d) √28
+!c
+= √(6² + 8²) = √100 = 10.
+
+? What is the midpoint of the segment joining (3, −4) and (−7, 10)?
+a) (−2, 3)
+b) (5, −7)
+c) (−4, 6)
+d) (2, −3)
+!a
+= ((3 − 7)/2, (−4 + 10)/2) = (−2, 3).
+
+? Simplify: √50 + √18 − √8
+a) 8√2
+b) √60
+c) 4√2
+d) 6√2
+!d
+= 5√2 + 3√2 − 2√2 = 6√2.
+
+? Simplify: (a⁻²b³)⁻²
+a) a⁻⁴b⁻⁶
+b) b⁶/a⁴
+c) a⁴b⁶
+d) a⁴/b⁶
+!d
+= (a⁻²)⁻² = a⁴ and (b³)⁻² = b⁻⁶, giving a⁴/b⁶.
+
+? If f(x) = 2x² − 3x + 1, what is f(−2)?
+a) 3
+b) 15
+c) −1
+d) 11
+!b
+= 2(4) − 3(−2) + 1 = 8 + 6 + 1 = 15.
+
+? Solve: |2x − 3| = 7
+a) x = 5 only
+b) x = 2 or x = −5
+c) x = 5 or x = −2
+d) x = −2 only
+!c
+= 2x − 3 = 7 gives x = 5; 2x − 3 = −7 gives x = −2.
+
+? Solve: 3 − 2x > 11
+a) x > −4
+b) x < −4
+c) x > 4
+d) x < 4
+!b
+= −2x > 8; dividing by a negative number flips the sign: x < −4.
+
+? What is the sum of the interior angles of a hexagon?
+a) 540°
+b) 900°
+c) 1,080°
+d) 720°
+!d
+= (6 − 2) × 180° = 720°.
+
+? Two angles are supplementary, and one is 40° more than the other. What is the larger angle?
+a) 70°
+b) 100°
+c) 110°
+d) 140°
+!c
+= x + (x + 40) = 180 gives x = 70; the larger angle is 110°.
+
+? A circle has a circumference of 18π cm. What is its area?
+a) 81π cm²
+b) 36π cm²
+c) 324π cm²
+d) 18π cm²
+!a
+= 2πr = 18π gives r = 9, so the area is 81π.
+
+? A rectangle has a perimeter of 46 cm and a length of 15 cm. What is its area?
+a) 138 cm²
+b) 690 cm²
+c) 120 cm²
+d) 240 cm²
+!c
+= 2(15 + w) = 46 gives w = 8, so the area is 120.
+
+? What is the volume of a sphere with a radius of 3 cm?
+a) 12π cm³
+b) 27π cm³
+c) 108π cm³
+d) 36π cm³
+!d
+= (4/3)π(27) = 36π.
+
+? A right triangle has legs of 9 and 12. What is the length of the hypotenuse?
+a) 21
+b) 15
+c) 13
+d) √63
+!b
+= √(81 + 144) = √225 = 15.
+
+? In a 30-60-90 triangle, the shorter leg is 5. What is the hypotenuse?
+a) 10
+b) 5√3
+c) 5√2
+d) 15
+!a
+= The hypotenuse is twice the shorter leg.
+
+? sin 30° + cos 60° = ?
+a) √3
+b) 1/2
+c) 1
+d) √3/2
+!c
+= 1/2 + 1/2 = 1.
+
+? If tan θ = 5/12 and θ is acute, what is sin θ?
+a) 12/13
+b) 5/12
+c) 13/5
+d) 5/13
+!d
+= The hypotenuse is 13, so sin θ = 5/13.
+
+? What is the mean of 12, 15, 18, 21 and 24?
+a) 17
+b) 18
+c) 19
+d) 90
+!b
+= 90 ÷ 5 = 18.
+
+? What is the median of 7, 3, 9, 4, 12, 10?
+a) 8
+b) 7
+c) 9
+d) 7.5
+!a
+= In order: 3, 4, 7, 9, 10, 12. The median is (7 + 9)/2 = 8.
+
+? A bag has 4 red, 5 blue and 6 green marbles. One marble is drawn at random. What is the probability that it is not green?
+a) 2/5
+b) 3/5
+c) 1/3
+d) 4/15
+!b
+= 9 of the 15 marbles are not green: 9/15 = 3/5.
+
+? How many ways can 5 people line up in a row?
+a) 25
+b) 60
+c) 120
+d) 24
+!c
+= 5! = 120.
+
+? What is the 10th term of the arithmetic sequence 4, 7, 10, 13, …?
+a) 34
+b) 28
+c) 40
+d) 31
+!d
+= 4 + 9 × 3 = 31.
+
+? What is the sum of the first 20 positive even integers?
+a) 420
+b) 400
+c) 410
+d) 210
+!a
+= 2 + 4 + … + 40 = 20 × 21 = 420.
+
+? What is the next term in the geometric sequence 3, −6, 12, −24, …?
+a) −48
+b) 36
+c) −36
+d) 48
+!d
+= Each term is multiplied by −2.
+
+? log₂ 32 + log₃ 9 = ?
+a) 6
+b) 8
+c) 7
+d) 5
+!c
+= 5 + 2 = 7.
+
+? Solve for x: 3ˣ⁺¹ = 81
+a) 4
+b) 3
+c) 2
+d) 27
+!b
+= 81 = 3⁴, so x + 1 = 4.
+
+? What is the remainder when x³ − 2x² + 4 is divided by x − 3?
+a) 13
+b) 9
+c) 4
+d) 31
+!a
+= By the remainder theorem: 27 − 18 + 4 = 13.
+
+? If x + 1/x = 5, what is x² + 1/x²?
+a) 25
+b) 27
+c) 23
+d) 24
+!c
+= (x + 1/x)² = x² + 2 + 1/x², so 25 − 2 = 23.
+
+? The ratio of boys to girls in a class is 3 : 5. If there are 40 students, how many are girls?
+a) 15
+b) 24
+c) 20
+d) 25
+!d
+= 40 × 5/8 = 25.
+
+? A shirt is sold for ₱720 after a 20% discount. What was the original price?
+a) ₱864
+b) ₱900
+c) ₱880
+d) ₱1,000
+!b
+= 0.8x = 720 gives x = 900.
+
+? ₱20,000 is deposited at 5% simple interest per year. How much interest is earned in 3 years?
+a) ₱3,000
+b) ₱3,152.50
+c) ₱1,000
+d) ₱2,500
+!a
+= 20,000 × 0.05 × 3 = 3,000.
+
+? A car travels 240 km in 3 hours. At the same speed, how far will it travel in 5 hours?
+a) 360 km
+b) 420 km
+c) 480 km
+d) 400 km
+!d
+= Speed = 80 km/h; 80 × 5 = 400 km.
+
+? If y varies directly as x, and y = 18 when x = 4, what is y when x = 10?
+a) 40
+b) 45
+c) 72
+d) 36
+!b
+= k = 18/4 = 4.5, so y = 45.
+
+? Which is the equation of a circle with center (2, −3) and radius 4?
+a) (x − 2)² + (y + 3)² = 16
+b) (x + 2)² + (y − 3)² = 16
+c) (x − 2)² + (y + 3)² = 4
+d) (x − 2)² + (y − 3)² = 16
+!a
+= (x − h)² + (y − k)² = r² with h = 2, k = −3, r = 4.
+
+? What is the vertex of the parabola y = x² − 6x + 5?
+a) (3, −4)
+b) (−3, 32)
+c) (3, 4)
+d) (6, 5)
+!a
+= x = 6/2 = 3, and y = 9 − 18 + 5 = −4.
+
+? For which value of x is (x + 2)/(x² − 9) undefined?
+a) −2
+b) 0
+c) 3
+d) 9
+!c
+= The denominator x² − 9 is zero at x = 3 or x = −3.
+
+? If 2ˣ = 5, what is 2²ˣ⁺¹?
+a) 25
+b) 26
+c) 11
+d) 50
+!d
+= 2²ˣ⁺¹ = 2 × (2ˣ)² = 2 × 25 = 50.
+
+? The length of a rectangle is 3 more than twice its width, and its area is 65 m². What is its width?
+a) 13 m
+b) 6.5 m
+c) 5 m
+d) 10 m
+!c
+= w(2w + 3) = 65 gives 2w² + 3w − 65 = 0, so (2w + 13)(w − 5) = 0 and w = 5.
+
+? A ladder 13 m long leans against a wall with its foot 5 m from the wall. How high up the wall does it reach?
+a) 8 m
+b) 12 m
+c) 18 m
+d) √194 m
+!b
+= √(169 − 25) = √144 = 12.
+
+? Each interior angle of a regular polygon is 150°. How many sides does it have?
+a) 10
+b) 15
+c) 12
+d) 8
+!c
+= Each exterior angle is 30°, and 360 ÷ 30 = 12.
+
+? The diagonal of a square is 8√2 cm. What is its area?
+a) 128 cm²
+b) 64 cm²
+c) 32 cm²
+d) 16 cm²
+!b
+= The side is 8, so the area is 64.
+
+? A cylinder has a radius of 4 cm and a height of 10 cm. What is its volume?
+a) 80π cm³
+b) 40π cm³
+c) 400π cm³
+d) 160π cm³
+!d
+= π(16)(10) = 160π.
+
+? If the sides of a cube are doubled, its volume is multiplied by ______.
+a) 8
+b) 2
+c) 4
+d) 6
+!a
+= Volume grows by 2³ = 8.
+
+? What is the range of the data set 14, 9, 22, 17, 5, 30?
+a) 21
+b) 16
+c) 25
+d) 30
+!c
+= 30 − 5 = 25.
+
+? Two dice are rolled. What is the probability that both show the same number?
+a) 1/36
+b) 1/6
+c) 1/12
+d) 1/3
+!b
+= 6 of the 36 outcomes are doubles.
+
+? How many diagonals does an octagon have?
+a) 16
+b) 28
+c) 24
+d) 20
+!d
+= n(n − 3)/2 = 8 × 5/2 = 20.
+
+? What is the value of i³ + i² + i + 1, if i² = −1?
+a) 0
+b) 4
+c) 2i
+d) −2
+!a
+= −i − 1 + i + 1 = 0.
+
+? If the average of x, x + 4 and x + 8 is 15, what is x?
+a) 15
+b) 9
+c) 7
+d) 11
+!d
+= (3x + 12)/3 = 15 gives x + 4 = 15, so x = 11.
+
+? A number increased by 30% gives 91. What is the number?
+a) 61
+b) 63.7
+c) 70
+d) 65
+!c
+= 1.3x = 91 gives x = 70.
+
+? What is cos² 25° + sin² 25°?
+a) 0
+b) 1
+c) 2
+d) cos 50°
+!b
+= sin²θ + cos²θ = 1 for any angle.
+
+# ===================== Section 3: Abstract reasoning =====================
+@section abstract | Abstract reasoning | 900
+@gen A 30 5204
+
+# ===================== Section 4: Reading comprehension =====================
+@section reading | Reading comprehension | 1800
+@passage P-M4-r1 Passage 1: How Habits Form
+[1] Most of what we do in a day is not decided at all. We brush our teeth, check our phones and take the same route to school without thinking. Researchers estimate that close to half of our daily actions are habits: behaviors repeated so often in the same setting that they run almost automatically.
+[2] A habit forms through a simple loop. First comes a cue, such as the sound of a notification or the sight of a bag of chips on the table. Then comes the routine, the action itself. Finally comes the reward, a small pleasure that tells the brain the loop is worth remembering. Repeat the loop enough times, and the cue alone begins to trigger the routine.
+[3] This is why willpower is a poor tool for changing behavior. A person who tries to resist a habit by force must win the same battle every day, and sooner or later, tired or stressed, they lose. People who succeed tend to change their surroundings instead. They keep the phone in another room while studying, or put fruit, not chips, on the table. By removing the cue, they avoid the battle altogether.
+[4] The same loop can be used to build good habits. A student who wants to read more might place a book on her pillow each morning, so that the cue greets her at night, and allow herself a cup of tea as the reward. At first the routine takes effort. After a few weeks, it may take none.
+@endpassage
+
+? What is the main idea of the passage?
+a) Habits run through a cue, routine and reward, and changing the cue works better than relying on willpower.
+b) Willpower is the most important quality a student can develop.
+c) Most habits are harmful and should be broken.
+d) Phones are the main cause of bad habits among students.
+!a
+= The passage explains the habit loop and argues that changing one's surroundings beats willpower.
+
+? As used in paragraph 2, the word "trigger" most nearly means ______.
+a) prevent
+b) weaken
+c) explain
+d) set off
+!d
+= The cue alone begins to set off the routine.
+
+? Why, according to the author, does willpower often fail?
+a) Most people are born without willpower.
+b) Willpower works only for good habits.
+c) A person must resist the habit again every day and eventually gives in.
+d) Rewards make willpower stronger.
+!c
+= Paragraph 3 says one must win the same battle daily and, tired or stressed, eventually loses.
+
+? Why does the author mention putting fruit instead of chips on the table?
+a) To recommend a healthy diet
+b) To give an example of changing one's surroundings to remove a cue
+c) To show that rewards should be healthy
+d) To prove that habits cannot be changed
+!b
+= It illustrates removing the cue rather than fighting the habit.
+
+? In the student's reading plan in paragraph 4, what serves as the cue?
+a) The book placed on her pillow
+b) The cup of tea
+c) The act of reading
+d) Her wish to read more
+!a
+= The book greets her at night and prompts the routine; the tea is the reward.
+
+? Which statement would the author most likely agree with?
+a) Habits are formed only in childhood.
+b) Rewards play no part in forming habits.
+c) Changing one's surroundings rarely helps.
+d) Good habits become easier the longer they are practiced.
+!d
+= The routine "takes effort" at first, and "after a few weeks, it may take none."
+
+@passage P-M4-r2 Passage 2: "Hope" is the thing with feathers, by Emily Dickinson (published 1891)
+| [1] "Hope" is the thing with feathers -
+| [2] That perches in the soul -
+| [3] And sings the tune without the words -
+| [4] And never stops - at all -
+| [5] And sweetest - in the Gale - is heard -
+| [6] And sore must be the storm -
+| [7] That could abash the little Bird
+| [8] That kept so many warm -
+| [9] I've heard it in the chillest land -
+| [10] And on the strangest Sea -
+| [11] Yet - never - in Extremity,
+| [12] It asked a crumb - of me.
+@endpassage
+
+? To what does the poet compare hope?
+a) A song with words
+b) A storm
+c) A bird
+d) A warm coat
+!c
+= Hope is "the thing with feathers" that perches and sings.
+
+? What does line 5 suggest about hope?
+a) It disappears when life is hard.
+b) It is most comforting in times of trouble.
+c) It is louder than the wind.
+d) It is heard only by poets.
+!b
+= Hope sounds "sweetest" in the gale, that is, in hardship.
+
+? What does "abash the little Bird" (line 7) most nearly mean?
+a) Silence or discourage hope
+b) Feed the bird
+c) Teach the bird a new song
+d) Make the bird fly away to the sea
+!a
+= Only a very severe storm could silence or shame the bird, that is, defeat hope.
+
+? What do the last two lines say about hope?
+a) It eventually asks for something in exchange.
+b) It gives comfort without ever demanding anything in return.
+c) It is found only in cold countries.
+d) It must be fed to survive.
+!b
+= Even in extremity, it never "asked a crumb" of the speaker.
+
+? What is the overall tone of the poem?
+a) Bitter and angry
+b) Mocking and sarcastic
+c) Fearful and anxious
+d) Quietly confident and admiring
+!d
+= The speaker calmly praises hope's endurance and generosity.
+
+@passage P-M4-r3 Passage 3: When Reefs Turn White
+[1] Coral reefs cover less than one percent of the ocean floor, yet they shelter about a quarter of all marine species. The Philippines lies at the heart of the Coral Triangle, the region with the greatest variety of reef life on Earth.
+[2] A coral is not a plant but an animal, a colony of tiny creatures called polyps. Its bright colors come from algae that live inside its tissues. The partnership benefits both: the algae receive shelter, and in return they produce food for the coral through photosynthesis.
+[3] When the water becomes too warm, even by one or two degrees for several weeks, the partnership breaks down. The stressed coral expels the algae and turns white, a process called bleaching. A bleached coral is not yet dead. If temperatures return to normal quickly, the algae can return and the coral can recover. If the heat lasts too long, the coral starves.
+[4] Bleaching events were once rare. As ocean temperatures have risen, they have become more frequent and more widespread, leaving reefs less time to recover between them. Scientists warn that if the trend continues, many reefs may not survive the century.
+[5] There is still reason for hope. Reefs protected from overfishing and pollution recover from bleaching faster than damaged ones. Some coral species also appear more tolerant of heat, and researchers are studying whether they can be used to restore reefs. Local action cannot stop the ocean from warming, but it can give reefs a better chance to endure it.
+@endpassage
+
+? According to the passage, what gives corals their color?
+a) Minerals in seawater
+b) Sunlight reflecting off the sand
+c) Algae living in their tissues
+d) The polyps' skin
+!c
+= Paragraph 2 says the colors come from algae inside the coral's tissues.
+
+? The relationship between corals and algae is best described as ______.
+a) one in which each partner benefits
+b) one in which the algae harm the coral
+c) a competition for food
+d) one in which only the coral benefits
+!a
+= The algae get shelter, and the coral gets food.
+
+? Which statement about bleached coral is supported by the passage?
+a) It is already dead.
+b) It never regains its algae.
+c) It grows faster than healthy coral.
+d) It can recover if the water cools soon enough.
+!d
+= Paragraph 3 says a bleached coral is not yet dead and can recover if temperatures return to normal quickly.
+
+? Why are frequent bleaching events especially dangerous?
+a) They make the water colder.
+b) Reefs have less time to recover between them.
+c) They attract more fishing boats.
+d) They spread algae to other reefs.
+!b
+= Paragraph 4: more frequent events leave reefs less time to recover.
+
+? As used in paragraph 5, "endure" most nearly means ______.
+a) avoid
+b) cause
+c) survive
+d) measure
+!c
+= Local action can help reefs survive the warming.
+
+? What is the author's attitude in the last paragraph?
+a) Cautiously hopeful
+b) Completely hopeless
+c) Indifferent
+d) Angry at scientists
+!a
+= The author says there is "still reason for hope" while admitting local action cannot stop warming.
+
+@passage P-M4-r4 Passage 4: The Road Not Taken, by Robert Frost (1916)
+| [1] Two roads diverged in a yellow wood,
+| [2] And sorry I could not travel both
+| [3] And be one traveler, long I stood
+| [4] And looked down one as far as I could
+| [5] To where it bent in the undergrowth;
+| [6] Then took the other, as just as fair,
+| [7] And having perhaps the better claim,
+| [8] Because it was grassy and wanted wear;
+| [9] Though as for that the passing there
+| [10] Had worn them really about the same,
+| [11] And both that morning equally lay
+| [12] In leaves no step had trodden black.
+| [13] Oh, I kept the first for another day!
+| [14] Yet knowing how way leads on to way,
+| [15] I doubted if I should ever come back.
+| [16] I shall be telling this with a sigh
+| [17] Somewhere ages and ages hence:
+| [18] Two roads diverged in a wood, and I—
+| [19] I took the one less traveled by,
+| [20] And that has made all the difference.
+@endpassage
+
+? What do the two roads most likely represent?
+a) Two real places the speaker visited often
+b) Two friends
+c) Summer and winter
+d) Choices in life
+!d
+= The roads stand for a decision between two paths in life.
+
+? What do lines 9–12 reveal about the two roads?
+a) They were actually worn about the same.
+b) One was much more traveled than the other.
+c) Both were covered in snow.
+d) One led back to the speaker's home.
+!a
+= "The passing there / Had worn them really about the same."
+
+? What does line 14, "knowing how way leads on to way," suggest?
+a) All roads lead to the same place.
+b) The speaker plans to come back the next day.
+c) One choice leads to others, so it is hard to return to an earlier choice.
+d) The speaker is lost.
+!c
+= Each choice leads to further choices, so he doubts he will come back.
+
+? Why does the speaker expect to tell the story "with a sigh"?
+a) He is tired from walking.
+b) He will look back on the choice with mixed feelings.
+c) He regrets traveling alone.
+d) He will forget which road he took.
+!b
+= The sigh could be regret or satisfaction; it signals mixed feelings looking back.
+
+? Which statement best expresses the poem's theme?
+a) Always take the road that most people take.
+b) Walking in the woods is good for the mind.
+c) The choices we make shape our lives, even when the options seemed equal at the time.
+d) It is impossible to make a decision.
+!c
+= The roads were nearly the same, yet the choice "made all the difference."
+
+@passage P-M4-r5 Passage 5: from Of Studies, by Francis Bacon (1625)
+[1] Studies serve for delight, for ornament, and for ability. Their chief use for delight is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment and disposition of business.
+[2] Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider. Some books are to be tasted, others to be swallowed, and some few to be chewed and digested; that is, some books are to be read only in parts; others to be read, but not curiously; and some few to be read wholly, and with diligence and attention.
+[3] Reading maketh a full man; conference a ready man; and writing an exact man.
+@endpassage
+
+? According to Bacon, what should be the purpose of reading?
+a) To win arguments
+b) To believe everything in a book
+c) To have something to talk about
+d) To weigh and consider ideas
+!d
+= "Read not to contradict ... nor to believe ... nor to find talk ... but to weigh and consider."
+
+? What does Bacon mean by books that are "to be chewed and digested"?
+a) Books should be read while eating.
+b) A few books deserve careful and complete reading.
+c) Most books should be read quickly.
+d) Some books are not worth reading at all.
+!b
+= He explains these are read "wholly, and with diligence and attention."
+
+? In the last sentence, "conference" most nearly means ______.
+a) conversation or discussion
+b) a large meeting
+c) a reward
+d) a written report
+!a
+= Discussion makes a person "ready," quick to respond.
+
+? Which best describes how paragraph 2 is developed?
+a) A story from Bacon's childhood
+b) A comparison of books to food, followed by an explanation of it
+c) A list of famous authors
+d) An argument against reading
+!b
+= Bacon compares books to food, then explains what each kind means.
+
+@passage P-M4-r6 Passage 6: The Store on Mabini Street
+[1] For thirty years, my grandmother ran a sari-sari store from the front window of her house on Mabini Street. It sold everything in tiny portions: a single cigarette, a sachet of shampoo, three pieces of candy wrapped in a twist of paper. Customers rarely paid in full. Lola kept a notebook of debts, and I never once saw her cross out a name without the money in hand, nor refuse a child who came with only half the price of a pencil.
+[2] When a supermarket opened near the highway, everyone expected the store to close. It did not. The supermarket was cheaper, but it did not sell shampoo by the sachet, it did not know anyone's name, and it did not extend credit until payday.
+[3] "People don't come here for the goods," Lola told me once, counting coins into a tin. "They come because I know whose father is sick and whose son just passed the board exam." I was twelve and thought she was talking about business. Only years later did I understand she was talking about something else entirely.
+@endpassage
+
+? Why did the store survive after the supermarket opened?
+a) Its prices were lower than the supermarket's.
+b) It was closer to the highway.
+c) It sold goods the supermarket could not get.
+d) It offered small portions, credit and a personal relationship with customers.
+!d
+= Paragraph 2 lists sachets, knowing customers' names and credit until payday.
+
+? What does the detail about the notebook of debts suggest about Lola?
+a) She did not trust her customers.
+b) She was careless with her accounts.
+c) She was strict about money but also generous.
+d) She forgave every debt.
+!c
+= She never crossed out an unpaid name, yet never refused a child short of money.
+
+? What was Lola "talking about" in paragraph 3, as the narrator later understood?
+a) Community and care for her neighbors
+b) How to compete with supermarkets
+c) The price of goods
+d) Her own retirement
+!a
+= She meant that the store mattered because of the relationships it held, not the goods.
+
+? What is the narrator's point of view in the passage?
+a) A customer of the supermarket
+b) An adult looking back on childhood
+c) Lola herself
+d) A reporter interviewing the family
+!b
+= "I was twelve ... Only years later did I understand" shows an adult remembering.
+
+# ===================== Section 5: Vocabulary proficiency =====================
+@section english | Vocabulary proficiency | 600
+? The typhoon <u>ravaged</u> the coastal towns, leaving thousands homeless.
+a) devastated
+b) visited
+c) warned
+d) cleaned
+!a
+= To ravage is to destroy or devastate.
+
+? The senator chose to <u>relinquish</u> her post after the scandal.
+a) defend
+b) strengthen
+c) inherit
+d) give up
+!d
+= To relinquish is to give up.
+
+? The suspect gave an <u>evasive</u> answer when asked where he had been.
+a) honest
+b) avoiding a direct reply
+c) angry
+d) lengthy and detailed
+!b
+= Evasive means avoiding a direct answer.
+
+? Her <u>meticulous</u> notes helped the whole class pass the exam.
+a) short
+b) colorful
+c) extremely careful and precise
+d) secret
+!c
+= Meticulous means showing great attention to detail.
+
+? The old man was <u>adamant</u> that he would not sell his farm.
+a) firmly determined
+b) uncertain
+c) sad
+d) happy
+!a
+= Adamant means refusing to change one's mind.
+
+? The professor's <u>verbose</u> explanation confused more students than it helped.
+a) brief
+b) wordy
+c) loud
+d) clever
+!b
+= Verbose means using more words than needed.
+
+? Cheating on the exam was a <u>flagrant</u> violation of the school's rules.
+a) minor
+b) accidental
+c) obvious and shocking
+d) secret
+!c
+= Flagrant means glaringly obvious and offensive.
+
+? The <u>frugal</u> family saved enough money to send all four children to college.
+a) wealthy
+b) large
+c) generous
+d) thrifty
+!d
+= Frugal means careful with money.
+
+? The noise from the construction site was a constant <u>vexation</u> to the neighbors.
+a) annoyance
+b) delight
+c) surprise
+d) danger
+!a
+= A vexation is something that annoys.
+
+? The witness was asked to <u>corroborate</u> the victim's story.
+a) deny
+b) confirm
+c) retell
+d) question
+!b
+= To corroborate is to confirm with evidence.
+
+? The negotiators reached an <u>amicable</u> agreement after weeks of talks.
+a) costly
+b) secret
+c) friendly
+d) temporary
+!c
+= Amicable means friendly and peaceful.
+
+? His <u>candid</u> remarks about the company surprised the reporters.
+a) rude
+b) false
+c) funny
+d) frank
+!d
+= Candid means honest and open.
+
+? The medicine helped to <u>alleviate</u> the patient's pain.
+a) ease
+b) worsen
+c) cause
+d) hide
+!a
+= To alleviate is to make less severe.
+
+? The new rules were <u>ambiguous</u>, so the students did not know what was allowed.
+a) strict
+b) unfair
+c) unclear
+d) new
+!c
+= Ambiguous means open to more than one interpretation.
+
+? The young pianist showed a <u>prodigious</u> talent at the age of five.
+a) ordinary
+b) hidden
+c) lazy
+d) extraordinary
+!d
+= Prodigious means remarkably great.
+
+? The manager tried to <u>placate</u> the angry customers with free coffee.
+a) anger
+b) calm
+c) ignore
+d) charge
+!b
+= To placate is to make less angry.
+
+? The documents were kept in the archive for <u>posterity</u>.
+a) future generations
+b) safety
+c) the public
+d) the past
+!a
+= Posterity means all future generations.
+
+? The politician's speech was full of <u>platitudes</u> and offered no real solutions.
+a) jokes
+b) overused, empty remarks
+c) statistics
+d) promises
+!b
+= A platitude is a dull, overused remark.
+
+? The hikers were <u>famished</u> after walking for ten hours.
+a) lost
+b) frightened
+c) sunburned
+d) extremely hungry
+!d
+= Famished means very hungry.
+
+? The detective found a <u>discrepancy</u> between the two witnesses' accounts.
+a) agreement
+b) connection
+c) inconsistency
+d) mistake in spelling
+!c
+= A discrepancy is a difference that should not exist.
+
+? The <u>indigent</u> families received food packs from the barangay.
+a) poor
+b) large
+c) local
+d) grateful
+!a
+= Indigent means very poor.
+
+? The rumor <u>proliferated</u> on social media within hours.
+a) disappeared
+b) was denied
+c) was confirmed
+d) spread rapidly
+!d
+= To proliferate is to increase or spread quickly.
+
+? Her <u>tenacity</u> helped her finish the marathon despite an injured ankle.
+a) speed
+b) luck
+c) persistence
+d) training
+!c
+= Tenacity is the quality of holding on and not giving up.
+
+? The ruins are a <u>vestige</u> of an ancient civilization.
+a) copy
+b) trace
+c) cause
+d) enemy
+!b
+= A vestige is a trace of something that no longer exists.
+
+? Critics praised the film's <u>poignant</u> ending.
+a) deeply moving
+b) surprising
+c) violent
+d) funny
+!a
+= Poignant means touching the emotions deeply.
+
+# ===================== Section 6: Verbal analogy =====================
+@section english | Verbal analogy | 600
+? Pahiyas : Lucban :: Panagbenga : _____
+a) Baguio
+b) Vigan
+c) Iloilo
+d) Davao
+!a
+= The Pahiyas festival is held in Lucban; Panagbenga is Baguio's flower festival.
+
+? Zeus : thunder :: Poseidon : _____
+a) war
+b) sun
+c) sea
+d) harvest
+!c
+= Each Greek god is linked to his domain.
+
+? Mona Lisa : Leonardo da Vinci :: Guernica : _____
+a) Salvador Dalí
+b) Vincent van Gogh
+c) Claude Monet
+d) Pablo Picasso
+!d
+= Each painting is matched with its painter.
+
+? Thailand : Bangkok :: Vietnam : _____
+a) Ho Chi Minh City
+b) Hanoi
+c) Phnom Penh
+d) Vientiane
+!b
+= Each country is matched with its capital.
+
+? Japan : yen :: South Korea : _____
+a) won
+b) yuan
+c) ringgit
+d) baht
+!a
+= Each country is matched with its currency.
+
+? ornithology : birds :: herpetology : _____
+a) insects
+b) plants
+c) reptiles
+d) fish
+!c
+= Each science is matched with what it studies.
+
+? Noli Me Tángere : Rizal :: Florante at Laura : _____
+a) Bonifacio
+b) Jacinto
+c) Mabini
+d) Balagtas
+!d
+= Each work is matched with its author.
+
+? respiratory : lungs :: digestive : _____
+a) heart
+b) stomach
+c) kidneys
+d) brain
+!b
+= Each body system is matched with a main organ.
+
+? Moses : Exodus :: Noah : _____
+a) Genesis
+b) Leviticus
+c) Psalms
+d) Revelation
+!a
+= Moses's story is told in Exodus; Noah's is in Genesis.
+
+? violin : string :: trumpet : _____
+a) percussion
+b) brass
+c) woodwind
+d) keyboard
+!b
+= Each instrument is matched with its family.
+
+? Mabini : The Brains of the Revolution :: Emilio Jacinto : _____
+a) The Great Plebeian
+b) The Sublime Paralytic
+c) The Brains of the Katipunan
+d) The Father of the Revolution
+!c
+= Mabini is called the Brains of the Revolution; Jacinto, the Brains of the Katipunan.
+
+? meter : length :: kilogram : _____
+a) volume
+b) time
+c) force
+d) mass
+!d
+= Each SI unit is matched with what it measures.
+
+? Shakespeare : Hamlet :: Homer : _____
+a) The Iliad
+b) The Aeneid
+c) The Divine Comedy
+d) Beowulf
+!a
+= Each author is matched with a work.
+
+? Mercury : smallest :: Jupiter : _____
+a) closest
+b) largest
+c) hottest
+d) coldest
+!b
+= Mercury is the smallest planet; Jupiter is the largest.
+
+? mitosis : two :: meiosis : _____
+a) one
+b) eight
+c) four
+d) three
+!c
+= Mitosis yields two cells; meiosis yields four.
+
+? Aguinaldo : Kawit :: Bonifacio : _____
+a) Kawit
+b) Calamba
+c) Malolos
+d) Tondo
+!d
+= Each hero is matched with his birthplace: Aguinaldo in Kawit, Cavite; Bonifacio in Tondo, Manila.
+
+? hydrogen : H :: sodium : _____
+a) Na
+b) So
+c) S
+d) Sd
+!a
+= Each element is matched with its symbol.
+
+? Cupid : Roman :: Eros : _____
+a) Egyptian
+b) Greek
+c) Norse
+d) Persian
+!b
+= Cupid is the Roman god of love; Eros is his Greek counterpart.
+
+? Taj Mahal : India :: Angkor Wat : _____
+a) Thailand
+b) Myanmar
+c) Laos
+d) Cambodia
+!d
+= Each monument is matched with its country.
+
+? Beethoven : symphony :: Puccini : _____
+a) ballet
+b) sonnet
+c) opera
+d) jazz
+!c
+= Each composer is matched with the form he is best known for.
+
+? Brazil : Portuguese :: Argentina : _____
+a) Spanish
+b) Portuguese
+c) English
+d) Italian
+!a
+= Each country is matched with its official language.
+
+? EDSA : 1986 :: Martial Law declared : _____
+a) 1965
+b) 1981
+c) 1972
+d) 1983
+!c
+= The EDSA Revolution happened in 1986; martial law was declared in 1972.
+
+? carnivore : meat :: herbivore : _____
+a) insects
+b) fish
+c) everything
+d) plants
+!d
+= Each animal type is matched with what it eats.
+
+? Matthew : Gospel :: Peter : _____
+a) Psalm
+b) Epistle
+c) Proverb
+d) Prophecy
+!b
+= Matthew wrote a Gospel; Peter wrote Epistles (letters).
+
+? Tagalog : Luzon :: Cebuano : _____
+a) Visayas
+b) Ilocos
+c) Batanes
+d) Bicol
+!a
+= Tagalog is centered in Luzon; Cebuano is the main language of much of the Visayas.
+
+# ===================== Section 7: Logical reasoning =====================
+@section logic | Logical reasoning | 1200
+@passage P-M4-lr Directions for items 1 to 22
+> Each item gives one or more statements and a conclusion. Based only on the statements, decide whether the conclusion is certainly true, certainly false, most probably true or most probably false.
+@endpassage
+
+? All mammals are warm-blooded. Whales are mammals. Conclusion: Whales are warm-blooded.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!a
+= The conclusion follows necessarily from the two statements.
+
+? No fish can live without water. Some pets are fish. Conclusion: Some pets cannot live without water.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!a
+= The pets that are fish cannot live without water.
+
+? All squares are rectangles. Some rectangles are not squares. Conclusion: All rectangles are squares.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!b
+= The second statement directly contradicts the conclusion.
+
+? Every student in the honors class passed the exam. Maria did not pass the exam. Conclusion: Maria is in the honors class.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!b
+= Anyone in the honors class passed, so Maria cannot be in it.
+
+? Most students of the school live within five kilometers of it. Ben is a student of the school. Conclusion: Ben lives within five kilometers of the school.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!c
+= "Most" makes it likely, but not certain.
+
+? Ninety percent of the mangoes from this farm are sweet. Conclusion: A mango picked at random from this farm is sour.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!d
+= Only a small share are not sweet, so the conclusion is unlikely but possible.
+
+? Every swan the scientist has ever observed was white. Conclusion: All swans are white.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!c
+= A general rule drawn from many observations is likely but never certain.
+
+? Some doctors are musicians. All musicians can read music. Conclusion: Some doctors can read music.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!a
+= The doctors who are musicians can read music.
+
+? No reptiles have feathers. All birds have feathers. Conclusion: Some birds are reptiles.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!b
+= Every bird has feathers and no reptile does, so no bird is a reptile.
+
+? The bakery opens at 6 AM every day except Sunday and closes at 8 PM. It is now 7 AM on a Wednesday. Conclusion: The bakery is open.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!a
+= Wednesday at 7 AM falls within the stated hours.
+
+? In ten years, Lito has never once been late for work. Conclusion: Lito will be late for work tomorrow.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!d
+= His record makes lateness unlikely, but it is not impossible.
+
+? All senators are at least 35 years old. Rosa is a senator. Conclusion: Rosa is 30 years old.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!b
+= Rosa must be at least 35.
+
+? Dark clouds have gathered over the town, and a strong wind has begun to blow. Conclusion: It will rain soon.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!c
+= The signs point to rain, but it is not certain.
+
+? Everyone who entered the pool area is a member of the club. Carlo entered the pool area. Conclusion: Carlo is a member of the club.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!a
+= The conclusion follows necessarily.
+
+? All the roses in the garden are red. This flower comes from the garden, and it is yellow. Conclusion: This flower is a rose.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!b
+= Any rose from the garden would be red, so a yellow flower from it is not a rose.
+
+? A survey of 1,000 randomly chosen voters found that 70% support the new law. Conclusion: Most voters support the new law.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!c
+= A large random sample makes the conclusion likely, but a survey is not proof.
+
+? The restaurant has received hundreds of complaints about slow service this month. Conclusion: The restaurant's service is fast.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!d
+= The complaints make fast service unlikely, though they do not prove it.
+
+? All of Ana's brothers are engineers. Paolo is Ana's brother. Conclusion: Paolo is not an engineer.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!b
+= Paolo must be an engineer.
+
+? Every bus on this route stops at Cubao. Bus 12 runs on this route. Conclusion: Bus 12 stops at Cubao.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!a
+= The conclusion follows necessarily.
+
+? Students who review regularly usually score higher than those who do not. Mia reviewed every day for a month. Conclusion: Mia scored higher than the students who did not review.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!c
+= "Usually" makes it likely, not certain.
+
+? Nobody in the hiking club is under 18. Jessa is 16. Conclusion: Jessa is a member of the hiking club.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!b
+= Jessa is under 18, so she cannot be a member.
+
+? The power has been out across the whole city since noon. Conclusion: The city's traffic lights are working normally.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!d
+= Without power, normal operation is unlikely, though some lights may have backup power.
+
+? "No act of courage is ever useless." Which statement means the same?
+a) Some acts of courage are useless.
+b) All acts of courage are useful.
+c) Some useless acts are courageous.
+d) No useful act is courageous.
+!b
+= If no act of courage is useless, every act of courage is useful.
+
+? Statements: All poets are dreamers. Some dreamers are lazy. Conclusions: I. Some poets are lazy. II. Some lazy people are dreamers. Which conclusion follows?
+a) Only I
+b) Only II
+c) Both I and II
+d) Neither I nor II
+!b
+= II simply restates "some dreamers are lazy." I does not follow: the lazy dreamers may not be poets.
+
+? Statements: No teachers are rich. Some writers are teachers. Conclusions: I. Some writers are not rich. II. No writers are rich. Which conclusion follows?
+a) Only I
+b) Only II
+c) Both I and II
+d) Neither I nor II
+!a
+= The writers who are teachers are not rich, but other writers might be.
+
+? Statements: All cats are animals. All animals need water. Conclusions: I. All cats need water. II. Some things that need water are cats. Which conclusion follows?
+a) Only I
+b) Only II
+c) Both I and II
+d) Neither I nor II
+!c
+= Cats are animals and animals need water, so I follows; since cats exist and need water, II follows too.
+
+? Statements: Some books are novels. All novels are long. Conclusions: I. Some books are long. II. All books are long. Which conclusion follows?
+a) Only I
+b) Only II
+c) Both I and II
+d) Neither I nor II
+!a
+= The books that are novels are long; nothing is said about the other books.
+
+? "The city should build more bike lanes, because many residents say they want to bike to work." Which is an assumption of this argument?
+a) Bike lanes are cheaper than roads.
+b) Cars cause air pollution.
+c) Residents who want to bike would actually use the new lanes.
+d) The city has too many roads.
+!c
+= The argument only works if the people who say they want to bike would use the lanes.
+
+? Ana is taller than Ben. Ben is taller than Carlo. Dina is shorter than Carlo. Who is the shortest?
+a) Ana
+b) Ben
+c) Carlo
+d) Dina
+!d
+= The order from tallest is Ana, Ben, Carlo, Dina.
+
+? If it rains, the game will be cancelled. The game was not cancelled. Which must be true?
+a) It rained.
+b) It may or may not have rained.
+c) The game was moved indoors.
+d) It did not rain.
+!d
+= If it had rained, the game would have been cancelled; since it was not, it did not rain.
+
+# ===================== Section 8: Numerical ability =====================
+@section numerical | Numerical ability | 1200
+? A recipe uses 4 cups of flour for 30 pandesal. How many cups are needed for 105 pandesal?
+a) 12
+b) 14
+c) 15
+d) 16
+!b
+= 4/30 × 105 = 14 cups.
+
+? It takes 18 minutes to fill three-fifths of a tank. How long does it take to fill the whole tank?
+a) 24 minutes
+b) 27 minutes
+c) 30 minutes
+d) 36 minutes
+!c
+= 18 ÷ 3/5 = 30 minutes.
+
+? Ramon works twice as fast as Jose. Working alone, Jose can finish a job in 15 days. How many days will it take them working together?
+a) 5
+b) 6
+c) 7.5
+d) 10
+!a
+= Ramon takes 7.5 days. Together: 1/15 + 2/15 = 3/15 = 1/5 per day, so 5 days.
+
+? Three painters together can paint a hall in 4 hours. Two of them, working alone, would take 12 hours each. How long would the third painter take alone?
+a) 8 hours
+b) 10 hours
+c) 6 hours
+d) 12 hours
+!d
+= 1/4 − 1/12 − 1/12 = 1/12, so 12 hours.
+
+? A jeepney travels 45 km in 1 hour 15 minutes. What is its average speed?
+a) 32 km/h
+b) 36 km/h
+c) 40 km/h
+d) 45 km/h
+!b
+= 45 ÷ 1.25 = 36 km/h.
+
+? Two towns are 300 km apart. A bus leaves one town at 60 km/h, and at the same time a car leaves the other town toward it at 90 km/h. After how many hours do they meet?
+a) 1.5
+b) 2.5
+c) 2
+d) 3
+!c
+= They close in at 150 km/h: 300 ÷ 150 = 2 hours.
+
+? A father is 4 times as old as his daughter. In 20 years, he will be twice as old as she will be. How old is the daughter now?
+a) 8
+b) 12
+c) 15
+d) 10
+!d
+= 4d + 20 = 2(d + 20) gives 2d = 20, so d = 10.
+
+? The sum of three consecutive even integers is 132. What is the smallest?
+a) 42
+b) 40
+c) 44
+d) 46
+!a
+= x + (x + 2) + (x + 4) = 132 gives x = 42.
+
+? The volume of a gas varies inversely with its pressure. At 4 atm the volume is 600 mL. What is the volume at 6 atm?
+a) 300 mL
+b) 400 mL
+c) 900 mL
+d) 360 mL
+!b
+= 4 × 600 = 6V, so V = 400 mL.
+
+? How many liters of pure water must be added to 20 liters of a 30% salt solution to make a 20% solution?
+a) 5
+b) 8
+c) 10
+d) 12
+!c
+= The salt stays at 6 liters: 6 = 0.2(20 + x), so x = 10.
+
+? A store marks up an item 50% above cost and then sells it at a 20% discount. If the cost is ₱400, what is the profit?
+a) ₱80
+b) ₱40
+c) ₱100
+d) ₱120
+!a
+= Marked price ₱600; selling price ₱480; profit ₱80.
+
+? Lea has 25 coins, all ₱5 and ₱10 coins, worth ₱185 in all. How many ₱10 coins does she have?
+a) 10
+b) 13
+c) 15
+d) 12
+!d
+= 5x + 10(25 − x) = 185 gives 250 − 5x = 185, so x = 13 five-peso coins and 12 ten-peso coins.
+
+? ₱60,000 is invested at 6% interest compounded yearly. How much interest is earned after 2 years?
+a) ₱7,200
+b) ₱7,416
+c) ₱7,500
+d) ₱6,960
+!b
+= 60,000 × 1.06² = 67,416, so the interest is ₱7,416.
+
+? A group of 12 friends agree to share the cost of a van equally. Four of them back out, and each of the rest must pay ₱150 more. What is the cost of the van?
+a) ₱3,000
+b) ₱4,800
+c) ₱3,600
+d) ₱5,400
+!c
+= C/8 − C/12 = 150 gives C/24 = 150, so C = ₱3,600.
+
+? A team of 10 students wins a ₱12,000 prize. One student gives up his share, which is divided equally among the others. How much does each of the others receive in all?
+a) ₱1,200
+b) ₱1,320
+c) ₱1,350
+d) ₱1,333.33
+!d
+= ₱12,000 ÷ 9 = ₱1,333.33.
+
+? In a class of 45 students, 25 play basketball, 18 play volleyball and 7 play both. How many play neither?
+a) 9
+b) 7
+c) 11
+d) 13
+!a
+= 25 + 18 − 7 = 36 play at least one, so 9 play neither.
+
+? A rectangular garden 30 m by 20 m is surrounded by a path 2 m wide. What is the area of the path?
+a) 200 m²
+b) 216 m²
+c) 224 m²
+d) 236 m²
+!b
+= (34 × 24) − (30 × 20) = 816 − 600 = 216 m².
+
+? A student scored 82, 88 and 79 on three quizzes. What must she score on the fourth to average 85?
+a) 88
+b) 89
+c) 90
+d) 91
+!d
+= 4 × 85 − (82 + 88 + 79) = 340 − 249 = 91.
+
+? A tank has two inlet pipes that can fill it in 6 hours and 9 hours, and a drain that can empty it in 12 hours. With all three open, how long does it take to fill the empty tank?
+a) 4 hours
+b) 6 hours
+c) 5 1/7 hours
+d) 7 1/5 hours
+!c
+= 1/6 + 1/9 − 1/12 = (6 + 4 − 3)/36 = 7/36, so 36/7 hours = 5 1/7 hours.
+
+? The price of rice rose from ₱50 to ₱56 per kilo. What was the percent increase?
+a) 12%
+b) 6%
+c) 10.7%
+d) 15%
+!a
+= 6/50 = 12%.
+
+? ₱9,000 is divided among A, B and C in the ratio 2 : 3 : 4. How much more does C receive than A?
+a) ₱1,000
+b) ₱1,500
+c) ₱2,000
+d) ₱3,000
+!c
+= Each part is ₱1,000, so C gets ₱4,000 and A gets ₱2,000.
+
+? A boat travels 48 km downstream in 3 hours and returns upstream in 4 hours. What is the speed of the boat in still water?
+a) 12 km/h
+b) 14 km/h
+c) 16 km/h
+d) 2 km/h
+!b
+= Downstream 16 km/h, upstream 12 km/h; the boat's own speed is (16 + 12)/2 = 14 km/h.
+
+? A number is doubled and then increased by 7, and the result is 3 less than four times the number. What is the number?
+a) 5
+b) 4
+c) 6
+d) 10
+!a
+= 2x + 7 = 4x − 3 gives x = 5.
+
+? A clock gains 3 minutes every hour. It is set correctly at 8:00 AM. What time does it show when the correct time is 4:00 PM the same day?
+a) 4:16 PM
+b) 4:20 PM
+c) 4:30 PM
+d) 4:24 PM
+!d
+= In 8 hours it gains 24 minutes.
+
+? An item's price is reduced by 10%, and the new price is reduced by another 10%. What single discount is this equal to?
+a) 18%
+b) 19%
+c) 20%
+d) 21%
+!b
+= 0.9 × 0.9 = 0.81, a 19% discount.
