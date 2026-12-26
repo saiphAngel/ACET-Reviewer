@@ -1,0 +1,368 @@
+@set Q9
+title: Bluebook-level algebra and functions
+section: math
+secs: 80
+intro: Patterned on the Maroon Bluebook's UPCAT simulations. Remainder theorem: the remainder of p(x) ÷ (x − a) is p(a). Rational and radical equations: always check your answers in the original equation; values that make a denominator zero, or that fail after squaring, are thrown out. Domain of a rational function: leave out the zeros of the denominator. Range: leave out the value the function can never reach.
+
+? Of 60 students, 34 are in the Science Club and 31 are in the Math Club. If 9 are in neither club, how many are in both?
+a) 5
+b) 14
+c) 17
+d) 25
+!b
+= 60 − 9 = 51 are in at least one club. 34 + 31 − 51 = 14 are in both.
+
+? What is the remainder when x¹⁰⁰ − 3x⁵¹ + 2x + 5 is divided by x + 1?
+a) 5
+b) 7
+c) 9
+d) 11
+!b
+= Substitute x = −1: 1 − 3(−1) + 2(−1) + 5 = 1 + 3 − 2 + 5 = 7.
+
+? What is the solution set of x/(x − 3) = 3/(x − 3) + 2?
+a) {3}
+b) {−3}
+c) { } (no solution)
+d) {0}
+!c
+= Multiplying by x − 3 gives x = 3 + 2(x − 3), so x = 3. But x = 3 makes the denominators zero, so it is thrown out: there is no solution.
+
+? Solve: √(x + 7) = x − 5
+a) {2, 9}
+b) {9}
+c) {2}
+d) { }
+!b
+= Squaring: x + 7 = x² − 10x + 25, so x² − 11x + 18 = 0 and x = 2 or 9. Checking, x = 2 gives √9 = −3, which is false. Only x = 9 works.
+
+? What is the solution set of |2x − 3| ≥ 7?
+a) [−2, 5]
+b) (−∞, −2] ∪ [5, +∞)
+c) (−∞, −5] ∪ [2, +∞)
+d) [5, +∞)
+!b
+= 2x − 3 ≥ 7 gives x ≥ 5; 2x − 3 ≤ −7 gives x ≤ −2.
+
+? What are the domain and range of f(x) = (2x + 1)/(x − 3)?
+a) domain: all reals except 3; range: all reals except 2
+b) domain: all reals except −1/2; range: all reals except 3
+c) domain: all reals except 3; range: all reals except −1/2
+d) domain: all reals; range: all reals except 2
+!a
+= The denominator is zero at x = 3. As x grows, f(x) approaches 2/1 = 2 but never equals it.
+
+? If f(x) = x² − 3x and g(x) = 2x + 1, what is f(g(x))?
+a) 4x² − 2x − 2
+b) 4x² + 4x + 1
+c) 2x² − 6x + 1
+d) 4x² − 2x + 4
+!a
+= (2x + 1)² − 3(2x + 1) = 4x² + 4x + 1 − 6x − 3 = 4x² − 2x − 2.
+
+? What are the x- and y-intercepts of f(x) = (2x − 6)/(x + 3)?
+a) x-intercept (3, 0); y-intercept (0, −2)
+b) x-intercept (−3, 0); y-intercept (0, 2)
+c) x-intercept (3, 0); y-intercept (0, 2)
+d) x-intercept (0, 3); y-intercept (−2, 0)
+!a
+= The numerator is zero at x = 3; at x = 0, f(0) = −6/3 = −2.
+
+? Given g(x) = x² − 1 if x < 2, and g(x) = 3x − 4 if x ≥ 2, what is g(g(1))?
+a) −1
+b) 0
+c) 2
+d) −4
+!a
+= g(1) = 1 − 1 = 0 (since 1 < 2). Then g(0) = 0 − 1 = −1 (since 0 < 2).
+
+? Which pair of lines is parallel and perpendicular, respectively, to 2x − y = 4?
+a) parallel: 4x − 2y = 1; perpendicular: x + 2y = 3
+b) parallel: x + 2y = 3; perpendicular: 4x − 2y = 1
+c) parallel: 2x + y = 1; perpendicular: x − 2y = 3
+d) parallel: y = −2x; perpendicular: y = 2x + 1
+!a
+= The given line has slope 2. 4x − 2y = 1 also has slope 2; x + 2y = 3 has slope −1/2, the negative reciprocal.
+
+@set Q10
+title: Bluebook-level arithmetic, counting and geometry
+section: math
+secs: 75
+intro: Patterned on the Maroon Bluebook's UPCAT simulations. Ordering mixed forms: change everything to decimals. Arrangements of letters with repeats: n! divided by the factorial of each repeat count. Exterior angles of a regular polygon: 360 ÷ n. Scaling: lengths times k means areas times k² and volumes times k³.
+
+? Which list is in ascending order?
+a) 2%, 0.18, 3/16, 1/5
+b) 0.18, 3/16, 2%, 1/5
+c) 2%, 3/16, 0.18, 1/5
+d) 1/5, 3/16, 0.18, 2%
+!a
+= As decimals: 2% = 0.02, 0.18, 3/16 = 0.1875, 1/5 = 0.2.
+
+? What is the greatest common factor of 221 and 247?
+a) 1
+b) 13
+c) 17
+d) 19
+!b
+= 221 = 13 × 17 and 247 = 13 × 19.
+
+? What is the mean of all prime numbers between 40 and 60?
+a) 47.6
+b) 48.6
+c) 49
+d) 50
+!b
+= The primes are 41, 43, 47, 53 and 59. Their sum is 243, and 243 ÷ 5 = 48.6.
+
+? How many different arrangements can be made from all the letters of the word PAPAYA?
+a) 60
+b) 120
+c) 180
+d) 720
+!a
+= 6 letters with P twice and A three times: 6! ÷ (2! × 3!) = 720 ÷ 12 = 60.
+
+? A locker code has 2 different letters followed by 3 digits, and digits may repeat. How many codes are possible?
+a) 650,000
+b) 676,000
+c) 468,000
+d) 585,000
+!a
+= 26 × 25 × 10 × 10 × 10 = 650,000.
+
+? The digits of a two-digit number add up to 9. When the digits are reversed, the new number is 27 less than the original. What is the original number?
+a) 63
+b) 72
+c) 54
+d) 81
+!a
+= 10t + u − (10u + t) = 27 gives t − u = 3, and t + u = 9, so t = 6, u = 3: the number is 63.
+
+? What is 5π/4 radians in degrees?
+a) 135°
+b) 225°
+c) 250°
+d) 315°
+!b
+= 5π/4 × 180°/π = 225°.
+
+? What is the measure of each exterior angle of a regular 18-gon?
+a) 10°
+b) 20°
+c) 160°
+d) 3,240°
+!b
+= 360° ÷ 18 = 20°.
+
+? If every edge of a cube is tripled, its surface area is multiplied by ______.
+a) 3
+b) 6
+c) 9
+d) 27
+!c
+= Areas grow by the square of the scale factor: 3² = 9.
+
+? Simplify: (1 − sin²θ)/cos θ + sin θ tan θ
+a) sec θ
+b) cos θ
+c) 1
+d) tan θ
+!a
+= (1 − sin²θ)/cos θ = cos θ, and sin θ tan θ = sin²θ/cos θ. Their sum is (cos²θ + sin²θ)/cos θ = 1/cos θ = sec θ.
+
+@set R4
+title: Reading IV: facts and opinions, and a speech
+section: reading
+secs: 70
+intro: Patterned on the Maroon Bluebook's reading sets. Fact or opinion: a fact can be checked (a date, a number, a record); an opinion uses judging words like best, should, beautiful, overrated, or I think. A statement that cites a study is still a fact about what the study says. For speeches, ask who is being addressed, what the speaker feels, and what figure of speech each striking line uses.
+
+? Choose the FACTS among the statements.<br>I. Mount Apo is the highest mountain in the Philippines.<br>II. Climbing Mount Apo is the most rewarding experience a hiker can have.<br>III. Mount Apo is in Mindanao.<br>IV. Everyone should climb a mountain at least once.
+a) I and III
+b) II and IV
+c) I and II
+d) III and IV
+!a
+= I and III can be checked; II and IV are judgments.
+
+? Choose the FACTS among the statements.<br>I. According to a 2023 survey, most Filipino teenagers use social media daily.<br>II. Social media is ruining the way young people think.<br>III. Teenagers should limit their screen time to two hours.<br>IV. Smartphones first became widely available in the 2000s.
+a) I and IV
+b) II and III
+c) I and II
+d) III and IV
+!a
+= I reports what a survey found, and IV is a matter of record. II and III are opinions.
+
+? Choose the OPINIONS among the statements.<br>I. Adobo is the tastiest Filipino dish.<br>II. Adobo is usually cooked with vinegar and soy sauce.<br>III. No meal is complete without rice.<br>IV. The Philippines is an archipelago of more than 7,000 islands.
+a) I and III
+b) II and IV
+c) I and II
+d) III and IV
+!a
+= "Tastiest" and "no meal is complete" are judgments.
+
+? Which statement is a FACT?
+a) The Banaue Rice Terraces were declared part of a UNESCO World Heritage Site in 1995.
+b) The Banaue Rice Terraces are the most beautiful sight in Asia.
+c) Every tourist should visit the rice terraces before visiting Boracay.
+d) The rice terraces are more impressive than any modern building.
+!a
+= A date and an official listing can be checked.
+
+@passage P-R4s A Toast at My Brother's Graduation
+[1] Good evening, everyone. For those who don't know me, I'm Bea, Marco's older sister, and I have been his unpaid tutor, alarm clock and chauffeur for the last four years.
+[2] When Marco started engineering, he told me he would quit after the first semester. He said calculus was a mountain made of glass. Every week he called me at midnight, and every week I told him the same thing: you don't have to climb the whole mountain tonight, just the next step.
+[3] Tonight, Marco, you are standing at the top. I am not surprised, but I am proud enough to burst. You did the work. I only held the flashlight.
+[4] So please raise your glasses, everyone, to the newest engineer in our family, the boy who almost quit and then didn't.
+@endpassage
+
+? To whom is the speech mainly addressed?
+a) the guests at the celebration, and Marco
+b) Marco's professors only
+c) Bea's own friends only
+d) Marco only, in a private letter
+!a
+= Bea greets "everyone," speaks directly to Marco in paragraph 3, and asks everyone to raise their glasses.
+
+? "Calculus was a mountain made of glass" is an example of ______.
+a) metaphor
+b) simile
+c) onomatopoeia
+d) alliteration
+!a
+= It calls calculus a mountain without using "like" or "as": a metaphor for something huge and slippery.
+
+? What does Bea mean by "I only held the flashlight"?
+a) She helped and encouraged him, but the achievement was his.
+b) She did his homework for him.
+c) She studied engineering too.
+d) She was afraid of the dark.
+!a
+= She played a small supporting role; Marco did the work.
+
+? Which word best describes Bea's tone?
+a) proud and affectionate
+b) bitter and resentful
+c) indifferent
+d) anxious and fearful
+!a
+= She is "proud enough to burst" and jokes warmly about her role.
+
+? "Proud enough to burst" is an example of ______.
+a) hyperbole
+b) personification
+c) irony
+d) understatement
+!a
+= It is an exaggeration for effect.
+
+? What can be inferred about Marco from paragraph 2?
+a) He struggled at first but kept going with support.
+b) He found engineering easy from the start.
+c) He never asked anyone for help.
+d) He wanted to study medicine instead.
+!a
+= He nearly quit and called his sister every week, yet he finished.
+
+@set R5
+title: Reading V: an informative article and a poem
+section: reading
+secs: 70
+intro: Patterned on the Maroon Bluebook's reading sets. In informative articles, separate the myth the writer describes from the facts the writer gives. In poems, read twice: once for the situation, once for the figures of speech. Ask what the speaker values and what the speaker mocks.
+
+@passage P-R5a The Truth About Goldfish Memory
+[1] Everyone has heard that a goldfish can remember things for only three seconds. The claim is repeated so often that it has become a joke: a fish swims around its bowl and greets the same castle as if for the first time. It is also completely wrong.
+[2] Researchers have trained goldfish to push levers for food, to swim through mazes and even to respond to particular sounds at feeding time. In one experiment, fish learned that food arrived when a certain light came on, and they still responded to the light months later. Other fish learned to feed only at a set hour of the day.
+[3] Why does the myth survive? Partly because it is convenient. If a fish forgets everything in seconds, a small, bare bowl seems harmless. Partly, too, because people judge animals by how expressive their faces are, and a goldfish's face shows little.
+[4] The real lesson is not about goldfish at all. It is about how easily a catchy claim can outlive the evidence against it, simply because it is repeated often enough.
+@endpassage
+
+? What is the main purpose of the passage?
+a) to correct a popular belief using evidence
+b) to teach readers how to care for goldfish
+c) to argue that goldfish are smarter than dogs
+d) to entertain readers with funny stories about pets
+!a
+= The writer states the myth, calls it "completely wrong," and gives experiments.
+
+? Which detail best supports the claim that goldfish have long memories?
+a) Fish still responded to a feeding light months later.
+b) A goldfish's face shows little expression.
+c) Goldfish are often kept in small bowls.
+d) The myth is repeated often.
+!a
+= Responding months later shows lasting memory.
+
+? According to paragraph 3, why does the myth survive?
+a) It makes small, bare bowls seem harmless, and goldfish faces show little.
+b) Scientists have never studied goldfish.
+c) Goldfish really do forget quickly.
+d) Pet stores are required to repeat it.
+!a
+= The paragraph gives exactly these two reasons.
+
+? In paragraph 4, "outlive" most nearly means ______.
+a) last longer than
+b) defeat in an argument
+c) die before
+d) hide from
+!a
+= A catchy claim can last longer than the evidence against it.
+
+? What is the author's larger point in the last paragraph?
+a) Repetition can keep a false claim alive.
+b) Goldfish should not be kept as pets.
+c) Experiments on animals are unreliable.
+d) Jokes should never be told about animals.
+!a
+= The "real lesson" is how repetition keeps a catchy claim alive.
+
+@passage P-R5b I'm Nobody! Who are you?, by Emily Dickinson (published 1891)
+| [1] I'm Nobody! Who are you?
+| [2] Are you – Nobody – too?
+| [3] Then there's a pair of us!
+| [4] Don't tell! they'd advertise – you know!
+| [5] How dreary – to be – Somebody!
+| [6] How public – like a Frog –
+| [7] To tell one's name – the livelong June –
+| [8] To an admiring Bog!
+@endpassage
+
+? How does the speaker feel about being a "Nobody"?
+a) content, even glad
+b) ashamed and lonely
+c) angry at being ignored
+d) eager to become famous
+!a
+= She is delighted to find another Nobody and calls being Somebody "dreary."
+
+? To what does the speaker compare a famous person, a "Somebody"?
+a) a frog croaking its name to a bog
+b) a king on a throne
+c) a bird singing in June
+d) a quiet pond
+!a
+= Lines 6–8: like a frog telling its name to an admiring bog.
+
+? "How public – like a Frog –" is an example of ______.
+a) simile
+b) metaphor
+c) personification
+d) onomatopoeia
+!a
+= It uses "like" to compare.
+
+? What does the "admiring Bog" most likely represent?
+a) the crowd of people who admire a famous person
+b) a real swamp the speaker visited
+c) the speaker's family
+d) the speaker's own thoughts
+!a
+= The bog that listens and admires stands for the public that admires celebrities.
+
+? Which statement best expresses the theme of the poem?
+a) Privacy and modesty are better than seeking fame.
+b) Everyone should try to become famous.
+c) Frogs are noisy animals.
+d) Friendship is impossible for quiet people.
+!a
+= The speaker prefers being a private Nobody to the dreary, public life of a Somebody.

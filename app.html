@@ -338,7 +338,7 @@ function sessionFromGen(kind, count) {
   const seed = freshSeed(); const ids = GEN.batch(kind, count, seed).map(i => i.id);
   return { code: 'gen-' + kind, title: `${GENNAME[kind]} · ${count} fresh items`, intro: kind === 'A' ? BANK.sets.A1.intro : kind === 'N' ? 'Work in your head or on scratch paper, never a calculator. Aim for 20 to 25 seconds an item; if an item is slow, guess and move on.' : 'Find the rule between neighbouring terms: differences, ratios, squares, two series taking turns, or letters skipping a fixed or growing number of places.', kind: 'gen', sections: [{ key: kind === 'A' ? 'abstract' : 'numerical', title: GENNAME[kind], time: count * GENPACE[kind], items: ids }] };
 }
-const SPRINT = { english: ['E1', 'E2', 'E3', 'E4', 'E5', 'E6', 'E7', 'E8', 'E9'], math: ['Q1', 'Q2', 'Q3', 'Q4', 'Q5', 'Q6', 'Q7', 'Q8'], logic: ['L1', 'L2'], gk: ['G1', 'G2', 'G3', 'G4', 'G5'] };
+const SPRINT = { english: ['E1', 'E2', 'E3', 'E4', 'E5', 'E6', 'E7', 'E8', 'E9'], math: ['Q1', 'Q2', 'Q3', 'Q4', 'Q5', 'Q6', 'Q7', 'Q8', 'Q9', 'Q10'], logic: ['L1', 'L2'], gk: ['G1', 'G2', 'G3', 'G4', 'G5'] };
 function sessionSprint(sec, n) {
   let pool = [];
   const add = codes => codes.forEach(c => BANK.sets[c].items.forEach(it => { if (!it.passage) pool.push(it.id); }));
@@ -423,7 +423,7 @@ function home(practice) {
 
   <section class="sec"><h2>Drills by question type</h2><p class="lead">Each drill opens with the method. Choose timed (ACET pace) or practice (answers shown as you go).</p>
   <div class="grp"><h3>English</h3><div class="grid">${setTiles(SPRINT.english)}</div></div>
-  <div class="grp"><h3>Reading comprehension</h3><div class="grid">${setTiles(['R1', 'R2', 'R3'])}</div></div>
+  <div class="grp"><h3>Reading comprehension</h3><div class="grid">${setTiles(['R1', 'R2', 'R3', 'R4', 'R5'])}</div></div>
   <div class="grp"><h3>Mathematics</h3><div class="grid">${setTiles(SPRINT.math)}</div></div>
   <div class="grp"><h3>Logical and abstract reasoning</h3><div class="grid">${setTiles(['L1', 'L2', 'A1', 'A2', 'A3', 'A4'])}</div></div>
   <div class="grp"><h3>General knowledge</h3><div class="grid">${setTiles(SPRINT.gk)}</div></div>
@@ -756,7 +756,7 @@ async function syncStudent(first) {
 }
 
 // question types for the weak-areas view
-const SETTYPE = { E1: 'Error identification', E2: 'Error identification', E3: 'Sentence improvement', E4: 'Verbal analogies', E5: 'Verbal analogies', E6: 'Synonyms and antonyms', E7: 'Sentence completion', E8: 'Paragraph organization', E9: 'Idioms and confused words', R1: 'Reading comprehension', R2: 'Reading comprehension', R3: 'Reading comprehension', Q1: 'Arithmetic without calculator', Q2: 'Algebra', Q3: 'Word problems', Q4: 'Geometry', Q5: 'Statistics and probability', Q6: 'Ratios, percents, operations (UPCAT level)', Q7: 'Algebra (UPCAT level)', Q8: 'Rates, work and motion (UPCAT level)', L1: 'Syllogisms and conditionals', L2: 'Arrangement, relations, coding', A1: 'Abstract figures', A2: 'Abstract figures', G1: 'Philippine history to 1898', G2: 'Philippine history since 1898', G3: 'Government and geography', G4: 'World history and geography', G5: 'Science, arts, current events' };
+const SETTYPE = { E1: 'Error identification', E2: 'Error identification', E3: 'Sentence improvement', E4: 'Verbal analogies', E5: 'Verbal analogies', E6: 'Synonyms and antonyms', E7: 'Sentence completion', E8: 'Paragraph organization', E9: 'Idioms and confused words', R1: 'Reading comprehension', R2: 'Reading comprehension', R3: 'Reading comprehension', Q1: 'Arithmetic without calculator', Q2: 'Algebra', Q3: 'Word problems', Q4: 'Geometry', Q5: 'Statistics and probability', Q6: 'Ratios, percents, operations (UPCAT level)', Q7: 'Algebra (UPCAT level)', Q8: 'Rates, work and motion (UPCAT level)', Q9: 'Algebra and functions (UPCAT level)', Q10: 'Counting, arithmetic and geometry (UPCAT level)', L1: 'Syllogisms and conditionals', L2: 'Arrangement, relations, coding', A1: 'Abstract figures', A2: 'Abstract figures', G1: 'Philippine history to 1898', G2: 'Philippine history since 1898', G3: 'Government and geography', G4: 'World history and geography', G5: 'Science, arts, current events' };
 function qtype(it) {
   if (!it) return 'Other';
   if (it.gen) return { N: 'Speed math', S: 'Number and letter series', A: 'Abstract figures', H: 'Harder abstract figures' }[it.gen];
@@ -771,7 +771,7 @@ function qtype(it) {
 let dashStudent = null;
 function checklistHTML(A) {
   const by = {}; A.forEach(a => (by[a.code] = by[a.code] || []).push(a));
-  const groups = [['English', SPRINT.english], ['Reading comprehension', ['R1', 'R2', 'R3']], ['Mathematics', SPRINT.math], ['Logical and abstract reasoning', ['L1', 'L2', 'A1', 'A2', 'A3', 'A4']], ['General knowledge', SPRINT.gk], ['Full tests and paper tests', Object.keys(BANK.tests)]]
+  const groups = [['English', SPRINT.english], ['Reading comprehension', ['R1', 'R2', 'R3', 'R4', 'R5']], ['Mathematics', SPRINT.math], ['Logical and abstract reasoning', ['L1', 'L2', 'A1', 'A2', 'A3', 'A4']], ['General knowledge', SPRINT.gk], ['Full tests and paper tests', Object.keys(BANK.tests)]]
     .map(([g, codes]) => [g, (codes || []).filter(c => BANK.sets[c] || BANK.tests[c])]).filter(([, codes]) => codes.length);
   const all = groups.flatMap(([, c]) => c); const done = all.filter(c => by[c]).length;
   const day = t => new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
