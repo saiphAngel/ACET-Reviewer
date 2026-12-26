@@ -865,53 +865,59 @@ d) 720°
 !d
 = (6 − 2) × 180° = 720°.
 
-? Two angles are supplementary, and one is 40° more than the other. What is the larger angle?
+? In the figure, lines m and n are parallel. What is the value of y?
+[[fig:m4_parallel]]
 a) 70°
-b) 100°
+b) 20°
 c) 110°
-d) 140°
+d) 130°
 !c
-= x + (x + 40) = 180 gives x = 70; the larger angle is 110°.
+= The marked angles are alternate exterior angles, so 3x + 10 = 5x − 30, x = 20 and each is 70°. Angle y forms a straight line with the 70° angle: y = 110°.
 
-? A circle has a circumference of 18π cm. What is its area?
-a) 81π cm²
-b) 36π cm²
-c) 324π cm²
-d) 18π cm²
+? O is the center of the circle, and ∠AOB = 100°. What is the measure of ∠ACB, marked x?
+[[fig:m4_inscribed]]
+a) 50°
+b) 100°
+c) 80°
+d) 130°
 !a
-= 2πr = 18π gives r = 9, so the area is 81π.
+= An inscribed angle is half the central angle on the same arc: 100° ÷ 2 = 50°.
 
-? A rectangle has a perimeter of 46 cm and a length of 15 cm. What is its area?
-a) 138 cm²
-b) 690 cm²
-c) 120 cm²
-d) 240 cm²
-!c
-= 2(15 + w) = 46 gives w = 8, so the area is 120.
-
-? What is the volume of a sphere with a radius of 3 cm?
-a) 12π cm³
-b) 27π cm³
-c) 108π cm³
-d) 36π cm³
-!d
-= (4/3)π(27) = 36π.
-
-? A right triangle has legs of 9 and 12. What is the length of the hypotenuse?
-a) 21
-b) 15
-c) 13
-d) √63
+? What is the perimeter of the L-shaped lot?
+[[fig:m4_lshape]]
+a) 32 m
+b) 36 m
+c) 27 m
+d) 68 m
 !b
-= √(81 + 144) = √225 = 15.
+= The unlabeled sides are 10 − 4 = 6 m and 8 − 5 = 3 m. Perimeter = 10 + 5 + 4 + 3 + 6 + 8 = 36 m.
 
-? In a 30-60-90 triangle, the shorter leg is 5. What is the hypotenuse?
-a) 10
-b) 5√3
-c) 5√2
-d) 15
+? What is the volume of the cylinder?
+[[fig:m4_cylinder]]
+a) 30π cm³
+b) 60π cm³
+c) 900π cm³
+d) 90π cm³
+!d
+= V = πr²h = π(9)(10) = 90π cm³.
+
+? How long is the diagonal d of the rectangle?
+[[fig:m4_rectdiag]]
+a) 21 in
+b) 13 in
+c) 15 in
+d) √63 in
+!c
+= d = √(9² + 12²) = √225 = 15 in.
+
+? In triangle PQR, PR = QR and ∠R = 40°. What is the measure of ∠P, marked x?
+[[fig:m4_isosceles]]
+a) 70°
+b) 40°
+c) 140°
+d) 50°
 !a
-= The hypotenuse is twice the shorter leg.
+= The base angles of an isosceles triangle are equal: (180° − 40°) ÷ 2 = 70°.
 
 ? sin 30° + cos 60° = ?
 a) √3
@@ -937,13 +943,14 @@ d) 90
 !b
 = 90 ÷ 5 = 18.
 
-? What is the median of 7, 3, 9, 4, 12, 10?
-a) 8
-b) 7
-c) 9
-d) 7.5
+? The graph shows the cups of taho a vendor sold each day. By what percent did sales increase from Wednesday to Thursday?
+[[fig:m4_bar]]
+a) 100%
+b) 50%
+c) 25%
+d) 200%
 !a
-= In order: 3, 4, 7, 9, 10, 12. The median is (7 + 9)/2 = 8.
+= Sales rose from 25 to 50, an increase of 25. 25 ÷ 25 = 100%.
 
 ? A bag has 4 red, 5 blue and 6 green marbles. One marble is drawn at random. What is the probability that it is not green?
 a) 2/5
@@ -1017,20 +1024,21 @@ d) 24
 !c
 = (x + 1/x)² = x² + 2 + 1/x², so 25 − 2 = 23.
 
-? The ratio of boys to girls in a class is 3 : 5. If there are 40 students, how many are girls?
-a) 15
-b) 24
-c) 20
-d) 25
-!d
-= 40 × 5/8 = 25.
+? The chart shows how a family divides its ₱20,000 monthly budget. How much more goes to food than to savings?
+[[fig:m4_pie]]
+a) ₱2,000
+b) ₱4,000
+c) ₱5,000
+d) ₱8,000
+!b
+= Food: 40% of ₱20,000 = ₱8,000. Savings: 20% = ₱4,000. Difference: ₱4,000.
 
 ? A shirt is sold for ₱720 after a 20% discount. What was the original price?
 a) ₱864
-b) ₱900
-c) ₱880
-d) ₱1,000
-!b
+b) ₱880
+c) ₱1,000
+d) ₱900
+!d
 = 0.8x = 720 gives x = 900.
 
 ? ₱20,000 is deposited at 5% simple interest per year. How much interest is earned in 3 years?
@@ -1041,37 +1049,41 @@ d) ₱2,500
 !a
 = 20,000 × 0.05 × 3 = 3,000.
 
-? A car travels 240 km in 3 hours. At the same speed, how far will it travel in 5 hours?
-a) 360 km
-b) 420 km
-c) 480 km
-d) 400 km
-!d
-= Speed = 80 km/h; 80 × 5 = 400 km.
+? The graph shows how far Ana and Ben are from the starting line. Ben had a head start. After how many minutes does Ana catch up with Ben?
+[[fig:m4_runners]]
+a) 4
+b) 5
+c) 6⅔
+d) 8
+!c
+= Ana runs 5 m per minute; Ben starts at 20 m and runs 2 m per minute. 5t = 20 + 2t gives t = 20/3 = 6⅔ minutes.
 
-? If y varies directly as x, and y = 18 when x = 4, what is y when x = 10?
-a) 40
-b) 45
-c) 72
-d) 36
+? Which inequality is shown on the number line?
+[[fig:m4_numline]]
+a) −2 < x ≤ 3
+b) −2 ≤ x < 3
+c) −2 ≤ x ≤ 3
+d) x < −2 or x ≥ 3
 !b
-= k = 18/4 = 4.5, so y = 45.
+= The filled dot at −2 means −2 is included; the open dot at 3 means 3 is not.
 
-? Which is the equation of a circle with center (2, −3) and radius 4?
-a) (x − 2)² + (y + 3)² = 16
-b) (x + 2)² + (y − 3)² = 16
-c) (x − 2)² + (y + 3)² = 4
-d) (x − 2)² + (y − 3)² = 16
-!a
-= (x − h)² + (y − k)² = r² with h = 2, k = −3, r = 4.
+? What is the equation of the line shown?
+[[fig:m4_line]]
+a) y = 2x − 2
+b) y = −½x + 2
+c) y = −2x − 4
+d) y = −2x + 2
+!d
+= The line crosses the y-axis at 2 and falls 6 units as x rises 3 units (from (0, 2) to (3, −4)): slope −2.
 
-? What is the vertex of the parabola y = x² − 6x + 5?
-a) (3, −4)
-b) (−3, 32)
-c) (3, 4)
-d) (6, 5)
+? Which equation matches the parabola shown?
+[[fig:m4_parabola]]
+a) y = (x − 2)² − 1
+b) y = (x + 2)² − 1
+c) y = (x − 2)² + 1
+d) y = −(x − 2)² − 1
 !a
-= x = 6/2 = 3, and y = 9 − 18 + 5 = −4.
+= The vertex is (2, −1) and the parabola opens upward. Check (0, 3): (0 − 2)² − 1 = 3.
 
 ? For which value of x is (x + 2)/(x² − 9) undefined?
 a) −2
@@ -1091,66 +1103,72 @@ d) 50
 
 ? The length of a rectangle is 3 more than twice its width, and its area is 65 m². What is its width?
 a) 13 m
-b) 6.5 m
-c) 5 m
+b) 5 m
+c) 6.5 m
 d) 10 m
-!c
+!b
 = w(2w + 3) = 65 gives 2w² + 3w − 65 = 0, so (2w + 13)(w − 5) = 0 and w = 5.
 
-? A ladder 13 m long leans against a wall with its foot 5 m from the wall. How high up the wall does it reach?
+? A 10 m ladder leans against a wall with its foot 6 m from the wall. How high up the wall does it reach?
+[[fig:m4_ladder]]
 a) 8 m
-b) 12 m
-c) 18 m
-d) √194 m
-!b
-= √(169 − 25) = √144 = 12.
-
-? Each interior angle of a regular polygon is 150°. How many sides does it have?
-a) 10
-b) 15
-c) 12
-d) 8
-!c
-= Each exterior angle is 30°, and 360 ÷ 30 = 12.
-
-? The diagonal of a square is 8√2 cm. What is its area?
-a) 128 cm²
-b) 64 cm²
-c) 32 cm²
-d) 16 cm²
-!b
-= The side is 8, so the area is 64.
-
-? A cylinder has a radius of 4 cm and a height of 10 cm. What is its volume?
-a) 80π cm³
-b) 40π cm³
-c) 400π cm³
-d) 160π cm³
-!d
-= π(16)(10) = 160π.
-
-? If the sides of a cube are doubled, its volume is multiplied by ______.
-a) 8
-b) 2
-c) 4
-d) 6
+b) 4 m
+c) √136 m
+d) 16 m
 !a
-= Volume grows by 2³ = 8.
+= h = √(10² − 6²) = √64 = 8 m.
 
-? What is the range of the data set 14, 9, 22, 17, 5, 30?
-a) 21
-b) 16
-c) 25
-d) 30
+? In triangle ABC, the exterior angle at B is 130°. What is x?
+[[fig:m4_exterior]]
+a) 55°
+b) 75°
+c) 130°
+d) 50°
+!b
+= An exterior angle equals the sum of the two remote interior angles: x + 55° = 130°, so x = 75°.
+
+? A semicircle is cut out of one end of a 12 cm by 8 cm rectangle. What is the area of the shaded region?
+[[fig:m4_semicut]]
+a) 96 − 16π cm²
+b) 96 − 4π cm²
+c) 80 − 8π cm²
+d) 96 − 8π cm²
+!d
+= Rectangle 12 × 8 = 96. The semicircle has diameter 8, radius 4: ½π(4²) = 8π.
+
+? What is the area of the trapezoid?
+[[fig:m4_trapezoid]]
+a) 100 cm²
+b) 70 cm²
+c) 50 cm²
+d) 45 cm²
 !c
-= 30 − 5 = 25.
+= Area = ½(6 + 14)(5) = 50 cm².
+
+? Two circles share the same center. What is the area of the shaded ring?
+[[fig:m4_ring]]
+a) 16π
+b) 4π
+c) 34π
+d) 2π
+!a
+= π(5²) − π(3²) = 25π − 9π = 16π.
+
+? The Venn diagram shows how many students in a class join the Math, Science and Art clubs. How many students belong to exactly two clubs?
+[[fig:m4_venn]]
+a) 14
+b) 12
+c) 2
+d) 21
+!b
+= Exactly two clubs means the regions where two circles overlap but not the center: 4 + 3 + 5 = 12.
 
 ? Two dice are rolled. What is the probability that both show the same number?
 a) 1/36
-b) 1/6
-c) 1/12
+b) 1/12
+c) 1/6
 d) 1/3
-!b
+!c
 = 6 of the 36 outcomes are doubles.
 
 ? How many diagonals does an octagon have?
@@ -1177,21 +1195,23 @@ d) 11
 !d
 = (3x + 12)/3 = 15 gives x + 4 = 15, so x = 11.
 
-? A number increased by 30% gives 91. What is the number?
-a) 61
-b) 63.7
-c) 70
-d) 65
-!c
-= 1.3x = 91 gives x = 70.
-
-? What is cos² 25° + sin² 25°?
-a) 0
-b) 1
-c) 2
-d) cos 50°
+? A 2 m pole casts a 3 m shadow. At the same time, a tree casts an 18 m shadow. How tall is the tree?
+[[fig:m4_shadow]]
+a) 27 m
+b) 12 m
+c) 9 m
+d) 13 m
 !b
-= sin²θ + cos²θ = 1 for any angle.
+= The triangles are similar: h/18 = 2/3, so h = 12 m.
+
+? What is the area of the shaded sector?
+[[fig:m4_sector]]
+a) 12π cm²
+b) 2π cm²
+c) 6π cm²
+d) 36π cm²
+!c
+= The sector is 60/360 = 1/6 of the circle: (1/6)π(6²) = 6π cm².
 
 # ===================== Section 3: Abstract reasoning =====================
 @section abstract | Abstract reasoning | 900
