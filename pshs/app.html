@@ -194,6 +194,8 @@ svg.fig .fq{font:800 34px Archivo,sans-serif;fill:var(--mute)}
 <style>
 @media print{.top,.rbar,.qnav,.pal{display:none}}
 .pb{max-width:820px;margin:0 auto;padding:10px 0 40px;font-size:14px}
+.psec{break-before:page}.pb>h1+p+.psec{break-before:auto}
+.stoppage{break-before:page;break-after:page;min-height:240mm;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:6px}.stoppage p{margin:0;font-size:16px}.stoppage p b{font-size:28px;letter-spacing:.1em}
 .pb h1{font-size:26px;margin:10px 0 4px}.pb h2{font-size:19px;margin:22px 0 6px;border-bottom:2px solid currentColor;padding-bottom:4px}
 .pq{break-inside:avoid;margin:10px 0 12px}
 .pq .stem{font-size:15px;margin:0 0 6px}
@@ -558,11 +560,17 @@ function printView(kind, code) {
     return;
   }
   let lastP = null;
-  app.innerHTML = `<div class="pb"><h1>${esc(t.title)}</h1><p>${esc(t.intro)} Shade answers on the answer sheet.</p>${secs.map(sec => `<h2>${esc(sec.title)} · ${sec.ids.length} items · ${Math.round(sec.time / 60)} minutes</h2>${sec.ids.map(id => { n++; const it = getItem(id); const order = view(it); let pre = '';
+  app.innerHTML = `<div class="pb"><h1>${esc(t.title)}</h1><p>${esc(t.intro)} Shade answers on the answer sheet.</p>${secs.map((sec, si) => `<section class="psec"><h2>${esc(sec.title)} · ${sec.ids.length} items · ${Math.round(sec.time / 60)} minutes</h2>${sec.ids.map(id => { n++; const it = getItem(id); const order = view(it); let pre = '';
     if (it.passage && it.passage !== lastP) { const p = BANK.passages[it.passage]; pre = `<div class="pp"><b>${esc(p.title)}</b>${passHTML(p.text)}</div>`; } lastP = it.passage;
     const st = it.type === 'err' ? errStem(it.stem) + `<br><span class="note">${it.opts.map((_, j) => `(${LET[j]})`).join(' ')} No error</span>` : richStem(it.stem);
     const ops = it.type === 'err' ? '' : it.type === 'fig' ? `<div class="po figs">${order.map((oi, p) => `<div><b>${LET[p]}</b> ${GEN.svgPanel(it.optFigs[oi], 64)}</div>`).join('')}</div>` : `<div class="po">${order.map((oi, p) => `<div>(${LET[p]}) ${richStem(it.opts[oi])}</div>`).join('')}</div>`;
-    return `${pre}<div class="pq"><div class="stem"><b>${n}.</b> ${st}</div>${it.type === 'fig' ? GEN.figHTML(it.fig) : ''}${ops}</div>`; }).join('')}`).join('')}${t.essay ? `<h2>Essay · 25 minutes</h2><p class="stem">${esc(t.essay)}</p><p class="note">Write it on paper, or type it on the website: after you enter your answers and press Check, choose "Type your essay."</p>` : ''}</div>`;
+    return `${pre}<div class="pq"><div class="stem"><b>${n}.</b> ${st}</div>${it.type === 'fig' ? GEN.figHTML(it.fig) : ''}${ops}</div>`; }).join('')}</section>${stopPage(si, secs.length, !!t.essay)}`).join('')}${t.essay ? `<section class="psec"><h2>Essay · 25 minutes</h2><p class="stem">${esc(t.essay)}</p><p class="note">Write it on paper, or type it on the website: after you enter your answers and press Check, choose "Type your essay."</p></section>` : ''}</div>`;
+}
+// a page left blank after every section, so the next section is out of sight until it starts
+function stopPage(si, total, essay) {
+  const last = si === total - 1;
+  const msg = last && !essay ? 'End of the test. Check that you shaded an answer for every item.' : last ? 'End of the last section. Stop, then turn the page for the essay when you are told to start it.' : `End of section ${si + 1}. Stop here. Do not turn the page until you are told to start section ${si + 2}.`;
+  return `<div class="stoppage"><p><b>STOP</b></p><p>${msg}</p><p class="note">This page is left blank on purpose.</p></div>`;
 }
 
 // ---------- accounts and tracking (Google Sheets through Apps Script) ----------
