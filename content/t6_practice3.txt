@@ -1,0 +1,167 @@
+@test PX3
+title: Practice paper 3 (Numerical ability, timed)
+intro: Twenty word problems in 30 minutes: discounts, work and rates, motion, mixtures, ages, ratios, averages, interest, clocks, digits and charts. Pace yourself at about 90 seconds an item: you should be at item 10 when 15 minutes are left. If one takes too long, mark it, move on and come back. Answer on paper, then enter your letters on the website to see your score.
+order: fixed
+
+@section numerical | Numerical ability | 1800
+? A jacket is marked ₱1,200. It is sold at 15% off, and then a further 10% is taken off the reduced price. What is the final price?
+a) ₱900
+b) ₱918
+c) ₱930
+d) ₱960
+!b
+= ₱1,200 × 0.85 = ₱1,020, then ₱1,020 × 0.90 = ₱918. Two discounts are not the same as one 25% discount (that would give ₱900).
+
+? Pipe A can fill a tank in 4 hours and pipe B can fill it in 6 hours. If both pipes are opened together, how long will it take to fill the tank?
+a) 2 hours 24 minutes
+b) 2 hours 30 minutes
+c) 3 hours
+d) 5 hours
+!a
+= Together they fill 1/4 + 1/6 = 5/12 of the tank per hour, so the time is 12/5 = 2.4 hours = 2 hours 24 minutes.
+
+? Two trains start 360 km apart and travel toward each other, one at 70 km/h and the other at 50 km/h. After how many hours will they meet?
+a) 2.5
+b) 3
+c) 3.6
+d) 4
+!b
+= Moving toward each other, their speeds add: 70 + 50 = 120 km/h. Time = 360 ÷ 120 = 3 hours.
+
+? How many liters of a 50% alcohol solution must be added to 30 liters of a 20% alcohol solution to make a 30% solution?
+a) 10
+b) 12
+c) 15
+d) 20
+!c
+= Alcohol: 0.5x + 0.2(30) = 0.3(30 + x), so 0.5x + 6 = 9 + 0.3x, 0.2x = 3 and x = 15 liters.
+
+? Ana is three times as old as Ben. In 10 years, Ana will be twice as old as Ben. How old is Ana now?
+a) 20
+b) 24
+c) 30
+d) 36
+!c
+= Let Ben be b, so Ana is 3b. Then 3b + 10 = 2(b + 10), which gives b = 10. Ana is 30.
+
+? The ratio of boys to girls in a class of 36 students is 4 : 5. How many more girls than boys are there?
+a) 1
+b) 2
+c) 3
+d) 4
+!d
+= 4 + 5 = 9 parts, so each part is 36 ÷ 9 = 4 students: 16 boys and 20 girls. The difference is 4.
+
+? The average of five numbers is 18. When one number is removed, the average of the remaining four is 16. What number was removed?
+a) 20
+b) 22
+c) 24
+d) 26
+!d
+= The five numbers add to 5 × 18 = 90; the four left add to 4 × 16 = 64. The removed number is 90 − 64 = 26.
+
+? Mara has 30 coins, all ₱5 and ₱10 coins, worth ₱220 in all. How many ₱10 coins does she have?
+a) 12
+b) 14
+c) 16
+d) 18
+!b
+= Let t be the number of ₱10 coins: 10t + 5(30 − t) = 220, so 5t + 150 = 220 and t = 14.
+
+? The sum of three consecutive odd integers is 87. What is the largest of the three?
+a) 27
+b) 29
+c) 31
+d) 33
+!c
+= The middle number is 87 ÷ 3 = 29, so the three are 27, 29 and 31. The largest is 31.
+
+? ₱15,000 is invested at 4% simple interest per year. How many years will it take to earn ₱2,400 in interest?
+a) 4
+b) 5
+c) 6
+d) 8
+!a
+= Interest per year = ₱15,000 × 0.04 = ₱600. ₱2,400 ÷ ₱600 = 4 years.
+
+? ₱10,000 is deposited at 10% interest compounded yearly. How much is in the account after 2 years?
+a) ₱11,000
+b) ₱11,100
+c) ₱12,000
+d) ₱12,100
+!d
+= After 1 year: ₱10,000 × 1.1 = ₱11,000. After 2 years: ₱11,000 × 1.1 = ₱12,100. Compounding earns interest on the interest too.
+
+? Six workers can build a wall in 10 days. Working at the same rate, how many days would four workers take?
+a) 15
+b) 16
+c) 18
+d) 20
+!a
+= The job is 6 × 10 = 60 worker-days. Four workers need 60 ÷ 4 = 15 days. Fewer workers means more days.
+
+? The price of a kilo of pork rose from ₱80 to ₱92. By what percent did the price increase?
+a) 12%
+b) 13%
+c) 15%
+d) 18%
+!c
+= The increase is ₱12. Percent increase = 12 ÷ 80 = 0.15 = 15%. Always divide by the original price.
+
+? What is the angle between the hour hand and the minute hand of a clock at 3:30?
+a) 60°
+b) 75°
+c) 90°
+d) 105°
+!b
+= At 3:30 the minute hand is at 180°. The hour hand is halfway between 3 and 4: 90° + 15° = 105°. The angle is 180° − 105° = 75°.
+
+? In a two-digit number, the tens digit is 3 more than the units digit, and the sum of the digits is 11. What is the number?
+a) 38
+b) 47
+c) 65
+d) 74
+!d
+= Let the units digit be u, so the tens digit is u + 3. Then u + (u + 3) = 11 gives u = 4. The number is 74.
+
+? A boat travels 36 km downstream in 2 hours and returns the same distance upstream in 3 hours. What is the speed of the current?
+a) 3 km/h
+b) 5 km/h
+c) 6 km/h
+d) 15 km/h
+!a
+= Downstream speed = 36 ÷ 2 = 18 km/h; upstream speed = 36 ÷ 3 = 12 km/h. The current is half the difference: (18 − 12) ÷ 2 = 3 km/h.
+
+? A vendor buys 50 mangoes for ₱750 and sells all of them at ₱20 each. What is his percent profit?
+a) 25%
+b) 30%
+c) 33⅓%
+d) 50%
+!c
+= Each mango costs ₱750 ÷ 50 = ₱15 and sells for ₱20, a profit of ₱5. Percent profit = 5 ÷ 15 = 33⅓% (divide by the cost, not the selling price).
+
+? On a map, 1 cm stands for 5 km. Two towns are 7.5 cm apart on the map. How far apart are they actually?
+a) 7.5 km
+b) 12.5 km
+c) 35 km
+d) 37.5 km
+!d
+= 7.5 × 5 = 37.5 km.
+
+? The chart shows how many boxes of polvoron a shop sold each month. What was the average number of boxes sold per month?
+[[fig:px3_bar]]
+a) 140
+b) 150
+c) 160
+d) 175
+!a
+= Total = 120 + 150 + 90 + 180 + 160 = 700 boxes over 5 months. Average = 700 ÷ 5 = 140.
+
+? A rectangular garden 12 m by 8 m is surrounded by a path 1 m wide, as shown. What is the area of the path?
+[[fig:px3_path]]
+a) 40 m²
+b) 44 m²
+c) 48 m²
+d) 52 m²
+!b
+= With the path, the outer rectangle is 14 m by 10 m = 140 m². The garden is 12 × 8 = 96 m². The path is 140 − 96 = 44 m².
