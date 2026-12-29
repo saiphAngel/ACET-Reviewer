@@ -1,0 +1,271 @@
+@test PX4
+title: Practice paper 4 (30 items from Mock 4)
+intro: Thirty items from Mock exam 4, chosen from the ones you missed: grammar, exponents and logarithms, figures, analogies, logic and word problems. Thirty minutes in all, about one minute an item. The answer letters are the same as in Mock 4. Answer on paper, then enter your letters on the website to see your score.
+order: fixed
+
+@section english | English: sentence completion and error identification | 360
+# Mock 4 item 4
+? I would rather you ______ the documents yourself than send them by courier.
+a) bring
+b) will bring
+c) have brought
+d) brought
+!d
+= "Would rather" followed by another subject takes the past form for a present wish.
+
+# Mock 4 item 23
+? Ana is the ______ of the two sisters, but she is the most outspoken in the family.
+a) quietest
+b) more quiet than
+c) quieter
+d) most quiet
+!c
+= Comparing two people takes the comparative "quieter."
+
+# Mock 4 item 38
+? Rice is the staple food of most Filipinos; ______.
+a) similarly, potatoes is a staple in many parts of Europe
+b) however, potatoes are a staple in many parts of Europe
+c) therefore, potatoes are a staple in many parts of Europe
+d) similarly, potatoes are a staple in many parts of Europe
+!d
+= The sentences make a parallel comparison, so "similarly," and "potatoes are" agrees.
+
+# Mock 4 item 71
+?e Since the new airport opened, the number of tourists who {A|visit} {B|the} island {C|have increased}.
+!C
+= "The number" is singular, so "has increased."
+
+# Mock 4 item 79
+?e The price of the new phones {A|is} {B|higher} than {C|those} of last year's models.
+!C
+= The comparison is with one price, so "that of last year's models."
+
+# Mock 4 item 85
+?e The scissors on the table {A|are} {B|mine}, {C|so} please leave them there.
+!D
+= "Scissors" is plural. No error.
+
+# Mock 4 item 92
+?e After the long hike, the children {A|were} so tired that they {B|immediately} {C|laid} down on the grass.
+!C
+= To rest is "lie," whose past tense is "lay."
+
+@section math | Mathematics | 540
+# Mock 4 item 115
+? Simplify: (a⁻²b³)⁻²
+a) a⁻⁴b⁻⁶
+b) b⁶/a⁴
+c) a⁴b⁶
+d) a⁴/b⁶
+!d
+= (a⁻²)⁻² = a⁴ and (b³)⁻² = b⁻⁶, giving a⁴/b⁶.
+
+# Mock 4 item 120
+? In the figure, lines m and n are parallel. What is the value of y?
+[[fig:m4_parallel]]
+a) 70°
+b) 20°
+c) 110°
+d) 130°
+!c
+= The marked angles are alternate exterior angles, so 3x + 10 = 5x − 30, x = 20 and each is 70°. Angle y forms a straight line with the 70° angle: y = 110°.
+
+# Mock 4 item 127
+? If tan θ = 5/12 and θ is acute, what is sin θ?
+a) 12/13
+b) 5/12
+c) 13/5
+d) 5/13
+!d
+= The hypotenuse is 13, so sin θ = 5/13.
+
+# Mock 4 item 135
+? log₂ 32 + log₃ 9 = ?
+a) 6
+b) 8
+c) 7
+d) 5
+!c
+= 5 + 2 = 7.
+
+# Mock 4 item 136
+? Solve for x: 3ˣ⁺¹ = 81
+a) 4
+b) 3
+c) 2
+d) 27
+!b
+= 81 = 3⁴, so x + 1 = 4.
+
+# Mock 4 item 137
+? What is the remainder when x³ − 2x² + 4 is divided by x − 3?
+a) 13
+b) 9
+c) 4
+d) 31
+!a
+= By the remainder theorem: 27 − 18 + 4 = 13.
+
+# Mock 4 item 145
+? Which equation matches the parabola shown?
+[[fig:m4_parabola]]
+a) y = (x − 2)² − 1
+b) y = (x + 2)² − 1
+c) y = (x − 2)² + 1
+d) y = −(x − 2)² − 1
+!a
+= The vertex is (2, −1) and the parabola opens upward. Check (0, 3): (0 − 2)² − 1 = 3.
+
+# Mock 4 item 147
+? If 2ˣ = 5, what is 2²ˣ⁺¹?
+a) 25
+b) 26
+c) 11
+d) 50
+!d
+= 2²ˣ⁺¹ = 2 × (2ˣ)² = 2 × 25 = 50.
+
+@section english | Verbal analogy | 180
+# Mock 4 item 247
+? Zeus : thunder :: Poseidon : _____
+a) war
+b) sun
+c) sea
+d) harvest
+!c
+= Each Greek god is linked to his domain.
+
+# Mock 4 item 252
+? Noli Me Tángere : Rizal :: Florante at Laura : _____
+a) Bonifacio
+b) Jacinto
+c) Mabini
+d) Balagtas
+!d
+= Each work is matched with its author.
+
+# Mock 4 item 254
+? Moses : Exodus :: Noah : _____
+a) Genesis
+b) Leviticus
+c) Psalms
+d) Revelation
+!a
+= Moses's story is told in Exodus; Noah's is in Genesis.
+
+# Mock 4 item 261
+? Aguinaldo : Kawit :: Bonifacio : _____
+a) Kawit
+b) Calamba
+c) Malolos
+d) Tondo
+!d
+= Each hero is matched with his birthplace: Aguinaldo in Kawit, Cavite; Bonifacio in Tondo, Manila.
+
+# Mock 4 item 270
+? Tagalog : Luzon :: Cebuano : _____
+a) Visayas
+b) Ilocos
+c) Batanes
+d) Bicol
+!a
+= Tagalog is centered in Luzon; Cebuano is the main language of much of the Visayas.
+
+@section logic | Logical reasoning | 240
+@passage P-PX4-lr Directions for the logic items
+> Each item gives one or more statements and a conclusion. Based only on the statements, decide whether the conclusion is certainly true, certainly false, most probably true or most probably false.
+@endpassage
+
+# Mock 4 item 273
+? All squares are rectangles. Some rectangles are not squares. Conclusion: All rectangles are squares.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!b
+= The second statement directly contradicts the conclusion.
+
+# Mock 4 item 276
+? Ninety percent of the mangoes from this farm are sweet. Conclusion: A mango picked at random from this farm is sour.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!d
+= Only a small share are not sweet, so the conclusion is unlikely but possible.
+
+# Mock 4 item 283
+? Dark clouds have gathered over the town, and a strong wind has begun to blow. Conclusion: It will rain soon.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!c
+= The signs point to rain, but it is not certain.
+
+# Mock 4 item 287
+? The restaurant has received hundreds of complaints about slow service this month. Conclusion: The restaurant's service is fast.
+a) Certainly true
+b) Certainly false
+c) Most probably true
+d) Most probably false
+!d
+= The complaints make fast service unlikely, though they do not prove it.
+
+@endgroup
+
+@section numerical | Numerical ability | 480
+# Mock 4 item 301
+? A recipe uses 4 cups of flour for 30 pandesal. How many cups are needed for 105 pandesal?
+a) 12
+b) 14
+c) 15
+d) 16
+!b
+= 4/30 × 105 = 14 cups.
+
+# Mock 4 item 303
+? Ramon works twice as fast as Jose. Working alone, Jose can finish a job in 15 days. How many days will it take them working together?
+a) 5
+b) 6
+c) 7.5
+d) 10
+!a
+= Ramon takes 7.5 days. Together: 1/15 + 2/15 = 3/15 = 1/5 per day, so 5 days.
+
+# Mock 4 item 304
+? Three painters together can paint a hall in 4 hours. Two of them, working alone, would take 12 hours each. How long would the third painter take alone?
+a) 8 hours
+b) 10 hours
+c) 6 hours
+d) 12 hours
+!d
+= 1/4 − 1/12 − 1/12 = 1/12, so 12 hours.
+
+# Mock 4 item 306
+? Two towns are 300 km apart. A bus leaves one town at 60 km/h, and at the same time a car leaves the other town toward it at 90 km/h. After how many hours do they meet?
+a) 1.5
+b) 2.5
+c) 2
+d) 3
+!c
+= They close in at 150 km/h: 300 ÷ 150 = 2 hours.
+
+# Mock 4 item 311
+? A store marks up an item 50% above cost and then sells it at a 20% discount. If the cost is ₱400, what is the profit?
+a) ₱80
+b) ₱40
+c) ₱100
+d) ₱120
+!a
+= Marked price ₱600; selling price ₱480; profit ₱80.
+
+# Mock 4 item 314
+? A group of 12 friends agree to share the cost of a van equally. Four of them back out, and each of the rest must pay ₱150 more. What is the cost of the van?
+a) ₱3,000
+b) ₱4,800
+c) ₱3,600
+d) ₱5,400
+!c
+= C/8 − C/12 = 150 gives C/24 = 150, so C = ₱3,600.
