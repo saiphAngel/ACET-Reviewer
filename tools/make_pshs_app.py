@@ -22,7 +22,7 @@ rep("const SECPACE = { english: 30,", "const SECPACE = { science: 75, english: 6
 rep("const TEST_DATE = new Date(2027, 0, 16);", "const TEST_DATE = new Date(2027, 0, 30);")
 cut("const ESSAYS = {", "for (const [c, t] of Object.entries(BANK.tests)) if (t.essay)", "const ESSAYS = {};\n")
 cut("const PLAN = [", "// ---------- session materials", "const PLAN = [];\n\n")
-cut("const MATBASE = ", "// ---------- helpers", "const MATBASE = 'https://saiphangel.github.io/ACET-Reviewer/pshs/materials/';\nconst MATERIALS = [];\n\n")
+cut("const MATBASE = ", "// ---------- helpers", "const MATBASE = 'https://acet.angeliniego.online/pshs/materials/';\nconst MATERIALS = [];\n\n")
 s = re.sub(r"const SPRINT = \{[^\n]*\};", "const SPRINT = {};", s, count=1)
 rep("const MISSGROUP = { english: ['english', 'reading'], math: ['math', 'numerical'], logic: ['logic', 'abstract'], gk: ['gk'] };",
     "const MISSGROUP = { science: ['science'], english: ['english'], math: ['math'], abstract: ['abstract'] };")
@@ -69,7 +69,7 @@ rep("const setTiles = codes =>", "const setTiles0 = codes =>")
 i = s.index("const ENTRY = ["); j = s.index("\n", i); s = s[:i] + "const ENTRY = ['PD', 'PM1', 'PFA', 'PFV', 'PFM', 'PFS', 'P3A', 'P3V', 'P3S', 'P3M'];" + s[j:]
 i = s.index("const PAPERS = {"); j = s.index("};", i) + 2
 s = s[:i] + "const PAPERS = { PM1: ['2026-12-26_PSHS_NCE_Mock_1_test_booklet.pdf', 'PM1: PSHS-NCE mock exam 1, test booklet and answer sheet', 'PDF, about 3 hours 20 minutes'] };" + s[j:]
-rep("const SITE = 'https://saiphangel.github.io/ACET-Reviewer/';", "const SITE = 'https://saiphangel.github.io/ACET-Reviewer/pshs/';")
+rep("const SITE = 'https://acet.angeliniego.online/';", "const SITE = 'https://acet.angeliniego.online/pshs/';")
 rep("Shade one circle per item. No penalty for wrong answers.", "Shade one circle per item.")
 rep("${esc(t.intro)} No calculators. Shade answers on the answer sheet.", "${esc(t.intro)} Shade answers on the answer sheet.")
 
