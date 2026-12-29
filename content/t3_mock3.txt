@@ -1,6 +1,6 @@
 @test M3
 title: Mock exam 3 (ACET 2027 simulation, paper)
-intro: Answer entry for the ACET 2027 simulation questionnaire: English proficiency, mathematics, abstract reasoning, reading comprehension, vocabulary, verbal analogy, logical reasoning and numerical ability. The questions are in the printed booklet from your tutor, not on this site. Answer on paper first, then enter the letter you shaded for each item. The numbers here match the booklet. In abstract reasoning, items 171, 172, 175, 177, 182, 183 and 184 are free points: everyone gets them, so there is nothing to enter for those.
+intro: Answer entry for the ACET 2027 simulation questionnaire: English proficiency, mathematics, abstract reasoning, reading comprehension, vocabulary, verbal analogy, logical reasoning and numerical ability. The questions are in the printed booklet from your tutor, not on this site. Answer on paper first, then enter the letter you shaded for each item. The numbers here match the booklet.
 order: fixed
 
 @section english | English proficiency | 2700 | start 1
@@ -1371,16 +1371,16 @@ a) A
 b) B
 c) C
 d) D
-!*
-= Free point: this figure item counts as correct for everyone.
+!b
+= The answer is B.
 
 ? Abstract reasoning, item 172 (see the printed booklet)
 a) A
 b) B
 c) C
 d) D
-!*
-= Free point: this figure item counts as correct for everyone.
+!b
+= The answer is B.
 
 ? Abstract reasoning, item 173 (see the printed booklet)
 a) A
@@ -1403,8 +1403,8 @@ a) A
 b) B
 c) C
 d) D
-!*
-= Free point: this figure item counts as correct for everyone.
+!c
+= The answer is C.
 
 ? Abstract reasoning, item 176 (see the printed booklet)
 a) A
@@ -1419,8 +1419,8 @@ a) A
 b) B
 c) C
 d) D
-!*
-= Free point: this figure item counts as correct for everyone.
+!c
+= The answer is C.
 
 ? Abstract reasoning, item 178 (see the printed booklet)
 a) A
@@ -1459,24 +1459,24 @@ a) A
 b) B
 c) C
 d) D
-!*
-= Free point: this figure item counts as correct for everyone.
+!d
+= The answer is D.
 
 ? Abstract reasoning, item 183 (see the printed booklet)
 a) A
 b) B
 c) C
 d) D
-!*
-= Free point: this figure item counts as correct for everyone.
+!b
+= The answer is B.
 
 ? Abstract reasoning, item 184 (see the printed booklet)
 a) A
 b) B
 c) C
 d) D
-!*
-= Free point: this figure item counts as correct for everyone.
+!d
+= The answer is D.
 
 ? Abstract reasoning, item 185 (see the printed booklet)
 a) A
