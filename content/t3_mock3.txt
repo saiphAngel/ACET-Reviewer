@@ -986,8 +986,8 @@ a) A
 b) B
 c) C
 d) D
-!b
-= The answer is B. Check the worked solution with your tutor.
+!a
+= The answer is A. From A = ⁴√(4 + ⁴√(B + 4)): raise both sides to the 4th power, subtract 4, raise to the 4th power again, then subtract 4: B = (A⁴ − 4)⁴ − 4.
 
 ? Mathematics proficiency, item 24 (see the printed booklet)
 a) A
@@ -1002,8 +1002,8 @@ a) A
 b) B
 c) C
 d) D
-!a
-= The answer is A. Check the worked solution with your tutor.
+!b
+= The answer is B. Half the chord is 27 cm, so r = √(27² + 36²) = √2025 = 45 cm.
 
 ? Mathematics proficiency, item 26 (see the printed booklet)
 a) A
